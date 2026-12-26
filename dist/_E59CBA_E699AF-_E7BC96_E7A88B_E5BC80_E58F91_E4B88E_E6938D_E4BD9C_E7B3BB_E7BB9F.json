@@ -1,0 +1,529 @@
+{
+  "name": "场景-编程开发与操作系统",
+  "icons": [
+    {
+      "name": "Docker-1.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/Docker-1.webp"
+    },
+    {
+      "name": "Docker-2.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/Docker-2.webp"
+    },
+    {
+      "name": "Fortran-lang.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/Fortran-lang.webp"
+    },
+    {
+      "name": "GitHub-1.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/GitHub-1.webp"
+    },
+    {
+      "name": "GitHub-2.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/GitHub-2.webp"
+    },
+    {
+      "name": "GitHub1.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/GitHub1.webp"
+    },
+    {
+      "name": "GitHub_Letter.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/GitHub_Letter.webp"
+    },
+    {
+      "name": "Gnu-octave-logo.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/Gnu-octave-logo.webp"
+    },
+    {
+      "name": "Julia.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/Julia.webp"
+    },
+    {
+      "name": "MATLAB-1.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/MATLAB-1.webp"
+    },
+    {
+      "name": "Matplotlib.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/Matplotlib.webp"
+    },
+    {
+      "name": "NumPy.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/NumPy.webp"
+    },
+    {
+      "name": "OpenCV.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/OpenCV.webp"
+    },
+    {
+      "name": "Pandas.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/Pandas.webp"
+    },
+    {
+      "name": "Python.webp.by-case-74686f6e-1.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/Python.webp.by-case-74686f6e-1.webp"
+    },
+    {
+      "name": "R-1.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/R-1.webp"
+    },
+    {
+      "name": "SCIPY_2.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/SCIPY_2.webp"
+    },
+    {
+      "name": "Windows_11.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/Windows_11.webp"
+    },
+    {
+      "name": "Xarray_Logo_RGB_Final-1.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/Xarray_Logo_RGB_Final-1.webp"
+    },
+    {
+      "name": "Xarray_Logo_RGB_Final-2.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/Xarray_Logo_RGB_Final-2.webp"
+    },
+    {
+      "name": "anaconda.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/anaconda.webp"
+    },
+    {
+      "name": "cartopy_log.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/cartopy_log.webp"
+    },
+    {
+      "name": "code_html_css3.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/code_html_css3.webp"
+    },
+    {
+      "name": "code_html_html5.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/code_html_html5.webp"
+    },
+    {
+      "name": "code_html_javascript_js.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/code_html_javascript_js.webp"
+    },
+    {
+      "name": "code_linux.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/code_linux.webp"
+    },
+    {
+      "name": "code_linux_ubuntu.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/code_linux_ubuntu.webp"
+    },
+    {
+      "name": "code_python_icon.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/code_python_icon.webp"
+    },
+    {
+      "name": "code_r_lang.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/code_r_lang.webp"
+    },
+    {
+      "name": "code_typescript.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/code_typescript.webp"
+    },
+    {
+      "name": "colab-color.variant-2.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/colab-color.variant-2.webp"
+    },
+    {
+      "name": "colab-color.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/colab-color.webp"
+    },
+    {
+      "name": "command-line.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/command-line.webp"
+    },
+    {
+      "name": "dask.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/dask.webp"
+    },
+    {
+      "name": "ggplot2.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/ggplot2.webp"
+    },
+    {
+      "name": "gmt-logo.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/gmt-logo.webp"
+    },
+    {
+      "name": "heatwave3.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/heatwave3.webp"
+    },
+    {
+      "name": "heatwaveR.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/heatwaveR.webp"
+    },
+    {
+      "name": "icon_Grapher_Old.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/icon_Grapher_Old.webp"
+    },
+    {
+      "name": "logo_microsoft.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logo_microsoft.webp"
+    },
+    {
+      "name": "logos_appcenter-icon.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_appcenter-icon.webp"
+    },
+    {
+      "name": "logos_appcode.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_appcode.webp"
+    },
+    {
+      "name": "logos_atom-icon.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_atom-icon.webp"
+    },
+    {
+      "name": "logos_authy.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_authy.webp"
+    },
+    {
+      "name": "logos_centos-icon.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_centos-icon.webp"
+    },
+    {
+      "name": "logos_clion.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_clion.webp"
+    },
+    {
+      "name": "logos_datagrip.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_datagrip.webp"
+    },
+    {
+      "name": "logos_dataspell.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_dataspell.webp"
+    },
+    {
+      "name": "logos_electron.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_electron.webp"
+    },
+    {
+      "name": "logos_github-octocat.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_github-octocat.webp"
+    },
+    {
+      "name": "logos_gitlab.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_gitlab.webp"
+    },
+    {
+      "name": "logos_goland.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_goland.webp"
+    },
+    {
+      "name": "logos_java.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_java.webp"
+    },
+    {
+      "name": "logos_jetbrains-icon.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_jetbrains-icon.webp"
+    },
+    {
+      "name": "logos_linux-tux.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_linux-tux.webp"
+    },
+    {
+      "name": "logos_microsoft-icon.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_microsoft-icon.webp"
+    },
+    {
+      "name": "logos_microsoft-windows-icon.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_microsoft-windows-icon.webp"
+    },
+    {
+      "name": "logos_nginx.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_nginx.webp"
+    },
+    {
+      "name": "logos_pycharm.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_pycharm.webp"
+    },
+    {
+      "name": "logos_python.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_python.webp"
+    },
+    {
+      "name": "logos_r-lang.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_r-lang.webp"
+    },
+    {
+      "name": "logos_rubymine.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_rubymine.webp"
+    },
+    {
+      "name": "logos_seaborn-icon.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_seaborn-icon.webp"
+    },
+    {
+      "name": "logos_stackoverflow-icon.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_stackoverflow-icon.webp"
+    },
+    {
+      "name": "logos_sublimetext-icon.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_sublimetext-icon.webp"
+    },
+    {
+      "name": "logos_teamcity.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_teamcity.webp"
+    },
+    {
+      "name": "logos_tor-browser.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_tor-browser.webp"
+    },
+    {
+      "name": "logos_visual-studio-code.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_visual-studio-code.webp"
+    },
+    {
+      "name": "logos_visual-studio.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_visual-studio.webp"
+    },
+    {
+      "name": "logos_vue.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_vue.webp"
+    },
+    {
+      "name": "logos_webstorm.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_webstorm.webp"
+    },
+    {
+      "name": "logos_xcode.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_xcode.webp"
+    },
+    {
+      "name": "logos_xplenty.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_xplenty.webp"
+    },
+    {
+      "name": "logos_youtrack.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/logos_youtrack.webp"
+    },
+    {
+      "name": "matlab-2.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/matlab-2.webp"
+    },
+    {
+      "name": "netcdf-400x400.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/netcdf-400x400.webp"
+    },
+    {
+      "name": "octocat.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/octocat.webp"
+    },
+    {
+      "name": "python.svg.by-case-74686f6e-1.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/python.svg.by-case-74686f6e-1.webp"
+    },
+    {
+      "name": "pytorch.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/pytorch.webp"
+    },
+    {
+      "name": "r-2.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/r-2.webp"
+    },
+    {
+      "name": "r-tidyplots.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/r-tidyplots.webp"
+    },
+    {
+      "name": "readme.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/readme.webp"
+    },
+    {
+      "name": "rsshub.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/rsshub.webp"
+    },
+    {
+      "name": "tensorflow-svgrepo-com.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/tensorflow-svgrepo-com.webp"
+    },
+    {
+      "name": "terminal-fill.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/terminal-fill.webp"
+    },
+    {
+      "name": "unidata_logo_vertical_400x400.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/unidata_logo_vertical_400x400.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-bazel-ignore.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-bazel-ignore.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-bazel-version.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-bazel-version.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-bazel.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-bazel.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-c.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-c.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-cpp.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-cpp.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-cpp2.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-cpp2.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-cpp3.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-cpp3.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-cppheader.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-cppheader.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-csharp2.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-csharp2.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-cython.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-cython.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-docker.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-docker.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-docker2.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-docker2.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-flash.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-flash.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-funding.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-funding.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-git.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-git.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-git2.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-git2.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-homeassistant.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-homeassistant.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-html.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-html.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-jenkins.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-jenkins.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-liara.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-liara.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-lolcode.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-lolcode.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-mariadb.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-mariadb.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-mysql.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-mysql.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-pdf2.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-pdf2.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-php3.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-php3.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-phraseapp.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-phraseapp.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-powershell.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-powershell.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-preact.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-preact.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-python.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-python.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-shaderlab.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-shaderlab.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-sublime.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-sublime.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-vim.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-vim.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-vscode-insiders.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-vscode-insiders.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-vscode-test.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-vscode-test.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-vscode.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-vscode.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-vscode2.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-vscode2.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-vscode3.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-vscode3.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-vue.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-vue.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-yang.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_file-type-yang.webp"
+    },
+    {
+      "name": "vscode-icons_folder-type-linux-opened.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_folder-type-linux-opened.webp"
+    },
+    {
+      "name": "vscode-icons_folder-type-linux.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/vscode-icons_folder-type-linux.webp"
+    },
+    {
+      "name": "wget.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/wget.webp"
+    },
+    {
+      "name": "wireguard-1.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/wireguard-1.webp"
+    },
+    {
+      "name": "wireguard-2.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/wireguard-2.webp"
+    },
+    {
+      "name": "数据集.webp",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/%E5%9C%BA%E6%99%AF-%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/%E6%95%B0%E6%8D%AE%E9%9B%86.webp"
+    }
+  ]
+}

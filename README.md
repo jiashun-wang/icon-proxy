@@ -1,0 +1,161 @@
+# Icon Proxy · WebP 可分发图标集
+
+上游 `data/` 保持原样。脚本读取其中的图标，在隔离的暂存目录生成 **与上游同名的图标集目录 + 独立的同基础名称 JSON 清单**，校验通过后再换入 `dist/`。源文件、扩展名之外的图片名称、图标集的相对路径均保留；已是 WebP 的图片逐字节复用。
+
+## 一条命令全量构建
+
+在 macOS 或 Linux 上，进入项目根目录，运行一键构建：
+
+```sh
+make
+```
+
+[Makefile](</Users/wjs/Desktop/个人技术开发项目/icon-proxy/Makefile>) 会调用现有脚本依次完成转换、生成清单、校验，并在成功后更新 `dist/`。同一套命令也覆盖后续维护：
+
+```sh
+make verify                       # 只读检查已有分发文件、清单和 URL
+make verify VERIFY_PIXELS=1       # 额外逐张对照 `data` 的原图检查像素
+make verify CONFIG=my-release.sh  # 校验另一套配置，TARGET 可指定输出目录
+make rewrite-json                 # 按配置批量改 JSON 中的 baseURL 和图标集路径（先预览）
+make test                         # 在隔离临时项目运行测试，不动 data/dist
+make help                         # 目标与变量速查
+make clean                        # 可选：删除本项目的分发目录（默认 dist）
+```
+
+### 批量修改 JSON 的 baseURL 和目录
+
+改 [scripts/config.sh](</Users/wjs/Desktop/个人技术开发项目/icon-proxy/scripts/config.sh>) 里的 `ICON_BASE_URL` 和 `ICONSET_DIR`，**不重编码 WebP**，然后运行：
+
+```sh
+make rewrite-json                                  # 只预览：列出会改名的 JSON
+make rewrite-json REWRITE_DRY_RUN=0                # 确认后写入 JSON
+```
+
+例如原 `ICONSET_DIR="IconSet/Color"` 改成 `ICONSET_DIR="CDN/Pack"` 后，清单的 `name` 和文件名从 `通用泛用` 改为 `Pack`（有名称前缀时保留前缀），图标 URL 的目录改为 `CDN/Pack/通用泛用/…`；图标集内的嵌套目录保留。图片的磁盘路径不动；如果实际移动了图片，需要让静态站新路径对应新的 URL。通常先改配置的新值，再运行：
+
+- 一次只改 URL：用 `REWRITE_BASE_URL`、`REWRITE_ICONSET_DIR` 临时覆盖新值，运行 `REWRITE_DRY_RUN=0 make rewrite-json`。可在旧 JSON 上反复运行；每次预览后应用。
+- 改清单名称前缀：增加 `REWRITE_RENAME_PREFIX=1 REWRITE_PREFIX=新前缀`；也可把 `REWRITE_PREFIX` 设为空来去掉前缀。需要自定义新目录尾名时用 `REWRITE_RENAME_SET=名称`，会自动更新简单 `name` 与对应清单文件名。
+- 修改布局时，如果已有清单使用与规则不一致的自定义 `name`，工具会报错，不猜测。需要保持这些自定义名称时先只替换 baseURL。独立 `CONFIG` 配合 `TARGET` 可用于另一套清单。
+
+因此要同时换服务器域名和目录，可在旧 JSON 上一次性预览，再加 `REWRITE_DRY_RUN=0` 写入：
+
+```sh
+make rewrite-json \
+  REWRITE_OLD_BASE_URL="https://old.example.com" REWRITE_OLD_ICONSET_DIR="IconSet/Color" \
+  REWRITE_BASE_URL="https://new.example.com" REWRITE_ICONSET_DIR="CDN/Pack"
+```
+
+`REWRITE_OLD_BASE_URL` 和 `REWRITE_OLD_ICONSET_DIR` 的默认值来自现有配置；如果同时改新值，命令行必须给出旧值。`REWRITE_OLD_*` 仅用于核对旧清单的 URL，不会把旧值写回配置；写入后**用新配置**再运行默认预览应显示无需修改。`make rewrite-json` 不改 `data/`、不动原有图片，也不运行转换器；它只修改已有清单。**改完 URL 后不要直接再次运行 `make`**，它会重建全部分发图及清单，覆盖手改的 JSON；用新配置运行 `make verify` 检查。旧清单还含无法按当前规则定位的嵌套目录或自定义名称时，这一目标会报错，不猜测替换。
+
+每次构建只将校验通过的 WebP 纳入候选产物；已确认输出和源指纹保留在项目的 `.icon-proxy-build/`，不要手工修改。正常重跑也校验源指纹和逐张输出校验码，只转换未完成项；修改源图后拒绝混用旧缓存，也不能以一次成功构建的同目录缓存代替后续另一组源图。转换耗时与图片数量不同，不能单凭终端停一行判断卡死；确认旧构建已退出后再运行，避免同时运行两个转换进程。失败项不会阻断其他图片的转换，处理后清理报告再复用同一命令。
+
+`make RENDER_TIMEOUT=15 FAILURE_REPORT=render-failures.tsv` 可设置每张 SVG 渲染 / 栅格解码及后续编码的子进程期限（默认 30 秒，范围 1..3600；渲染与编码各自受此期限约束）。`RENDER_ATTEMPTS` 和 `--skip-existing` 仅兼容旧调用；新流程每轮会跳过失败项并继续，固定单次尝试，不自动循环重踩同一张。超时终止本项进程；失败和成功项的状态在日志、工作目录中分别保存。成功的重试会删除已解决的显式报告，旧报告占据同路径时不会未经确认覆盖。若仍有失败，保留旧 `dist` 并返回非零。默认报告在调用目录的 `icon-proxy-failures.tsv`；自定义 `FAILURE_REPORT` 使用相对于调用目录的路径或绝对路径，需为新路径或清理已处理的同路径报告。
+
+未开启 `ALLOW_ICO=1` 时，保留对多尺寸 ICO 的拒绝，并把该项写进失败列表，其他图仍转换；如果确实接受仅保留 ICO 最大尺寸的一张静态 WebP，可在自己配置里设 `ALLOW_ICO=1` 或 `make BUILD_ARGS="--allow-static-ico"`。源中不同格式撞同名目标时，保留每张源图的独立 WebP：第一个保留原名，后续用 `.variant-2.webp` 等名称，并写入 JSON；不会用后处理的文件覆盖前一个。路径里中文的 URL 编码、嵌套集归入同一顶层 JSON 与原来一致。`make verify VERIFY_PIXELS=1` 可逐张校验最终发布内容。
+
+`SOURCE`、`TARGET` 和 `CONFIG` 分别可覆盖源图目录、分发目录和配置文件。**使用自定义 `CONFIG` 时，构建、验收和清理都要指定同一配置**，否则 URL 或目录可能不一致。`make` 不负责修改或上传仓库，也不会修改 `ICON_BASE_URL`；仍按下一节修改配置。`make clean` 只删除实目录，拒绝 `data`、`scripts`、项目根及其上级；如需保留 `dist` 中的额外分发文件，先确认输出目录用途再用此目标。`make test` 在临时项目里转换合成图片并验证公开类型、映射与损坏文件检查，不接触真实 `data` 或 `dist`。完整转换回归可运行 `bash scripts/tests/regression.sh`；需要 Bash 4.3+，macOS 可用 Homebrew 安装该版本。
+
+也可直接调用同一套底层脚本：
+
+```sh
+bash scripts/build.sh
+```
+
+会生成 `dist/<图标集>/<原相对路径>.webp` 及 `dist/<图标集>.json`。每个 JSON 使用 [QureColor-All.json](https://raw.githubusercontent.com/Koolson/Qure/refs/heads/master/Other/QureColor-All.json) 的 `name` / `icons` 字段和 `name` / `url` 条目结构：
+
+```json
+{
+  "name": "Color",
+  "icons": [
+    {"name": "Star_1.webp", "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Star_1.webp"}
+  ]
+}
+```
+
+`name` 保留磁盘上的原文件名，只把扩展名改为 `.webp`；`url` 保留表示相对路径和子目录的 `/`，对其余路径段中的中文、空格及 `#`、`?`、`%` 等字符做 UTF-8 百分号编码，与 HTTP 客户端的字面路径一致。含空格和非 ASCII 字符的图标集通过可移植的 ASCII JSON 文件名保存清单，完整原名在 JSON 的 `name` 字段及 URL 解码后的路径中。目录名不合并成一段。清单文件名前缀默认为空（`<图标集目录名>.json`）；可在配置中用 `PATH_SEGMENT_PREFIX` 区分多份清单（例如 `Color-<目录名>.json`）。每个顶层图标集目录生成一份清单，其下嵌套文件保留在 URL 中。例如对 `通用泛用/时间logo/day_01_96px.webp`，`url` 的目录部分是 `通用泛用/时间logo/` 的相应 URL 编码，而不是把整个相对目录当作单个文件名编码。
+
+## 修改配置
+
+通常只需要编辑 [scripts/config.sh](scripts/config.sh)：
+
+```sh
+# 远端仓库内图标集所在目录；也是 dist 下的目录名。
+ICONSET_DIR="IconSet/Color"
+
+# 仅图片 URL 前缀，结尾无需斜杠。可换成 https://example.com/icons、assets 或 /icons。
+ICON_BASE_URL="https://raw.githubusercontent.com/Koolson/Qure/master"
+
+# 可选：自定义 JSON 路径段的名称前缀。<前缀><图标集目录名>.json
+PATH_SEGMENT_PREFIX=""
+```
+
+目录与 URL 的规则是：`<ICON_BASE_URL>/<ICONSET_DIR>/<相对于图标集的路径>/<原文件名>.webp`。前缀可含端口或路径，不进行 URL 解码、路径规范化或额外的目录创建。
+
+需要保留多套分发配置时，复制配置，只写不同的字段，然后通过 `--config` 传入；不必修改默认配置：
+
+```sh
+# my-release.sh
+ICON_BASE_URL="https://cdn.example.com/icons"
+PATH_SEGMENT_PREFIX="Color-"
+DIST_DIR="releases/color"
+ALLOW_ICO=1
+```
+
+```sh
+bash scripts/build.sh --config my-release.sh
+bash scripts/verify.sh --config my-release.sh
+```
+
+也可运行 `bash scripts/launch.sh`，用于从其他目录或调度器调用。`--target DIR` 可指定整个分发目录，`--source DIR` 可指定另外一份同结构的源数据；也可以只读验证已有的分发目录：`bash scripts/verify.sh --target DIR`。自定义配置按 shell 语法加载，应只由自己维护；JSON 的 `name` 和所有 URL 都来自配置及实际产物，**不保留参考文件里的 Qure 名称或 URL 前缀**。
+
+## 格式与画质
+
+- PNG、JPEG、GIF 等栅格输入用 ImageMagick 解码为 PNG，SVG 用 `rsvg-convert` 按原尺寸栅格化，再由 `cwebp` 编码为 WebP。原尺寸、透明通道、内嵌 SVG 图片保留；不裁切、不放大、不转换为 GIF。
+- 已是 **WebP** 的图片直接复制原始字节，不再次有损压缩。非 WebP 默认有损质量 `WEBP_QUALITY=90`、压缩方法 `WEBP_METHOD=6`、透明度质量 100；改为 `WEBP_LOSSLESS=1` 可以无损 WebP 编码（不是把 JPEG/SVG 变回无损源）。`WEBP_MAX_SIDE` 默认 `0` 不限尺寸；设为正整数时才等比缩小超过该边的栅格图和 SVG。
+- `ALLOW_ICO=0` 默认拒绝多尺寸 ICO，防止仅发布一个尺寸后令其它像素尺寸的视觉内容丢失。本项目的上游 ICO 为单层 16×16，构建时可显式使用 `ALLOW_ICO=1`；对多层 ICO 转换结果仅为**最大面积、最高色深的一层**的静态 WebP。这不是多帧 ICO 的等价替代；GIF 等动画发布的是首帧静态图标。需要动态图片时，应交给单独的流程。
+- 上游的 `.DS_Store` 等隐式辅助文件不会输出。有不支持的、无扩展名的或具名非图片文件时，构建失败，不做静默跳过。改变的扩展名不改变原名称，匹配保留扩展名之外的部分；同集若同时存在 `foo.png` 和 `foo.svg`，两者目标相同，会被拒绝，而不是任选其一。
+
+## 可维护性与失败处理
+
+| 入口 | 作用 |
+| --- | --- |
+| [scripts/build.sh](scripts/build.sh) | 全量暂存构建：先转换，再生成清单，再校验，最后换入目标；`--source`、`--target` 可指定临时验证目录。 |
+| [scripts/cwebp.sh](scripts/cwebp.sh) | 按实际扩展名选择格式转换，已是 WebP 时字节复用。 |
+| [scripts/json.sh](scripts/json.sh) | 从产物目录生成清单，不维护容易失效的手写图标列表。 |
+| [scripts/verify.sh](scripts/verify.sh) | 只读检查现有 `dist`，不需要重做转换。 |
+| [scripts/config.sh](scripts/config.sh) | 唯一的默认配置入口；共享规则在 [scripts/lib/common.sh](scripts/lib/common.sh)。 |
+
+每次为全量暂存，不向旧 `dist` 增量混入历史图片或 JSON；校验或转换失败时旧 `dist` 保留，临时文件清理不涉及 `data/`。成功的发布目录不保留源格式、脚本、缓存或手写附加文件；若要加入自定义分发文件，请使用独立的分发配置/目录或后续发布步骤。暂存目录与被替换的旧版本都在同一目标父目录，最后在文件系统内换入；**替换切换不是读者/Web 服务器的锁或事务，不应直接在正在被访问的发布根上、无协调地更新**。CI 和静态托管建议生成到独立目录，再通过平台部署项目录；同时避免两个流程写同一个目标。
+
+默认校验 RIFF 大小、WebP 结构及 JSON/URL 一致性。需要额外做像素回归时：
+
+```sh
+VERIFY_SOURCE=data VERIFY_PIXELS=1 bash scripts/verify.sh
+```
+
+这会逐张解析/解码，比较 PNG/JPEG/WebP 栅格图的透明通道及预乘 RGB，在默认模式下核对原尺寸；无损 WebP 模式下颜色及 alpha 的容差严格收紧，有损模式下 PNG/JPEG 的 RGB 允许更高编码误差，透明通道仍不随 RGB 容差放宽。SVG 另走无损对照核对渲染尺寸和像素，因此受 librsvg/ImageMagick 版本和本地字体影响；可设 `VERIFY_ALLOW_SVG_DIFF=1` 跳过此渲染对照。ICO 多尺寸等不代表单张栅格图的情况不在逐像素比较范围内，仍校验格式与可解码性。验证源图可用 `VERIFY_SOURCE=DIR` 指向原始数据；单独做文件/URL 检查时不需指定源图，但在没有项目 `data/` 的独立发布目录上不可做像素回归，请提供原图目录。`--skip-existing` 是显式兼容性选项，当前行为与默认相同。
+
+在项目根目录运行合成数据的完整回归（不会转换或改动真实上游）：
+
+```sh
+bash scripts/tests/regression.sh
+python3 scripts/tests/validate_artifacts.py "$PWD"
+```
+
+## 构建依赖
+
+Linux：Bash 4.3+、findutils、Python 3.9+、[WebP](https://developers.google.com/speed/webp/download) CLI（`cwebp`、`dwebp`、`webpinfo`）、[ImageMagick](https://imagemagick.org/script/download.php) 和 [librsvg](https://gitlab.gnome.org/GNOME/librsvg) 的 `rsvg-convert`。macOS 的 Bash 3.2 不支持这些脚本，可从 Homebrew 安装较新的 Bash，并在该 bash 下运行。所需命令应在 `PATH`。目录替换由 Python 对同父目录的两个目录名调用系统重命名完成，不依赖 GNU 扩展选项。
+
+例如 Debian/Ubuntu：
+
+```sh
+sudo apt install bash coreutils findutils python3 curl webp imagemagick librsvg2-bin
+```
+
+例如 macOS（Homebrew）：
+
+```sh
+brew install bash coreutils findutils python3 curl webp imagemagick librsvg
+```
+
+建议将这些工具版本与应用一起记录/固定；SVG 光栅化结果受渲染库、字体和版本影响。本流程只生成文件，不联网上传或修改仓库远端；将 `dist` 放到与 `ICON_BASE_URL` 对应的静态站点后，清单 URL 才可访问。

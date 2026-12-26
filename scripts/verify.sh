@@ -1,0 +1,64 @@
+#!/usr/bin/env bash
+# 也可以单独校验已生成的 dist；设置 VERIFY_PIXELS=1 再做源图与输出图比对。
+set -Eeuo pipefail
+umask 022
+SCRIPT_DIR=$(CDPATH= cd -P -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)
+PROJECT_DIR=$(CDPATH= cd -P -- "$SCRIPT_DIR/.." && pwd -P)
+# shellcheck source=lib/common.sh
+source "$SCRIPT_DIR/lib/common.sh"
+
+usage() {
+    cat <<'EOF'
+用法：bash scripts/verify.sh [--config FILE] [--target DIR]
+
+无需转换即可复核图片、清单和 URL。默认只核验 WebP 容器和清单；
+VERIFY_PIXELS=1 额外逐张解码并比对已支持格式的透明度、颜色及尺寸。
+SVG 另做无损对照（受本地渲染器/字体影响），可设 VERIFY_ALLOW_SVG_DIFF=1 跳过该对照。
+EOF
+}
+
+CONFIG="$PROJECT_DIR/scripts/config.sh"
+TARGET="$PROJECT_DIR/dist"
+DIST_OPTION=""
+CONFIG_PATH_PARENT=$PWD
+while [[ $# -gt 0 ]]; do
+    case $1 in
+        --config) [[ $# -ge 2 && -n $2 ]] || die '--config 需要文件名'; CONFIG_CLI=$2; shift 2 ;;
+        --target) [[ $# -ge 2 && -n $2 ]] || die '--target 需要目录名'; TARGET=$2; DIST_OPTION=1; shift 2 ;;
+        --help|-h) usage; exit 0 ;;
+        *) die "未知选项：$1（使用 --help 查看说明）" ;;
+    esac
+done
+if [[ -n ${CONFIG_CLI:-} ]]; then CONFIG=$(resolve_config "$CONFIG_CLI" "$CONFIG_PATH_PARENT"); fi
+require_config "$CONFIG"
+load_config
+if [[ -z $DIST_OPTION ]]; then
+    if [[ $DIST_DIR == /* ]]; then TARGET=$DIST_DIR
+    else TARGET="$PROJECT_DIR/$DIST_DIR"
+    fi
+fi
+validate_config "$TARGET"
+TARGET=$(resolve_existing "$TARGET")
+TEMP_SOURCE=""
+cleanup_verify() { if [[ -n $TEMP_SOURCE && -d $TEMP_SOURCE ]]; then rmdir -- "$TEMP_SOURCE"; fi; }
+trap cleanup_verify EXIT
+if [[ -n ${VERIFY_SOURCE:-} ]]; then SOURCE=$(resolve_existing "$VERIFY_SOURCE")
+else
+    if [[ -d $PROJECT_DIR/data ]]; then SOURCE=$(resolve_existing "$PROJECT_DIR/data")
+    elif (( ${VERIFY_PIXELS:-0} == 1 )); then die '缺少像素验证源目录；请使用 VERIFY_SOURCE 指定'
+    else
+        TEMP_SOURCE=$(mktemp -d "${TMPDIR:-/tmp}/icon-proxy-empty-source.XXXXXX")
+        SOURCE=$TEMP_SOURCE
+    fi
+fi
+# 像素验证时可指定独立源树；只读，不能指向发布目录本身或其内部。
+if [[ -n ${VERIFY_SOURCE:-} ]] || [[ -d $PROJECT_DIR/data ]]; then validate_paths "$SOURCE" "$TARGET"; fi
+require_commands webpinfo python3
+export ICON_PROXY_TARGET="$TARGET" ICON_PROXY_VERIFIED_SOURCE="$SOURCE"
+export ICON_PROXY_VERIFY_PIXELS="${VERIFY_PIXELS:-0}"
+export ICONSET_DIR ICON_BASE_URL PATH_SEGMENT_PREFIX WEBP_MAX_SIDE
+export WEBP_LOSSLESS WEBP_QUALITY
+if [[ $ICON_PROXY_VERIFY_PIXELS == 1 ]]; then
+    require_commands magick rsvg-convert cwebp
+fi
+python3 "$SCRIPT_DIR/lib/verify.py"
