@@ -2,202 +2,202 @@
   "name": "场景-办公记录设计",
   "icons": [
     {
-      "name": "logo_adobe_ae_aftereffects.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_adobe_ae_aftereffects.webp"
+      "name": "logo_adobe_ae_aftereffects.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_adobe_ae_aftereffects.webp"
     },
     {
-      "name": "logo_adobe_ai_illustrator.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_adobe_ai_illustrator.webp"
+      "name": "logo_adobe_ai_illustrator.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_adobe_ai_illustrator.webp"
     },
     {
-      "name": "logo_adobe_animate.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_adobe_animate.webp"
+      "name": "logo_adobe_animate.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_adobe_animate.webp"
     },
     {
-      "name": "logo_adobe_audition.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_adobe_audition.webp"
+      "name": "logo_adobe_audition.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_adobe_audition.webp"
     },
     {
-      "name": "logo_adobe_indesign.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_adobe_indesign.webp"
+      "name": "logo_adobe_indesign.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_adobe_indesign.webp"
     },
     {
-      "name": "logo_adobe_muse.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_adobe_muse.webp"
+      "name": "logo_adobe_muse.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_adobe_muse.webp"
     },
     {
-      "name": "logo_adobe_photoshop.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_adobe_photoshop.webp"
+      "name": "logo_adobe_photoshop.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_adobe_photoshop.webp"
     },
     {
-      "name": "logo_adobe_premiere.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_adobe_premiere.webp"
+      "name": "logo_adobe_premiere.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_adobe_premiere.webp"
     },
     {
-      "name": "logo_adobe_xd.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_adobe_xd.webp"
+      "name": "logo_adobe_xd.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_adobe_xd.webp"
     },
     {
-      "name": "logo_evernote_logo.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_evernote_logo.webp"
+      "name": "logo_evernote_logo.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_evernote_logo.webp"
     },
     {
-      "name": "logo_google_drive.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_google_drive.webp"
+      "name": "logo_google_drive.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_google_drive.webp"
     },
     {
-      "name": "logo_microsoft_office_office365_excel_icon.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_microsoft_office_office365_excel_icon.webp"
+      "name": "logo_microsoft_office_office365_excel_icon.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_microsoft_office_office365_excel_icon.webp"
     },
     {
-      "name": "logo_microsoft_office_office365_onenote.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_microsoft_office_office365_onenote.webp"
+      "name": "logo_microsoft_office_office365_onenote.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_microsoft_office_office365_onenote.webp"
     },
     {
-      "name": "logo_microsoft_office_office365_outlook.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_microsoft_office_office365_outlook.webp"
+      "name": "logo_microsoft_office_office365_outlook.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_microsoft_office_office365_outlook.webp"
     },
     {
-      "name": "logo_microsoft_office_office365_powerpoint_icon.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_microsoft_office_office365_powerpoint_icon.webp"
+      "name": "logo_microsoft_office_office365_powerpoint_icon.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_microsoft_office_office365_powerpoint_icon.webp"
     },
     {
-      "name": "logo_microsoft_office_office365_word_icon.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_microsoft_office_office365_word_icon.webp"
+      "name": "logo_microsoft_office_office365_word_icon.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_microsoft_office_office365_word_icon.webp"
     },
     {
-      "name": "logo_microsoft_office_social_icon.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_microsoft_office_social_icon.webp"
+      "name": "logo_microsoft_office_social_icon.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_microsoft_office_social_icon.webp"
     },
     {
-      "name": "logo_notion-logo.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_notion-logo.webp"
+      "name": "logo_notion-logo.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_notion-logo.webp"
     },
     {
-      "name": "logo_wolai_logo.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_wolai_logo.webp"
+      "name": "logo_wolai_logo.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logo_wolai_logo.webp"
     },
     {
-      "name": "logos_adobe-after-effects.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logos_adobe-after-effects.webp"
+      "name": "logos_adobe-after-effects.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logos_adobe-after-effects.webp"
     },
     {
-      "name": "logos_adobe-animate.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logos_adobe-animate.webp"
+      "name": "logos_adobe-animate.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logos_adobe-animate.webp"
     },
     {
-      "name": "logos_adobe-dreamweaver.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logos_adobe-dreamweaver.webp"
+      "name": "logos_adobe-dreamweaver.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logos_adobe-dreamweaver.webp"
     },
     {
-      "name": "logos_adobe-illustrator.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logos_adobe-illustrator.webp"
+      "name": "logos_adobe-illustrator.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logos_adobe-illustrator.webp"
     },
     {
-      "name": "logos_adobe-incopy.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logos_adobe-incopy.webp"
+      "name": "logos_adobe-incopy.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logos_adobe-incopy.webp"
     },
     {
-      "name": "logos_adobe-indesign.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logos_adobe-indesign.webp"
+      "name": "logos_adobe-indesign.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logos_adobe-indesign.webp"
     },
     {
-      "name": "logos_adobe-lightroom.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logos_adobe-lightroom.webp"
+      "name": "logos_adobe-lightroom.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logos_adobe-lightroom.webp"
     },
     {
-      "name": "logos_adobe-photoshop.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logos_adobe-photoshop.webp"
+      "name": "logos_adobe-photoshop.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logos_adobe-photoshop.webp"
     },
     {
-      "name": "logos_adobe-premiere.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logos_adobe-premiere.webp"
+      "name": "logos_adobe-premiere.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logos_adobe-premiere.webp"
     },
     {
-      "name": "logos_adobe-xd.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logos_adobe-xd.webp"
+      "name": "logos_adobe-xd.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logos_adobe-xd.webp"
     },
     {
-      "name": "logos_google-drive.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logos_google-drive.webp"
+      "name": "logos_google-drive.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logos_google-drive.webp"
     },
     {
-      "name": "logos_notion-icon.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logos_notion-icon.webp"
+      "name": "logos_notion-icon.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logos_notion-icon.webp"
     },
     {
-      "name": "logos_obsidian-icon.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logos_obsidian-icon.webp"
+      "name": "logos_obsidian-icon.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logos_obsidian-icon.webp"
     },
     {
-      "name": "logos_todoist-icon.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logos_todoist-icon.webp"
+      "name": "logos_todoist-icon.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logos_todoist-icon.webp"
     },
     {
-      "name": "logos_zoom-icon.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logos_zoom-icon.webp"
+      "name": "logos_zoom-icon.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/logos_zoom-icon.webp"
     },
     {
-      "name": "Notion-1.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/Notion-1.webp"
+      "name": "Notion-1.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/Notion-1.webp"
     },
     {
-      "name": "Notion-2.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/Notion-2.webp"
+      "name": "Notion-2.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/Notion-2.webp"
     },
     {
-      "name": "obsidian-icon.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/obsidian-icon.webp"
+      "name": "obsidian-icon.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/obsidian-icon.webp"
     },
     {
-      "name": "OneDrive.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/OneDrive.webp"
+      "name": "OneDrive.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/OneDrive.webp"
     },
     {
-      "name": "outlook-1.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/outlook-1.webp"
+      "name": "outlook-1.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/outlook-1.webp"
     },
     {
-      "name": "outlook-2.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/outlook-2.webp"
+      "name": "outlook-2.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/outlook-2.webp"
     },
     {
-      "name": "tencent-color.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/tencent-color.webp"
+      "name": "tencent-color.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/tencent-color.webp"
     },
     {
-      "name": "tencent.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/tencent.webp"
+      "name": "tencent.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/tencent.webp"
     },
     {
-      "name": "TODO_INFO-1.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/TODO_INFO-1.webp"
+      "name": "TODO_INFO-1.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/TODO_INFO-1.webp"
     },
     {
-      "name": "TODO_INFO-2.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/TODO_INFO-2.webp"
+      "name": "TODO_INFO-2.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/TODO_INFO-2.webp"
     },
     {
-      "name": "vscode-icons_file-type-access.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-access.webp"
+      "name": "vscode-icons_file-type-access.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-access.webp"
     },
     {
-      "name": "vscode-icons_file-type-access2.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-access2.webp"
+      "name": "vscode-icons_file-type-access2.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-access2.webp"
     },
     {
-      "name": "vscode-icons_file-type-affinitydesigner.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-affinitydesigner.webp"
+      "name": "vscode-icons_file-type-affinitydesigner.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-affinitydesigner.webp"
     },
     {
-      "name": "vscode-icons_file-type-affinityphoto.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-affinityphoto.webp"
+      "name": "vscode-icons_file-type-affinityphoto.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-affinityphoto.webp"
     },
     {
-      "name": "vscode-icons_file-type-affinitypublisher.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-affinitypublisher.webp"
+      "name": "vscode-icons_file-type-affinitypublisher.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-affinitypublisher.webp"
     },
     {
-      "name": "vscode-icons_file-type-ai.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-ai.webp"
+      "name": "vscode-icons_file-type-ai.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-ai.webp"
     },
     {
-      "name": "vscode-icons_file-type-ai2.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-ai2.webp"
+      "name": "vscode-icons_file-type-ai2.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-ai2.webp"
     },
     {
-      "name": "vscode-icons_file-type-excel.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-excel.webp"
+      "name": "vscode-icons_file-type-excel.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-excel.webp"
     },
     {
-      "name": "vscode-icons_file-type-excel2.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-excel2.webp"
+      "name": "vscode-icons_file-type-excel2.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-excel2.webp"
     },
     {
-      "name": "vscode-icons_file-type-libreoffice-base.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-libreoffice-base.webp"
+      "name": "vscode-icons_file-type-libreoffice-base.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-libreoffice-base.webp"
     },
     {
-      "name": "vscode-icons_file-type-libreoffice-calc.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-libreoffice-calc.webp"
+      "name": "vscode-icons_file-type-libreoffice-calc.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-libreoffice-calc.webp"
     },
     {
-      "name": "vscode-icons_file-type-libreoffice-draw.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-libreoffice-draw.webp"
+      "name": "vscode-icons_file-type-libreoffice-draw.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-libreoffice-draw.webp"
     },
     {
-      "name": "vscode-icons_file-type-libreoffice-impress.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-libreoffice-impress.webp"
+      "name": "vscode-icons_file-type-libreoffice-impress.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-libreoffice-impress.webp"
     },
     {
-      "name": "vscode-icons_file-type-libreoffice-math.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-libreoffice-math.webp"
+      "name": "vscode-icons_file-type-libreoffice-math.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-libreoffice-math.webp"
     },
     {
-      "name": "vscode-icons_file-type-libreoffice-writer.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-libreoffice-writer.webp"
+      "name": "vscode-icons_file-type-libreoffice-writer.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-libreoffice-writer.webp"
     },
     {
-      "name": "vscode-icons_file-type-photoshop.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-photoshop.webp"
+      "name": "vscode-icons_file-type-photoshop.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-photoshop.webp"
     },
     {
-      "name": "vscode-icons_file-type-photoshop2.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-photoshop2.webp"
+      "name": "vscode-icons_file-type-photoshop2.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-photoshop2.webp"
     },
     {
-      "name": "vscode-icons_file-type-powerpoint.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-powerpoint.webp"
+      "name": "vscode-icons_file-type-powerpoint.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-powerpoint.webp"
     },
     {
-      "name": "vscode-icons_file-type-powerpoint2.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-powerpoint2.webp"
+      "name": "vscode-icons_file-type-powerpoint2.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-powerpoint2.webp"
     },
     {
-      "name": "vscode-icons_file-type-siyuan.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-siyuan.webp"
+      "name": "vscode-icons_file-type-siyuan.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-siyuan.webp"
     },
     {
-      "name": "vscode-icons_file-type-word.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-word.webp"
+      "name": "vscode-icons_file-type-word.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-word.webp"
     },
     {
-      "name": "vscode-icons_file-type-word2.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-word2.webp"
+      "name": "vscode-icons_file-type-word2.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist/%E5%9C%BA%E6%99%AF-%E5%8A%9E%E5%85%AC%E8%AE%B0%E5%BD%95%E8%AE%BE%E8%AE%A1/vscode-icons_file-type-word2.webp"
     }
   ]
 }

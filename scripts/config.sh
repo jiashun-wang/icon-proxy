@@ -8,7 +8,7 @@
 # 图片的 URL 前缀，不含图标集目录及文件名；末尾无需写斜杠。
 # 例如：https://raw.githubusercontent.com/Koolson/Qure/master
 # 也可以用 https://example.com/assets 、相对 URL（如 assets）或 /icons。
-ICON_BASE_URL="https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist"
+ICON_BASE_URL="https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist"
 
 # 如有额外路径前缀，填任意非空文字作为 JSON 的 name；留空则保留图标集目录原名。
 # 例如 PATH_SEGMENT_PREFIX=icon- 生成 icon-<图标集目录名>.json。
