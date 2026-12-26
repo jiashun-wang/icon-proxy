@@ -43,7 +43,8 @@ help:
 		'可设置 RENDER_TIMEOUT（单图渲染秒数，默认 30）、RENDER_ATTEMPTS（默认 2）、FAILURE_REPORT（TSV 路径）。' \
 		'有超时/失败时会跳过该项并写报告；若有未交付图标则保留旧版 dist 且返回非零。' \
 		'可覆盖变量：PYTHON、SOURCE、TARGET、CONFIG；URL 在 scripts/config.sh 修改。' \
-		'基础 URL、目录路径映射、WebP 质量等仍在 scripts/config.sh 或 CONFIG 指定的配置中修改。'
+		'图标集目录和 JSON 名从源文件自动推导：同目录同名 .json，根图片用 dist.json；无需 ICONSET_DIR。' \
+		'基础 URL、可选清单前缀、WebP 质量等仍在 scripts/config.sh 或 CONFIG 指定的配置中修改。'
 
 # 统一调用底层入口；单独配置时构建和校验可用同一 CONFIG=路径，TARGET 指向执行目录下的结果。
 all: build
@@ -60,8 +61,8 @@ verify:
 		$(SOURCE_OPTION) \
 		--target "$(strip $(TARGET))" $(VERIFY_ARGS)
 
-# 只改 JSON，绝不重新转换图片。默认按 scripts/config.sh 或 CONFIG 的目标布局修改；
-# REWRITE_RENAME_PREFIX=1 时按 REWRITE_PREFIX 修改名称前缀；默认仅预览，REWRITE_DRY_RUN=0 才写入。
+# 只改 JSON，绝不重新转换图片。旧 URL 根默认从现有 JSON 的实际文件路径推导；
+# 改写后使用配置新值。默认仅预览，REWRITE_DRY_RUN=0 才写入。
 rewrite-json:
 	@PYTHON="$(strip $(PYTHON))" bash scripts/make-entry.sh rewrite-json \
 		$(if $(strip $(CONFIG)),--config "$(strip $(CONFIG))") --target "$(strip $(TARGET))" \

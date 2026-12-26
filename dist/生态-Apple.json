@@ -1,0 +1,128 @@
+{
+  "name": "生态-Apple",
+  "icons": [
+    {
+      "name": "App_Store.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/App_Store.webp"
+    },
+    {
+      "name": "apple-1.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/apple-1.webp"
+    },
+    {
+      "name": "Apple-2.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/Apple-2.webp"
+    },
+    {
+      "name": "Apple-3.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/Apple-3.webp"
+    },
+    {
+      "name": "Apple_1.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/Apple_1.webp"
+    },
+    {
+      "name": "Apple_2.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/Apple_2.webp"
+    },
+    {
+      "name": "Apple_Fitness+.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/Apple_Fitness+.webp"
+    },
+    {
+      "name": "Apple_Fitness+_Letter.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/Apple_Fitness+_Letter.webp"
+    },
+    {
+      "name": "Apple_Fitness.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/Apple_Fitness.webp"
+    },
+    {
+      "name": "Apple_Music.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/Apple_Music.webp"
+    },
+    {
+      "name": "Apple_News.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/Apple_News.webp"
+    },
+    {
+      "name": "Apple_Update.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/Apple_Update.webp"
+    },
+    {
+      "name": "appleappstore.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/appleappstore.webp"
+    },
+    {
+      "name": "applearcade.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/applearcade.webp"
+    },
+    {
+      "name": "applebooks.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/applebooks.webp"
+    },
+    {
+      "name": "appleclassic.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/appleclassic.webp"
+    },
+    {
+      "name": "applefacetime.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/applefacetime.webp"
+    },
+    {
+      "name": "applegamecenter.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/applegamecenter.webp"
+    },
+    {
+      "name": "applehome.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/applehome.webp"
+    },
+    {
+      "name": "appleicloud.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/appleicloud.webp"
+    },
+    {
+      "name": "AppleIntelligence.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/AppleIntelligence.webp"
+    },
+    {
+      "name": "appleitunesstore.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/appleitunesstore.webp"
+    },
+    {
+      "name": "applemail.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/applemail.webp"
+    },
+    {
+      "name": "applemessages.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/applemessages.webp"
+    },
+    {
+      "name": "applemusic.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/applemusic.webp"
+    },
+    {
+      "name": "applenews.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/applenews.webp"
+    },
+    {
+      "name": "applesafari.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/applesafari.webp"
+    },
+    {
+      "name": "applespringloaded.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/applespringloaded.webp"
+    },
+    {
+      "name": "applewallet.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/applewallet.webp"
+    },
+    {
+      "name": "appleweather.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/appleweather.webp"
+    },
+    {
+      "name": "applewwdc23.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/applewwdc23.webp"
+    },
+    {
+      "name": "Find_My.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/Find_My.webp"
+    },
+    {
+      "name": "iCloud.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/iCloud.webp"
+    },
+    {
+      "name": "logos_apple-app-store.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/logos_apple-app-store.webp"
+    },
+    {
+      "name": "logos_apple.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/logos_apple.webp"
+    },
+    {
+      "name": "logos_macosx.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/logos_macosx.webp"
+    },
+    {
+      "name": "Siri.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/Siri.webp"
+    },
+    {
+      "name": "TestFlight.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/TestFlight.webp"
+    },
+    {
+      "name": "TestFlight_1.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/TestFlight_1.webp"
+    },
+    {
+      "name": "TestFlight_2.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/TestFlight_2.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-applescript.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E7%94%9F%E6%80%81-Apple/vscode-icons_file-type-applescript.webp"
+    }
+  ]
+}

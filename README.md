@@ -10,7 +10,7 @@
 make
 ```
 
-[Makefile](</Users/wjs/Desktop/个人技术开发项目/icon-proxy/Makefile>) 会调用现有脚本依次完成转换、生成清单、校验，并在成功后更新 `dist/`。同一套命令也覆盖后续维护：
+[Makefile](/Users/wjs/Desktop/个人技术开发项目/icon-proxy/Makefile) 会调用现有脚本依次完成转换、生成清单、校验，并在成功后更新 `dist/`。同一套命令也覆盖后续维护：
 
 ```sh
 make verify                       # 只读检查已有分发文件、清单和 URL
@@ -24,20 +24,18 @@ make clean                        # 可选：删除本项目的分发目录（�
 
 ### 批量修改 JSON 的 baseURL 和目录
 
-改 [scripts/config.sh](</Users/wjs/Desktop/个人技术开发项目/icon-proxy/scripts/config.sh>) 里的 `ICON_BASE_URL` 和 `ICONSET_DIR`，**不重编码 WebP**，然后运行：
+改 [scripts/config.sh](/Users/wjs/Desktop/个人技术开发项目/icon-proxy/scripts/config.sh) 里的 `ICON_BASE_URL`，**不重编码 WebP**，然后运行：
 
 ```sh
-make rewrite-json                                  # 只预览：列出会改名的 JSON
+make rewrite-json                                  # 预览：列出将更新 URL 的 JSON
 make rewrite-json REWRITE_DRY_RUN=0                # 确认后写入 JSON
 ```
 
-例如原 `ICONSET_DIR="IconSet/Color"` 改成 `ICONSET_DIR="CDN/Pack"` 后，清单的 `name` 和文件名从 `通用泛用` 改为 `Pack`（有名称前缀时保留前缀），图标 URL 的目录改为 `CDN/Pack/通用泛用/…`；图标集内的嵌套目录保留。图片的磁盘路径不动；如果实际移动了图片，需要让静态站新路径对应新的 URL。通常先改配置的新值，再运行：
+默认从现有 JSON 及其图片位置推导旧 URL 根；**不会将已改成新发布地址的 `ICON_BASE_URL` 当作旧地址比较**。旧清单即使仍用编码或带前缀的名称，也能按实际图片目录定位后迁移；迁移后使用文件夹原名对应的 JSON 文件名，磁盘图片不动。标准配置无需 `ICONSET_DIR`，一次迁移后，再次预览应显示无需修改。
 
-- 一次只改 URL：用 `REWRITE_BASE_URL`、`REWRITE_ICONSET_DIR` 临时覆盖新值，运行 `REWRITE_DRY_RUN=0 make rewrite-json`。可在旧 JSON 上反复运行；每次预览后应用。
-- 改清单名称前缀：增加 `REWRITE_RENAME_PREFIX=1 REWRITE_PREFIX=新前缀`；也可把 `REWRITE_PREFIX` 设为空来去掉前缀。需要自定义新目录尾名时用 `REWRITE_RENAME_SET=名称`，会自动更新简单 `name` 与对应清单文件名。
-- 修改布局时，如果已有清单使用与规则不一致的自定义 `name`，工具会报错，不猜测。需要保持这些自定义名称时先只替换 baseURL。独立 `CONFIG` 配合 `TARGET` 可用于另一套清单。
-
-因此要同时换服务器域名和目录，可在旧 JSON 上一次性预览，再加 `REWRITE_DRY_RUN=0` 写入：
+- 只改目标 URL：用 `REWRITE_BASE_URL` 临时覆盖配置；目标路径可含公共目录，用 `REWRITE_ICONSET_DIR="CDN/Pack"`，不再套用旧配置的目录作 URL 路径。`REWRITE_ICONSET_DIR="."` 表示无额外 URL 目录。
+- 改清单名称前缀：增加 `REWRITE_RENAME_PREFIX=1 REWRITE_PREFIX=新前缀`；也可把 `REWRITE_PREFIX` 设为空来去掉前缀。需要自定义新目录尾名时用 `REWRITE_RENAME_SET=名称`，会更新简单 `name` 与对应清单文件名。
+- 自动推导仅接受有明确对应关系的清单。复杂自定义布局、不同旧 URL 根，或使用显式旧 `REWRITE_RENAME_SET` 等的旧编码名称时，请显式给出旧地址和旧普通布局中的 URL 目录：
 
 ```sh
 make rewrite-json \
@@ -45,7 +43,7 @@ make rewrite-json \
   REWRITE_BASE_URL="https://new.example.com" REWRITE_ICONSET_DIR="CDN/Pack"
 ```
 
-`REWRITE_OLD_BASE_URL` 和 `REWRITE_OLD_ICONSET_DIR` 的默认值来自现有配置；如果同时改新值，命令行必须给出旧值。`REWRITE_OLD_*` 仅用于核对旧清单的 URL，不会把旧值写回配置；写入后**用新配置**再运行默认预览应显示无需修改。`make rewrite-json` 不改 `data/`、不动原有图片，也不运行转换器；它只修改已有清单。**改完 URL 后不要直接再次运行 `make`**，它会重建全部分发图及清单，覆盖手改的 JSON；用新配置运行 `make verify` 检查。旧清单还含无法按当前规则定位的嵌套目录或自定义名称时，这一目标会报错，不猜测替换。
+`REWRITE_OLD_BASE_URL` 省略时由现有 JSON 推导。提供旧 URL 但省略 `REWRITE_OLD_ICONSET_DIR` 时，路径前的公共目录直接写在旧 URL 中（等效 `.`）。`REWRITE_OLD_*` 只用于核对旧清单 URL，不会把旧值写回配置。`make rewrite-json` 不改 `data/`、不改图片、不运行转换器。**改完 URL 后不要直接再次运行 `make`**，它会重建分发图及清单；用新配置运行 `make verify` 检查。
 
 每次构建只将校验通过的 WebP 纳入候选产物；已确认输出和源指纹保留在项目的 `.icon-proxy-build/`，不要手工修改。正常重跑也校验源指纹和逐张输出校验码，只转换未完成项；修改源图后拒绝混用旧缓存，也不能以一次成功构建的同目录缓存代替后续另一组源图。转换耗时与图片数量不同，不能单凭终端停一行判断卡死；确认旧构建已退出后再运行，避免同时运行两个转换进程。失败项不会阻断其他图片的转换，处理后清理报告再复用同一命令。
 
@@ -117,13 +115,13 @@ bash scripts/verify.sh --config my-release.sh
 
 ## 可维护性与失败处理
 
-| 入口 | 作用 |
-| --- | --- |
-| [scripts/build.sh](scripts/build.sh) | 全量暂存构建：先转换，再生成清单，再校验，最后换入目标；`--source`、`--target` 可指定临时验证目录。 |
-| [scripts/cwebp.sh](scripts/cwebp.sh) | 按实际扩展名选择格式转换，已是 WebP 时字节复用。 |
-| [scripts/json.sh](scripts/json.sh) | 从产物目录生成清单，不维护容易失效的手写图标列表。 |
-| [scripts/verify.sh](scripts/verify.sh) | 只读检查现有 `dist`，不需要重做转换。 |
-| [scripts/config.sh](scripts/config.sh) | 唯一的默认配置入口；共享规则在 [scripts/lib/common.sh](scripts/lib/common.sh)。 |
+| 入口                                  | 作用                                                                                                    |
+| ------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| [scripts/build.sh](scripts/build.sh)   | 全量暂存构建：先转换，再生成清单，再校验，最后换入目标；`--source`、`--target` 可指定临时验证目录。 |
+| [scripts/cwebp.sh](scripts/cwebp.sh)   | 按实际扩展名选择格式转换，已是 WebP 时字节复用。                                                        |
+| [scripts/json.sh](scripts/json.sh)     | 从产物目录生成清单，不维护容易失效的手写图标列表。                                                      |
+| [scripts/verify.sh](scripts/verify.sh) | 只读检查现有 `dist`，不需要重做转换。                                                                 |
+| [scripts/config.sh](scripts/config.sh) | 唯一的默认配置入口；共享规则在 [scripts/lib/common.sh](scripts/lib/common.sh)。                          |
 
 每次为全量暂存，不向旧 `dist` 增量混入历史图片或 JSON；校验或转换失败时旧 `dist` 保留，临时文件清理不涉及 `data/`。成功的发布目录不保留源格式、脚本、缓存或手写附加文件；若要加入自定义分发文件，请使用独立的分发配置/目录或后续发布步骤。暂存目录与被替换的旧版本都在同一目标父目录，最后在文件系统内换入；**替换切换不是读者/Web 服务器的锁或事务，不应直接在正在被访问的发布根上、无协调地更新**。CI 和静态托管建议生成到独立目录，再通过平台部署项目录；同时避免两个流程写同一个目标。
 

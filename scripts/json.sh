@@ -52,7 +52,7 @@ write_json() {
     name="$PATH_SEGMENT_PREFIX$name"
     name=$(json_escape "$name")
     prefix=${ICON_BASE_URL%/}
-    if [[ $ICONSET_DIR != . ]]; then prefix="$prefix/$ICONSET_DIR"; fi
+    if [[ ${ICONSET_DIR-.} != . ]]; then prefix="$prefix/$ICONSET_DIR"; fi
     printf '{\n  "name": "%s",\n  "icons": [' "$name"
     for relative in "${images[@]}"; do
         relative=${relative#./}

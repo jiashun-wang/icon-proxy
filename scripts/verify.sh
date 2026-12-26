@@ -56,7 +56,7 @@ if [[ -n ${VERIFY_SOURCE:-} ]] || [[ -d $PROJECT_DIR/data ]]; then validate_path
 require_commands webpinfo python3
 export ICON_PROXY_TARGET="$TARGET" ICON_PROXY_VERIFIED_SOURCE="$SOURCE"
 export ICON_PROXY_VERIFY_PIXELS="${VERIFY_PIXELS:-0}"
-export ICONSET_DIR ICON_BASE_URL PATH_SEGMENT_PREFIX WEBP_MAX_SIDE
+export ICONSET_DIR="${ICONSET_DIR-.}" ICON_BASE_URL PATH_SEGMENT_PREFIX WEBP_MAX_SIDE
 export WEBP_LOSSLESS WEBP_QUALITY
 if [[ $ICON_PROXY_VERIFY_PIXELS == 1 ]]; then
     require_commands magick rsvg-convert cwebp

@@ -37,7 +37,7 @@ def source_digest(source):
 def work_arguments(config):
     # 配置由可信的项目维护者编写；只输出已定义的布局值，不直接 eval Make 传入的任意文本。
     script = '''import json, os, subprocess
-p=subprocess.run(["bash","-c",'set -eu; unset ICON_BASE_URL ICONSET_DIR PATH_SEGMENT_PREFIX WEBP_MAX_SIDE WEBP_QUALITY WEBP_METHOD WEBP_LOSSLESS ALLOW_ICO; source "$1"; printf "%s\\\\0" "${ICON_BASE_URL-}" "${ICONSET_DIR-}" "${PATH_SEGMENT_PREFIX-}" "${WEBP_MAX_SIDE-0}" "${WEBP_QUALITY-90}" "${WEBP_METHOD-6}" "${WEBP_LOSSLESS-0}" "${ALLOW_ICO-0}"', "self", os.environ["SESSION_CONFIG"]], capture_output=True, check=True)
+p=subprocess.run(["bash","-c",'set -eu; unset ICON_BASE_URL ICONSET_DIR PATH_SEGMENT_PREFIX WEBP_MAX_SIDE WEBP_QUALITY WEBP_METHOD WEBP_LOSSLESS ALLOW_ICO; source "$1"; printf "%s\\\\0" "${ICON_BASE_URL-}" "${ICONSET_DIR-.}" "${PATH_SEGMENT_PREFIX-}" "${WEBP_MAX_SIDE-0}" "${WEBP_QUALITY-90}" "${WEBP_METHOD-6}" "${WEBP_LOSSLESS-0}" "${ALLOW_ICO-0}"', "self", os.environ["SESSION_CONFIG"]], capture_output=True, check=True)
 print(json.dumps([x.decode() for x in p.stdout.split(b"\\0")[:8]]))'''
     process = subprocess.run([sys.executable,'-c',script],env={**os.environ,'SESSION_CONFIG':str(config)},capture_output=True,text=True,check=True)
     return dict(zip(('base','set_dir','prefix','max_side','quality','method','lossless','allow_ico'),json.loads(process.stdout)))

@@ -12,7 +12,7 @@ import time
 from urllib.parse import quote, unquote_to_bytes
 
 ROOT = Path(sys.argv[1]).resolve()
-BASE = "https://cdn.example.test:8443/v1/icons/"
+BASE = "https://cdn.example.test:8443/base"
 
 COLOR = [
     ("浅色 set", "空 格++.png", "transparent", ["#e93576ff", "#32bda8b0", "#f0a30a40"]),
@@ -111,7 +111,7 @@ def verify_manifest(dest, base, inside, expected):
         doc = json.loads(doc_path.read_text(encoding="utf-8"))
         assert set(doc) == {"name", "icons"}
         label = doc["name"]
-        assert label.startswith("proxy-")
+        assert label == "proxy-" or label.startswith("proxy-")
         items = doc["icons"]
         assert items
         # 嵌套目录同名文件允许共存：用解码后的完整路径唯一匹配，不能只用末级 name。
@@ -119,36 +119,33 @@ def verify_manifest(dest, base, inside, expected):
         for e in items:
             assert set(e) == {"name", "url"} and e["name"].endswith(".webp") and "/" not in e["name"]
             url = e["url"]
-            url_tail = url[len(base + inside) + 1:]
+            url_tail = url[len(base) + 1:]
             parts = [unquote_to_bytes(x).decode("utf8") for x in url_tail.split("/")]
-            if inside:
+            # 当前无额外网络目录；所有文件（含嵌套子目录）按磁盘相对路径识别。
+            if parts[0] in expected:
                 folder, rel = parts[0], parts[1:]
+            elif all(parts == full.split("/") for files in expected.values() for full in files.values()):
+                folder, rel = ".root", parts
             else:
-                # 有顶层目录时取第一段，否则根级文件只有末级名。
-                folder, rel = (parts[0], parts[1:]) if len(parts) > 1 else (".root", parts)
-            candidates = [(folder, full) for full in expected.get(folder, {}).values()
-                          if Path(full).name == e["name"] and full.split("/") == rel]
+                folder, rel = None, None
+            candidates = [(key, full) for key, files in expected.items() for full in files.values()
+                          if key == folder and Path(full).name == e["name"] and full.split("/") == rel]
             assert len(candidates) == 1, (url, candidates)
             candidate = candidates[0]
             assert candidate not in seen
             seen.add(candidate)
-            root = "" if folder == ".root" else "/".join(quote(p, safe="._+-!~()*,:@;$&") for p in folder.split("/")) + "/"
-            expected_rel = ([inside] if not inside else []) + ([folder] if folder != ".root" else []) + candidate[1].split("/")
-            expected_url = base + inside + "/" + inside_path("/".join(expected_rel))
+            expected_url = base + "/" + inside_path(candidate[1] if folder == ".root" else folder + "/" + candidate[1])
             assert url == expected_url, (url, expected_url)
             assert (dest / ((folder + "/") if folder != ".root" else "") / candidate[1]).is_file()
         actual[label] = doc
     assert len(actual) == len(expected), (actual.keys(), expected.keys())
+    assert sorted(p.name for p in dest.glob("*.json")) == sorted("dist.json" if key == ".root" else key + ".json" for key in expected)
     for folder, files in expected.items():
-        document = actual["proxy-" + folder]
-        expected_pairs = {(Path(full).name, full) for full in files.values()}
-        prefix = (inside_path(inside) + "/") if inside else ""
-        if folder != ".root":
-            prefix += inside_path(folder) + "/"
-        def relative_path(url):
-            decoded = unquote_to_bytes(url).decode("utf-8")
-            return decoded[decoded.index("/" + prefix) + len(prefix) + 1:] if prefix else decoded.rsplit("/", 1)[1]
-        expected_urls = {base + inside + "/" + inside_path("/".join(([inside] if not inside else []) + ([folder] if folder != ".root" else []) + full.split("/"))) for full in files.values()}
+        doc_name = "dist.json" if folder == ".root" else folder + ".json"
+        document = actual["proxy-" + ("" if folder == ".root" else folder)]
+        assert (dest / doc_name).is_file(), doc_name
+        assert sorted(p.name for p in dest.glob("*.json")) == sorted(("dist.json" if key == ".root" else key + ".json") for key in expected)
+        expected_urls = {base + "/" + inside_path("/".join(([folder] if folder != ".root" else []) + full.split("/"))) for full in files.values()}
         assert {entry["url"] for entry in document["icons"]} == expected_urls
     # 按上方独立基线逐个图标集核对输出的文件名、所在目录和网络路径。
     return actual
@@ -214,7 +211,7 @@ def check_timeout_on_isolated_image(origin):
         target.mkdir()
         old.write_text("keep")
         conf = root / "config.sh"
-        conf.write_text('ICON_BASE_URL="https://unit.invalid/a"\nICONSET_DIR="images"\nWEBP_LOSSLESS=1\n')
+        conf.write_text('ICON_BASE_URL="https://unit.invalid/a"\nWEBP_LOSSLESS=1\n')
         report = root / "failures.tsv"
         cmd = ["bash", str(root / "scripts" / "build.sh"), "--config", str(conf), "--source", str(root / "inputs"), "--target", str(target), "--render-timeout", "1", "--render-attempts", "2", "--failure-report", str(report)]
         env = {k: v for k, v in os.environ.items() if not k.startswith(("ICON_", "VERIFY_"))}
@@ -261,7 +258,7 @@ def main():
         src = work / "upstream"
         original = make_source(src)
         target = work / "dist"
-        (scripts / "config.sh").write_text(f'ICON_BASE_URL="{BASE}"\nICONSET_DIR="资产"\nDIST_DIR="dist"\nPATH_SEGMENT_PREFIX="proxy-"\nALLOW_ICO=1\nWEBP_LOSSLESS=1\nWEBP_QUALITY=90\nWEBP_METHOD=6\nWEBP_MAX_SIDE=0\n')
+        (scripts / "config.sh").write_text(f'ICON_BASE_URL="{BASE}"\nDIST_DIR="dist"\nPATH_SEGMENT_PREFIX="proxy-"\nALLOW_ICO=1\nWEBP_LOSSLESS=1\nWEBP_QUALITY=90\nWEBP_METHOD=6\nWEBP_MAX_SIDE=0\n')
         # 独立配置文件与脚本自带配置内容相同，以免测试校验一份不同的参数。
         config = write_conf(work / "custom.conf", (scripts / "config.sh").read_text())
         env = os.environ.copy()
@@ -282,7 +279,7 @@ def main():
             "带 空格资源": {"alpha.gif": "nested/alpha.webp", "jpeg.jpg": "nested/jpeg.webp", "four.tiff": "nested/four.webp"},
         }
         # 最终验证版本在用户回归夹具中要复现同一份真实输出树。
-        verify_manifest(target, BASE, "资产", groups)
+        verify_manifest(target, BASE, "", groups)
         expected_paths = {f"{folder}/{new}" if folder != ".root" else new for folder, entries in groups.items() for new in entries.values()}
         actual_webps = {p.relative_to(target).as_posix() for p in target.rglob("*.webp")}
         assert actual_webps == expected_paths, (actual_webps, expected_paths)
@@ -295,7 +292,7 @@ def main():
         assert run("magick", "identify", "-quiet", "-format", "%n", str(target / "空目录" / "good.webp")).stdout.decode() == "1"
         assert run("magick", "identify", "-quiet", "-format", "%w %h", str(target / "浅色 set" / "vector.webp")).stdout.decode() == "14 10"
         # 有损版本可在不改上游的前提下构建；同时验证可选缩放、JPEG 有损画面容差。
-        lossy = write_conf(work / "lossy.conf", f'ICON_BASE_URL="{BASE}"\nICONSET_DIR="资产"\nPATH_SEGMENT_PREFIX="proxy-"\nWEBP_LOSSLESS=0\nWEBP_MAX_SIDE=8\nALLOW_ICO=1\nWEBP_QUALITY=95\n')
+        lossy = write_conf(work / "lossy.conf", f'ICON_BASE_URL="{BASE}"\nPATH_SEGMENT_PREFIX="proxy-"\nWEBP_LOSSLESS=0\nWEBP_MAX_SIDE=8\nALLOW_ICO=1\nWEBP_QUALITY=95\n')
         out = output(run("bash", str(scripts / "verify.sh"), "--config", str(lossy), "--target", str(target), env=env))
         assert "校验通过" in out, (out, error(run("bash", str(scripts / "verify.sh"), "--config", str(lossy), "--target", str(target), env=env, success=False)))
         rendered = run("magick", "identify", "-quiet", "-format", "%w %h", str(target / "浅色 set" / "vector.webp")).stdout.decode()
@@ -350,7 +347,7 @@ def main():
         for mutation in ("json_incomplete", "remove_icon", "change_url", "corrupt_webp", "outside_file", "empty_dir"):
             broken = work / f"broken-{mutation}"
             shutil.copytree(target, broken)
-            doc_path = broken / "proxy-_E7A9BA_E79BAE_E5BD95.json"
+            doc_path = broken / "空目录.json"
             if mutation == "json_incomplete":
                 doc = json.loads(doc_path.read_bytes()); doc["icons"].pop(); doc_path.write_text(json.dumps(doc), encoding="utf-8")
             elif mutation == "remove_icon":
@@ -378,7 +375,7 @@ def main():
             bad_file = config_proj / 'bad-values.conf'
             bad_file.write_text(config.read_text() + line + '\n')
             bad_env = {k: v for k, v in env.items() if not k.startswith('ICON_')}
-            bad_env.update(WEBP_QUALITY='90', WEBP_METHOD='6', WEBP_LOSSLESS='1', WEBP_MAX_SIDE='0', ALLOW_ICO='1', ICON_BASE_URL=BASE, ICONSET_DIR='资产', PATH_SEGMENT_PREFIX='proxy-')
+            bad_env.update(WEBP_QUALITY='90', WEBP_METHOD='6', WEBP_LOSSLESS='1', WEBP_MAX_SIDE='0', ALLOW_ICO='1', ICON_BASE_URL=BASE, ICONSET_DIR='.', PATH_SEGMENT_PREFIX='proxy-')
             # 源和配置必须放在不同目录；临时副本可验证项目内配置的默认入口。
             bad_config_project = work / f'config-bad-{choice}'
             shutil.copytree(config_proj / 'scripts', bad_config_project / 'scripts')

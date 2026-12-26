@@ -2,15 +2,15 @@
 # 唯一需要编辑的构建配置。需要修改映射时，复制本文件后用 --config 指定。
 # 配置按 shell 语法加载，仅由同一用户维护；不要从不可信内容生成此文件。
 
-# 图标集在远端仓库内的目录，也是 dist 下的目录名（根目录可写 "."）。
-ICONSET_DIR="IconSet/Color"
+# 图标集输出目录由 data/ 的顶层文件夹自动推导，每个文件夹生成原名的 .json；
+# 放在 data/ 根目录的图片进入 dist.json。ICONSET_DIR 已废弃，不再需要设置。
 
 # 图片的 URL 前缀，不含图标集目录及文件名；末尾无需写斜杠。
 # 例如：https://raw.githubusercontent.com/Koolson/Qure/master
 # 也可以用 https://example.com/assets 、相对 URL（如 assets）或 /icons。
-ICON_BASE_URL="https://raw.githubusercontent.com/Koolson/Qure/master"
+ICON_BASE_URL="https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist"
 
-# 如有额外路径前缀，填任意非空文字作为 JSON 的 name；留空则用 ICONSET_DIR 的末级名称。
+# 如有额外路径前缀，填任意非空文字作为 JSON 的 name；留空则保留图标集目录原名。
 # 例如 PATH_SEGMENT_PREFIX=icon- 生成 icon-<图标集目录名>.json。
 PATH_SEGMENT_PREFIX=""
 

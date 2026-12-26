@@ -1,0 +1,311 @@
+{
+  "name": "基础-国家地区党政",
+  "icons": [
+    {
+      "name": "Africa_Map.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/Africa_Map.webp"
+    },
+    {
+      "name": "America_Map.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/America_Map.webp"
+    },
+    {
+      "name": "AR.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/AR.webp"
+    },
+    {
+      "name": "Argentina.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/Argentina.webp"
+    },
+    {
+      "name": "Asia_Map.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/Asia_Map.webp"
+    },
+    {
+      "name": "AU.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/AU.webp"
+    },
+    {
+      "name": "Australia-1.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/Australia-1.webp"
+    },
+    {
+      "name": "Australia-2.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/Australia-2.webp"
+    },
+    {
+      "name": "bigben.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/bigben.webp"
+    },
+    {
+      "name": "BR.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/BR.webp"
+    },
+    {
+      "name": "brandenburggate.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/brandenburggate.webp"
+    },
+    {
+      "name": "Brazil.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/Brazil.webp"
+    },
+    {
+      "name": "CA.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/CA.webp"
+    },
+    {
+      "name": "Canada.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/Canada.webp"
+    },
+    {
+      "name": "CC.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/CC.webp"
+    },
+    {
+      "name": "chiangkaishekmemorialhouse.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/chiangkaishekmemorialhouse.webp"
+    },
+    {
+      "name": "China.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/China.webp"
+    },
+    {
+      "name": "China_Map.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/China_Map.webp"
+    },
+    {
+      "name": "christtheredeemer.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/christtheredeemer.webp"
+    },
+    {
+      "name": "CN.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/CN.webp"
+    },
+    {
+      "name": "cntower.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/cntower.webp"
+    },
+    {
+      "name": "colosseum.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/colosseum.webp"
+    },
+    {
+      "name": "cppcc.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/cppcc.webp"
+    },
+    {
+      "name": "cso.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/cso.webp"
+    },
+    {
+      "name": "Danghui-1.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/Danghui-1.webp"
+    },
+    {
+      "name": "Danghui-2.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/Danghui-2.webp"
+    },
+    {
+      "name": "DE.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/DE.webp"
+    },
+    {
+      "name": "EG.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/EG.webp"
+    },
+    {
+      "name": "Egypt.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/Egypt.webp"
+    },
+    {
+      "name": "eiffeltower.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/eiffeltower.webp"
+    },
+    {
+      "name": "EU.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/EU.webp"
+    },
+    {
+      "name": "Europe_Map.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/Europe_Map.webp"
+    },
+    {
+      "name": "European_Union.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/European_Union.webp"
+    },
+    {
+      "name": "FI.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/FI.webp"
+    },
+    {
+      "name": "Finland.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/Finland.webp"
+    },
+    {
+      "name": "FR.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/FR.webp"
+    },
+    {
+      "name": "France.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/France.webp"
+    },
+    {
+      "name": "Germany.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/Germany.webp"
+    },
+    {
+      "name": "gyeongbokgungpalace.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/gyeongbokgungpalace.webp"
+    },
+    {
+      "name": "HC.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/HC.webp"
+    },
+    {
+      "name": "HK.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/HK.webp"
+    },
+    {
+      "name": "Hong_Kong.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/Hong_Kong.webp"
+    },
+    {
+      "name": "IN.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/IN.webp"
+    },
+    {
+      "name": "India.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/India.webp"
+    },
+    {
+      "name": "Japan.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/Japan.webp"
+    },
+    {
+      "name": "JP.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/JP.webp"
+    },
+    {
+      "name": "Korea-1.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/Korea-1.webp"
+    },
+    {
+      "name": "Korea-2.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/Korea-2.webp"
+    },
+    {
+      "name": "KR.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/KR.webp"
+    },
+    {
+      "name": "LA.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/LA.webp"
+    },
+    {
+      "name": "LA_Map.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/LA_Map.webp"
+    },
+    {
+      "name": "leaningtowerofpisa.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/leaningtowerofpisa.webp"
+    },
+    {
+      "name": "londoneye.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/londoneye.webp"
+    },
+    {
+      "name": "Macao.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/Macao.webp"
+    },
+    {
+      "name": "Malaysia.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/Malaysia.webp"
+    },
+    {
+      "name": "merlion.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/merlion.webp"
+    },
+    {
+      "name": "MO.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/MO.webp"
+    },
+    {
+      "name": "MY.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/MY.webp"
+    },
+    {
+      "name": "nationalmonument.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/nationalmonument.webp"
+    },
+    {
+      "name": "Null_Nation.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/Null_Nation.webp"
+    },
+    {
+      "name": "obeliscodebuenosaires.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/obeliscodebuenosaires.webp"
+    },
+    {
+      "name": "Oceania_Map.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/Oceania_Map.webp"
+    },
+    {
+      "name": "petronastowers.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/petronastowers.webp"
+    },
+    {
+      "name": "PH.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/PH.webp"
+    },
+    {
+      "name": "Philippines.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/Philippines.webp"
+    },
+    {
+      "name": "Pirate_Nation.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/Pirate_Nation.webp"
+    },
+    {
+      "name": "RU.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/RU.webp"
+    },
+    {
+      "name": "ruinsofsaintpauls.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/ruinsofsaintpauls.webp"
+    },
+    {
+      "name": "Russia.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/Russia.webp"
+    },
+    {
+      "name": "saintbasilscathedral.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/saintbasilscathedral.webp"
+    },
+    {
+      "name": "SG.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/SG.webp"
+    },
+    {
+      "name": "Singapore.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/Singapore.webp"
+    },
+    {
+      "name": "skylines.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/skylines.webp"
+    },
+    {
+      "name": "statueofliberty.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/statueofliberty.webp"
+    },
+    {
+      "name": "stonehenge.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/stonehenge.webp"
+    },
+    {
+      "name": "StreamingCN.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/StreamingCN.webp"
+    },
+    {
+      "name": "sultanahmedmosque.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/sultanahmedmosque.webp"
+    },
+    {
+      "name": "sydneyoperahouse.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/sydneyoperahouse.webp"
+    },
+    {
+      "name": "taipei101.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/taipei101.webp"
+    },
+    {
+      "name": "Taiwan.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/Taiwan.webp"
+    },
+    {
+      "name": "tajmahal.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/tajmahal.webp"
+    },
+    {
+      "name": "TH.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/TH.webp"
+    },
+    {
+      "name": "Thailand.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/Thailand.webp"
+    },
+    {
+      "name": "thefederalassembly.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/thefederalassembly.webp"
+    },
+    {
+      "name": "thegreatwall.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/thegreatwall.webp"
+    },
+    {
+      "name": "thewhitehouse.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/thewhitehouse.webp"
+    },
+    {
+      "name": "torii.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/torii.webp"
+    },
+    {
+      "name": "TR.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/TR.webp"
+    },
+    {
+      "name": "Turkey-1.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/Turkey-1.webp"
+    },
+    {
+      "name": "Turkey-2.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/Turkey-2.webp"
+    },
+    {
+      "name": "TW.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/TW.webp"
+    },
+    {
+      "name": "UA.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/UA.webp"
+    },
+    {
+      "name": "UK.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/UK.webp"
+    },
+    {
+      "name": "Ukraine.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/Ukraine.webp"
+    },
+    {
+      "name": "UN.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/UN.webp"
+    },
+    {
+      "name": "United_Kingdom.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/United_Kingdom.webp"
+    },
+    {
+      "name": "United_Nations.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/United_Nations.webp"
+    },
+    {
+      "name": "United_States.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/United_States.webp"
+    },
+    {
+      "name": "United_States_Map.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/United_States_Map.webp"
+    },
+    {
+      "name": "US.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/US.webp"
+    },
+    {
+      "name": "youth.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/youth.webp"
+    },
+    {
+      "name": "国徽1024.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%85%9A%E6%94%BF/%E5%9B%BD%E5%BE%BD1024.webp"
+    }
+  ]
+}

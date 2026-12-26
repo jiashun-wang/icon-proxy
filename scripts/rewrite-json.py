@@ -60,14 +60,15 @@ def validate_base(value):
 
 
 def validate_folder(value):
+    # 显式值用于旧 JSON 的兼容重写；普通构建不再读取固定目录。
     if value == ".":
         return value
     if not isinstance(value, str) or not value or value != value.strip() or any(ord(c) < 32 or ord(c) == 127 for c in value):
-        raise RewriteError("图标集目录不能为空或含空白、控制字符")
+        raise RewriteError("图标集 URL 前缀目录不能为空或含空白、控制字符")
     if any(c in value for c in "?#\\%") or value.startswith("/") or value.endswith(("/", "/.", "/..")):
-        raise RewriteError(f"图标集目录必须为不含 # ? \\ % 的相对路径：{value!r}")
+        raise RewriteError(f"图标集 URL 前缀目录必须为不含 # ? \\ % 的相对路径：{value!r}")
     if any(segment in {"", ".", ".."} for segment in value.split("/")):
-        raise RewriteError(f"图标集目录不能含空段、. 或 ..：{value!r}")
+        raise RewriteError(f"图标集 URL 前缀目录不能含空段、. 或 ..：{value!r}")
     return value
 
 
@@ -106,8 +107,8 @@ def url_parts(value, *, base):
 
 
 def encode(parts):
-    # 对原本是字面名的 +、%、#、?、& 统一百分号编码，避免 URL 查询/转义歧义。
-    return "/".join(quote(part, safe=SAFE_PATH) for part in parts)
+    # 和发布器一致：+ 是路径字符；保留至安全字符，以免已有原始资源地址失效。
+    return "/".join(quote(part, safe="._+-!~()*,:@;$&") for part in parts)
 
 
 def file_key(title):
@@ -149,13 +150,80 @@ def load_docs(root):
     return docs
 
 
+def inferred_layout(root, docs):
+    """从实际发布的 JSON 反推 URL 根，仅用于没有显式旧 URL 的迁移。"""
+    if not docs:
+        raise RewriteError(f"目录里没有可迁移的 JSON：{root}")
+    views = set()
+    for path, doc in docs:
+        if path.parent == root and path.stem == "dist":
+            folder = "."
+        elif path.parent == root:
+            folder = path.stem
+        else:
+            folder = path.parent.relative_to(root).parts[0]
+        for icon in doc["icons"]:
+            name = icon["name"]
+            if not isinstance(name, str) or not isinstance(icon.get("url"), str):
+                raise RewriteError(f"现有清单的图标属性无效：{path.relative_to(root)}/{name}")
+            origin, parts = url_parts(icon["url"], base=False)
+            if not parts or parts[-1] != name:
+                raise RewriteError(f"现有清单的 URL 最后一段不是图标 name：{path.relative_to(root)}/{name}")
+            top = path.parent.relative_to(root).parts[0] if path.parent != root else folder
+            # URL 实际对应到文件；再检查该文件是否由这一份清单管理。根目录与嵌套图片都支持。
+            possible = []
+            for cut in range(1, len(parts)):
+                rel = tuple(parts[cut:])
+                candidate = root.joinpath(*rel)
+                if not candidate.is_file() or candidate.is_symlink() or candidate.name != name:
+                    continue
+                if path.parent != root:
+                    # 这一旧形式没有可靠可反推的目录名；保留显式路径迁移。
+                    raise RewriteError(f"无法从非规范的旧清单 {path.relative_to(root)} 自动推断 URL 前缀；请明确给出 REWRITE_OLD_BASE_URL 和 REWRITE_OLD_ICONSET_DIR")
+                if len(rel) == 1:
+                    # 根级图片只可能属于根清单；dist 同时是一个目录时，dist.json 仍约定为根清单。
+                    matches_owner = path.stem in {".", "dist"}
+                else:
+                    matches_owner = rel[0] == path.stem or (path.stem == folder and root.joinpath(rel[0]).is_dir())
+                if matches_owner:
+                    possible.append((cut, rel))
+            if not possible:
+                raise RewriteError(f"URL 对应了别的图标集或文件不存在：{path.relative_to(root)}/{name}；请明确指定 REWRITE_OLD_BASE_URL 和 REWRITE_OLD_ICONSET_DIR")
+            cut, rel = min(possible, key=lambda item: len(item[1]))
+            views.add((origin, parts[:cut]))
+    if len(views) != 1:
+        raise RewriteError(f"现有 JSON 使用不同的旧 URL 前缀，无法默认统一重写；请逐份或明确指定 REWRITE_OLD_BASE_URL：{len(views)} 种")
+    origin, common = next(iter(views))
+    if origin is None:
+        missing_slash = any(url["url"].startswith("/") for _, doc in docs for url in doc["icons"])
+        if not common:
+            raise RewriteError("现有 URL 没有足够信息反推旧 ICON_BASE_URL，请明确指定 REWRITE_OLD_BASE_URL 和 REWRITE_OLD_ICONSET_DIR")
+        root_base = ("/" if missing_slash else "") + encode(common)
+    else:
+        scheme, host, port = origin
+        hostname = f"[{host}]" if ":" in host else host
+        root_base = f"{scheme}://{hostname}{f':{port}' if port else ''}" + ("/" + encode(common) if common else "")
+    return root_base, "."
+
+
 def rewrite(root, old_base, old_folder, base, folder, prefix, renamed):
-    old_b, new_b = validate_base(old_base), validate_base(base)
-    old_s, new_s = validate_folder(old_folder), validate_folder(folder)
-    old_origin, old_path = url_parts(old_b + "/placeholder", base=True)
+    new_b = validate_base(base)
+    new_s = validate_folder(folder)
     new_origin, new_path = url_parts(new_b + "/placeholder", base=True)
-    old_common = old_path[:-1] + (() if old_s == "." else tuple(old_s.split("/")))
     new_set = () if new_s == "." else tuple(new_s.split("/"))
+    docs = load_docs(root)
+    old_docs = []
+    for item in docs:
+        old_docs.append((item.path, item.obj))
+    if old_base is None:
+        old_b, old_s = inferred_layout(root, old_docs)
+    else:
+        old_b = validate_base(old_base)
+        old_s = "." if old_folder is None else validate_folder(old_folder)
+    old_origin, old_path = url_parts(old_b + "/placeholder", base=True)
+    old_common = old_path[:-1]
+    if old_base is not None and old_s != ".":
+        old_common += tuple(old_s.split("/"))
     if old_origin and not new_origin:
         raise RewriteError("旧条目使用带主机的 URL，新 baseURL 不能改为不含主机的路径")
     if (not old_origin and old_b.startswith("/")) != (not new_origin and new_b.startswith("/")):
@@ -165,7 +233,7 @@ def rewrite(root, old_base, old_folder, base, folder, prefix, renamed):
     if prefix is not None and any(c in prefix for c in "/\\?\r\n\0"):
         raise RewriteError("REWRITE_PREFIX 不能含路径分隔符、问号、反斜杠或控制字符")
     records = []
-    for item in load_docs(root):
+    for item in docs:
         seen_roots = set()
         for icon in item.obj["icons"]:
             origin, parts = url_parts(icon["url"], base=False)
@@ -179,6 +247,20 @@ def rewrite(root, old_base, old_folder, base, folder, prefix, renamed):
         original = next(iter(seen_roots))
         new_group = original if renamed is None else renamed
         old_title = item.obj["name"]
+        if old_base is None and renamed is None and prefix is None and new_s == ".":
+            # 自动布局只迁移尚带编码名/前缀的 JSON 名，网络路径保持不变。
+            if item.path != root / (original + ".json") and old_title == original:
+                canonical = {"name": original, "icons": []}
+                for icon in item.obj["icons"]:
+                    _, parts = url_parts(icon["url"], base=False)
+                    inside = parts[len(old_common) + 1:]
+                    url = new_b + "/" + encode(new_set + (original,) + inside)
+                    canonical["icons"].append({"name": icon["name"], "url": url})
+                if "description" in item.obj:
+                    canonical["description"] = item.obj["description"]
+                data = (json.dumps(canonical, ensure_ascii=False, indent=2).replace('",\n      "url": "', '", "url": "') + "\n").encode("utf-8")
+                records.append(Change(item.path, root / (original + ".json"), item.raw, data))
+                continue
         if renamed is not None:
             if old_title != original:
                 raise RewriteError(f"{item.path.name} 的 name={old_title!r} 不是旧图标集目录名；重命名图标集仅用于标准命名")
@@ -258,10 +340,10 @@ def save(root, planned):
 def main():
     p = argparse.ArgumentParser(description="仅离线改已有 JSON 的 URL base、图标集路径和清单文件名；不处理图片")
     p.add_argument("--target", required=True)
-    p.add_argument("--old-base-url", required=True)
-    p.add_argument("--old-iconset-dir", default=".")
+    p.add_argument("--old-base-url", default=None, help="省略时从现有 JSON URL 自动推导旧公共前缀")
+    p.add_argument("--old-iconset-dir", default=None, help="旧 URL 共用的目录（. 用空串表示不额外套目录）")
     p.add_argument("--base-url")
-    p.add_argument("--iconset-dir", default=None)
+    p.add_argument("--iconset-dir", default=None, help="新 URL 共用目录（. 用空串表示从实际图标集目录开始）")
     p.add_argument("--old-prefix", default="")
     p.add_argument("--prefix", default=None)
     p.add_argument("--rename-set", default=None)
@@ -273,10 +355,12 @@ def main():
     root = Path(args.target).resolve(strict=True)
     if not root.is_dir() or root.is_symlink():
         raise RewriteError(f"不是独立目录：{root}")
-    old_base = validate_base(args.old_base_url)
-    old_folder = validate_folder(args.old_iconset_dir)
+    old_base = None if args.old_base_url is None else validate_base(args.old_base_url)
+    old_folder = None if args.old_iconset_dir is None else validate_folder(args.old_iconset_dir)
+    if args.base_url is None and old_base is None:
+        raise RewriteError("省略 REWRITE_BASE_URL 时需要明确给出 REWRITE_OLD_BASE_URL")
     base = validate_base(old_base if args.base_url is None else args.base_url)
-    folder = old_folder if args.iconset_dir is None else args.iconset_dir
+    folder = "." if args.iconset_dir is None and old_base is None else (old_folder if args.iconset_dir is None else validate_folder(args.iconset_dir))
     prefix = args.prefix if args.rewrite_prefix else None
     if args.old_prefix:
         raise RewriteError("无需 REWRITE_OLD_PREFIX；要重命名前缀请设 REWRITE_RENAME_PREFIX=1 和 REWRITE_PREFIX")

@@ -69,7 +69,7 @@ load_config() {
     if [[ -n ${1-} ]]; then active_config=$1; else active_config=$CONFIG; fi
     # shellcheck disable=SC1090
     source "$active_config"
-    ICONSET_DIR=${ICONSET_DIR-IconSet/Color}
+    # 未指定 ICONSET_DIR（新默认）时，以 "." 表示相对于 ICON_BASE_URL 没有额外路径段。
     ICON_BASE_URL=${ICON_BASE_URL-https://raw.githubusercontent.com/Koolson/Qure/master}
     PATH_SEGMENT_PREFIX=${PATH_SEGMENT_PREFIX-}
     DIST_DIR=${DIST_DIR-dist}
@@ -145,10 +145,11 @@ validate_url_prefix() {
         [[ -n $host && $host != *@* && $host != *:*:* ]] || die "无效的 ICON_BASE_URL：$ICON_BASE_URL"
         [[ $host =~ ^[^/:]+(:[0-9]+)?$ ]] || die "无效的主机名或端口：$host"
         [[ $path == "" || $path == /* ]] || die 'URL 主机后必须用 / 分隔目录'
-        if [[ -n $path ]]; then
-            # 尾随 / 由生成的 URL 正常保留；只校验实际路径段。
-            prefix_path=${path#/}
-            validate_path_component ICON_BASE_URL "${prefix_path%/}" 0
+        # 尾随 / 由生成的 URL 正常保留；只校验实际路径段。根级和自定义前缀均允许。
+        prefix_path=${path#/}
+        prefix_path=${prefix_path%/}
+        if [[ -n $prefix_path ]]; then
+            validate_path_component ICON_BASE_URL "$prefix_path" 0
         fi
     elif [[ $ICON_BASE_URL =~ ^[A-Za-z][A-Za-z0-9+.-]*: ]]; then
         die '请使用不含内嵌用户名/密码的 http(s) URL、相对 URL 或站内路径'
@@ -166,8 +167,10 @@ validate_config() {
     validate_nonnegative_int ALLOW_ICO "$ALLOW_ICO" 0 1
     [[ -n ${DIST_DIR-} ]] || die 'DIST_DIR 不可为空'
     [[ $DIST_DIR != *[[:cntrl:]]* ]] || die 'DIST_DIR 不能含换行符或控制字符'
-    validate_path_component ICONSET_DIR "$ICONSET_DIR" 1
-    [[ $ICONSET_DIR != /* ]] || die 'ICONSET_DIR 应是相对仓库根目录的路径'
+    if [[ -n ${ICONSET_DIR+x} ]]; then
+        validate_path_component ICONSET_DIR "$ICONSET_DIR" 1
+        [[ $ICONSET_DIR != /* ]] || die 'ICONSET_DIR 应是相对仓库根目录的路径'
+    fi
     validate_url_prefix
     local tag=$PATH_SEGMENT_PREFIX
     if [[ -n $tag ]]; then

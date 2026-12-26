@@ -95,12 +95,16 @@ if [[ $action == rewrite-json ]]; then
     load_config "$CONFIG_OPTION"
     if [[ -n $SOURCE_OPTION ]]; then die 'rewrite-json 只改目标 JSON，不需要 SOURCE；请移除 SOURCE 参数'; fi
     # REWRITE_OLD_* 与 REWRITE_* 来自命令行环境（例如脚本调用）；不会把执行环境的高优先级 make 变量盲目带进配置。
-    old_base=${REWRITE_OLD_BASE_URL:-$ICON_BASE_URL}
     base=${REWRITE_BASE_URL:-$ICON_BASE_URL}
-    old_dir=${REWRITE_OLD_ICONSET_DIR-$ICONSET_DIR}
-    new_dir=${REWRITE_ICONSET_DIR:-$ICONSET_DIR}
-    args=(rewrite-json --python "$PYTHON" --target "$TARGET_OPTION" --old-base-url "$old_base" --old-iconset-dir "$old_dir"
-          --base-url "$base" --iconset-dir "$new_dir")
+    args=(rewrite-json --python "$PYTHON" --target "$TARGET_OPTION" --base-url "$base")
+    # 旧前缀来自现有 JSON，而非刚修改、尚未重建的 ICON_BASE_URL。
+    if [[ -n ${REWRITE_OLD_BASE_URL+x} ]]; then args+=(--old-base-url "$REWRITE_OLD_BASE_URL"); fi
+    if [[ -n ${REWRITE_OLD_ICONSET_DIR+x} ]]; then args+=(--old-iconset-dir "$REWRITE_OLD_ICONSET_DIR"); fi
+    if [[ -n ${REWRITE_ICONSET_DIR+x} ]]; then args+=(--iconset-dir "$REWRITE_ICONSET_DIR"); fi
+    if [[ -n ${ICONSET_DIR+x} && $ICONSET_DIR != . ]]; then
+        if [[ -z ${REWRITE_OLD_ICONSET_DIR+x} ]]; then args+=(--old-iconset-dir "$ICONSET_DIR"); fi
+        if [[ -z ${REWRITE_ICONSET_DIR+x} ]]; then args+=(--iconset-dir "$ICONSET_DIR"); fi
+    fi
     if [[ -n ${REWRITE_OLD_PREFIX-} ]]; then die '无需 REWRITE_OLD_PREFIX；需改前缀请设 REWRITE_RENAME_PREFIX=1 和 REWRITE_PREFIX'; fi
     if [[ -n ${REWRITE_RENAME_SET-} ]]; then args+=(--rename-set "$REWRITE_RENAME_SET"); fi
     if [[ -n ${REWRITE_RENAME_PREFIX-} && ${REWRITE_RENAME_PREFIX-} -ne 0 ]]; then

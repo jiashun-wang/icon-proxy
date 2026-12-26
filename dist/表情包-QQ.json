@@ -1,0 +1,197 @@
+{
+  "name": "表情包-QQ",
+  "icons": [
+    {
+      "name": "doge.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/doge.webp"
+    },
+    {
+      "name": "ic_emotion_10.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_10.webp"
+    },
+    {
+      "name": "ic_emotion_106.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_106.webp"
+    },
+    {
+      "name": "ic_emotion_107.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_107.webp"
+    },
+    {
+      "name": "ic_emotion_108.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_108.webp"
+    },
+    {
+      "name": "ic_emotion_13.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_13.webp"
+    },
+    {
+      "name": "ic_emotion_17.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_17.webp"
+    },
+    {
+      "name": "ic_emotion_18.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_18.webp"
+    },
+    {
+      "name": "ic_emotion_19.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_19.webp"
+    },
+    {
+      "name": "ic_emotion_22.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_22.webp"
+    },
+    {
+      "name": "ic_emotion_24.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_24.webp"
+    },
+    {
+      "name": "ic_emotion_25.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_25.webp"
+    },
+    {
+      "name": "ic_emotion_26.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_26.webp"
+    },
+    {
+      "name": "ic_emotion_30.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_30.webp"
+    },
+    {
+      "name": "ic_emotion_31.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_31.webp"
+    },
+    {
+      "name": "ic_emotion_33.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_33.webp"
+    },
+    {
+      "name": "ic_emotion_34.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_34.webp"
+    },
+    {
+      "name": "ic_emotion_35.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_35.webp"
+    },
+    {
+      "name": "ic_emotion_37.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_37.webp"
+    },
+    {
+      "name": "ic_emotion_38.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_38.webp"
+    },
+    {
+      "name": "ic_emotion_42.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_42.webp"
+    },
+    {
+      "name": "ic_emotion_43.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_43.webp"
+    },
+    {
+      "name": "ic_emotion_45.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_45.webp"
+    },
+    {
+      "name": "ic_emotion_46.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_46.webp"
+    },
+    {
+      "name": "ic_emotion_47.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_47.webp"
+    },
+    {
+      "name": "ic_emotion_50.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_50.webp"
+    },
+    {
+      "name": "ic_emotion_53.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_53.webp"
+    },
+    {
+      "name": "ic_emotion_56.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_56.webp"
+    },
+    {
+      "name": "ic_emotion_57.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_57.webp"
+    },
+    {
+      "name": "ic_emotion_58.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_58.webp"
+    },
+    {
+      "name": "ic_emotion_59.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_59.webp"
+    },
+    {
+      "name": "ic_emotion_60.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_60.webp"
+    },
+    {
+      "name": "ic_emotion_61.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_61.webp"
+    },
+    {
+      "name": "ic_emotion_62.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_62.webp"
+    },
+    {
+      "name": "ic_emotion_65.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_65.webp"
+    },
+    {
+      "name": "ic_emotion_66.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_66.webp"
+    },
+    {
+      "name": "ic_emotion_68.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_68.webp"
+    },
+    {
+      "name": "ic_emotion_69.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_69.webp"
+    },
+    {
+      "name": "ic_emotion_7.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_7.webp"
+    },
+    {
+      "name": "ic_emotion_70.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_70.webp"
+    },
+    {
+      "name": "ic_emotion_71.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_71.webp"
+    },
+    {
+      "name": "ic_emotion_72.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_72.webp"
+    },
+    {
+      "name": "ic_emotion_73.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_73.webp"
+    },
+    {
+      "name": "ic_emotion_74.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_74.webp"
+    },
+    {
+      "name": "ic_emotion_75.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_75.webp"
+    },
+    {
+      "name": "ic_emotion_76.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_76.webp"
+    },
+    {
+      "name": "ic_emotion_77.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_77.webp"
+    },
+    {
+      "name": "ic_emotion_78.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_78.webp"
+    },
+    {
+      "name": "ic_emotion_81.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_81.webp"
+    },
+    {
+      "name": "ic_emotion_82.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_82.webp"
+    },
+    {
+      "name": "ic_emotion_84.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_84.webp"
+    },
+    {
+      "name": "ic_emotion_85.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_85.webp"
+    },
+    {
+      "name": "ic_emotion_86.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_86.webp"
+    },
+    {
+      "name": "ic_emotion_87.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_87.webp"
+    },
+    {
+      "name": "ic_emotion_88.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_88.webp"
+    },
+    {
+      "name": "ic_emotion_9.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_9.webp"
+    },
+    {
+      "name": "ic_emotion_90.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_90.webp"
+    },
+    {
+      "name": "ic_emotion_91.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_91.webp"
+    },
+    {
+      "name": "ic_emotion_93.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_93.webp"
+    },
+    {
+      "name": "ic_emotion_94.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_94.webp"
+    },
+    {
+      "name": "ic_emotion_95.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_emotion_95.webp"
+    },
+    {
+      "name": "ic_weibo_py.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/ic_weibo_py.webp"
+    },
+    {
+      "name": "logo_microsoft_windows_XP_96px.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/logo_microsoft_windows_XP_96px.webp"
+    },
+    {
+      "name": "selled.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-QQ/selled.webp"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "name": "基础-大企业与云计算",
+  "icons": [
+    {
+      "name": "adobe-color.variant-2.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/adobe-color.variant-2.webp"
+    },
+    {
+      "name": "adobe-color.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/adobe-color.webp"
+    },
+    {
+      "name": "adobefirefly-color.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/adobefirefly-color.webp"
+    },
+    {
+      "name": "alibaba-color.variant-2.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/alibaba-color.variant-2.webp"
+    },
+    {
+      "name": "alibaba-color.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/alibaba-color.webp"
+    },
+    {
+      "name": "Alibaba.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/Alibaba.webp"
+    },
+    {
+      "name": "alibabacloud-color.variant-2.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/alibabacloud-color.variant-2.webp"
+    },
+    {
+      "name": "alibabacloud-color.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/alibabacloud-color.webp"
+    },
+    {
+      "name": "aws-color.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/aws-color.webp"
+    },
+    {
+      "name": "AWS.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/AWS.webp"
+    },
+    {
+      "name": "azure.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/azure.webp"
+    },
+    {
+      "name": "baiducloud-color.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/baiducloud-color.webp"
+    },
+    {
+      "name": "cisco.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/cisco.webp"
+    },
+    {
+      "name": "cloudflare-1.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/cloudflare-1.webp"
+    },
+    {
+      "name": "Cloudflare-2.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/Cloudflare-2.webp"
+    },
+    {
+      "name": "cloudflare-color.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/cloudflare-color.webp"
+    },
+    {
+      "name": "huawei-color.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/huawei-color.webp"
+    },
+    {
+      "name": "huaweicloud-color.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/huaweicloud-color.webp"
+    },
+    {
+      "name": "ibm.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/ibm.webp"
+    },
+    {
+      "name": "logo_china-mobile-1.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/logo_china-mobile-1.webp"
+    },
+    {
+      "name": "logo_china-telecom.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/logo_china-telecom.webp"
+    },
+    {
+      "name": "logo_china-unicom-1.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/logo_china-unicom-1.webp"
+    },
+    {
+      "name": "logo_xiaomi_logo.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/logo_xiaomi_logo.webp"
+    },
+    {
+      "name": "logos_adobe-icon.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/logos_adobe-icon.webp"
+    },
+    {
+      "name": "logos_cloud9.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/logos_cloud9.webp"
+    },
+    {
+      "name": "logos_google-cloud.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/logos_google-cloud.webp"
+    },
+    {
+      "name": "logos_microsoft-azure.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/logos_microsoft-azure.webp"
+    },
+    {
+      "name": "meta.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/meta.webp"
+    },
+    {
+      "name": "nvidia-color.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/nvidia-color.webp"
+    },
+    {
+      "name": "Nvidia-Logo.wine-1.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/Nvidia-Logo.wine-1.webp"
+    },
+    {
+      "name": "Nvidia-Logo.wine-2.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/Nvidia-Logo.wine-2.webp"
+    },
+    {
+      "name": "openit.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/openit.webp"
+    },
+    {
+      "name": "oracle.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/oracle.webp"
+    },
+    {
+      "name": "tencentcloud-color.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/tencentcloud-color.webp"
+    },
+    {
+      "name": "tencentcloud.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/tencentcloud.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-aws.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/vscode-icons_file-type-aws.webp"
+    },
+    {
+      "name": "WestData1.webp", "url": "https://raw.githubusercontent.com/jiashun-wang/icon-proxy/master/main/dist/%E5%9F%BA%E7%A1%80-%E5%A4%A7%E4%BC%81%E4%B8%9A%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/WestData1.webp"
+    }
+  ]
+}

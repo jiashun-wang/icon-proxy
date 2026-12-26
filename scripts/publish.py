@@ -9,30 +9,34 @@ import subprocess
 import sys
 from urllib.parse import quote
 
-ROOT=Path(__file__).resolve().parent
-sys.path.insert(0,str(ROOT/'lib'))
-from conversion_session import checksum,work_arguments,source_digest,valid_image
+ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT / 'lib'))
+from conversion_session import checksum, source_digest, valid_image, work_arguments
+
+ROOT_MANIFEST = 'dist.json'
 
 
-def manifest_for(group, cfg):
-    # 交付名 = 来源原名仅改扩展名；碰撞用 variant 目标文件名，避免文件相互覆盖。
-    # 原图同一路径的原生 WebP 仍逐字节保留；.variant-2 在实际 name 和 URL 中都可见。
-    prefix=cfg['prefix']
-    folder=group[0]['manifest_root']
-    leaf=folder.rsplit('/',1)[-1]
-    title=prefix+leaf
-    base=cfg['base'].rstrip('/')+'/'+( '' if cfg['set_dir']=='.' else cfg['set_dir'].rstrip('/')+'/' )
-    safe="._+-!~()*,:@;$&"
-    icons=[]
-    for r in sorted(group,key=lambda r:r['target']):
-        # URL 名称与交付的实际文件一致，第二份冲突图使用 .variant-2 后缀，两项均保留。
-        output_name=r['target'].rsplit('/',1)[-1]
-        path=r['target']
-        if r['parents']=='.':path=output_name
-        url=base+'/'.join(quote(segment,safe=safe) for segment in path.split('/'))
-        icons.append({'name':output_name,'url':url})
-    title_key=''.join(c if c in 'abcdefghijklmnopqrstuvwxyz0123456789-_' else '_'+c.encode('utf-8').hex().upper() for c in title)+'.json'
-    return title_key,{'name':title,'icons':icons}
+def manifest_name(folder):
+    # 产物磁盘按来源目录原名；仅根目录图片的清单用约定名 dist.json，避免与名为 dist 的文件夹冲突。
+    return ROOT_MANIFEST if folder == '.' else folder + '.json'
+
+
+def manifest_for(group, root_name, cfg):
+    # 交付名 = 来源名仅替换扩展名；冲突使用显式后缀，不依靠大小写区分。
+    prefix = cfg['prefix']
+    folder = root_name
+    title = prefix + ('' if folder == '.' else folder)
+    base = cfg['base'].rstrip('/')
+    # 不把视觉缩放编码进 URL；size=0 只是生成时的选项。
+    safe = "._+-!~()*,:@;$&"
+    icons = []
+    for r in sorted(group, key=lambda r: r['target'].casefold()):
+        output_name = r['target'].rsplit('/', 1)[-1]
+        parts = r['target'].split('/')
+        url = base + '/' + '/'.join(quote(segment, safe=safe) for segment in parts)
+        icons.append({'name': output_name, 'url': url})
+    return manifest_name(folder), {'name': title, 'icons': icons}
+
 
 
 def main():
@@ -51,32 +55,40 @@ def main():
     groups={}
     for r in rows:
         parent=r['parents']; groups.setdefault(parent,[]).append(r)
-        # 嵌套子目录仍属于其顶层图标集，不能为最后一个子目录单独生成挂不上清单的集合。
-        folder=parent.split('/',1)[0] if parent!='.' else '.'
-        r['manifest_root']=folder
-        out=release/r['target'];out.parent.mkdir(parents=True,exist_ok=True);os.link(work/'stage'/r['target'],out)
-    grouping={}
-    for r in rows:grouping.setdefault(r['manifest_root'],[]).append(r)
-    cfg=work_arguments(args.config)
-    for folder,group in grouping.items():
-        if folder=='.':continue
-        name,manifest=manifest_for(group,cfg)
-        if (release/name).exists():raise ValueError(f'重复 JSON 文件名：{name}')
-        (release/name).write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    env=os.environ.copy();env.update(ICON_PROXY_TARGET=str(release),ICON_PROXY_VERIFIED_SOURCE=str(source),ICONSET_DIR=cfg['set_dir'],ICON_BASE_URL=cfg['base'],PATH_SEGMENT_PREFIX=cfg['prefix'],WEBP_MAX_SIDE=cfg['max_side'],ICON_PROXY_VERIFY_PIXELS='0')
-    env.pop('VERIFY_PIXELS',None)
-    checked=subprocess.run([sys.executable,str(ROOT/'lib'/'verify.py')],env=env,stdin=subprocess.DEVNULL)
-    if checked.returncode:raise ValueError('发布预检未通过；旧 dist 未改动')
-    backup=target.parent/(target.name+'.icon-proxy-old-'+work.name)
-    if backup.exists():raise ValueError(f'旧版目录已经存在：{backup}')
+        # 嵌套子目录仍属于其顶层来源文件夹；根目录的图片单独进入根目录清单。
+        folder = parent.split('/', 1)[0] if parent != '.' else '.'
+        r['manifest_root'] = folder
+        out = release / r['target']; out.parent.mkdir(parents=True, exist_ok=True); os.link(work / 'stage' / r['target'], out)
+    grouping = {}
+    for r in rows:
+        grouping.setdefault(r['manifest_root'], []).append(r)
+    cfg = work_arguments(args.config)
+    for folder, group in grouping.items():
+        name, manifest = manifest_for(group, folder, cfg)
+        if (release / name).exists():
+            raise ValueError(f'重复 JSON 文件名：{name}（根目录图标用 dist.json；请避免同时存在名为 dist 的顶层文件夹）')
+        (release / name).write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    env = os.environ.copy()
+    env.update(ICON_PROXY_TARGET=str(release), ICON_PROXY_VERIFIED_SOURCE=str(source), ICONSET_DIR='.', ICON_BASE_URL=cfg['base'], PATH_SEGMENT_PREFIX=cfg['prefix'], WEBP_MAX_SIDE=cfg['max_side'], ICON_PROXY_VERIFY_PIXELS='0')
+    env.pop('VERIFY_PIXELS', None)
+    checked = subprocess.run([sys.executable, str(ROOT / 'lib' / 'verify.py')], env=env, stdin=subprocess.DEVNULL)
+    if checked.returncode:
+        raise ValueError('发布预检未通过；旧 dist 未改动')
+    backup = target.parent / (target.name + '.icon-proxy-old-' + work.name)
+    if backup.exists():
+        raise ValueError(f'旧版目录已经存在：{backup}')
     if target.exists():
-        if target.is_symlink() or not target.is_dir():raise ValueError('dist 必须是独立目录')
-        os.rename(target,backup)
-    try:os.rename(release,target)
+        if target.is_symlink() or not target.is_dir():
+            raise ValueError('dist 必须是独立目录')
+        os.rename(target, backup)
+    try:
+        os.rename(release, target)
     except BaseException:
-        if not target.exists() and backup.exists():os.rename(backup,target)
+        if not target.exists() and backup.exists():
+            os.rename(backup, target)
         raise
-    if backup.exists():shutil.rmtree(backup)
+    if backup.exists():
+        shutil.rmtree(backup)
     print(f'完成：{len(rows)} 个图标，{len(grouping)} 个 JSON，目标 {target}。')
     print(f'图片格式：WebP；URL 前缀：{cfg["base"]}')
     if cfg['base'].startswith('https://raw.githubusercontent.com/Koolson/Qure/master'):
