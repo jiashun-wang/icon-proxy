@@ -64,7 +64,7 @@ resolve_config() {
 
 load_config() {
     # 清掉上一次的会话值；未设置项用默认，配置里显式写空值则保留空值以报错。
-    unset ICONSET_DIR ICON_BASE_URL PATH_SEGMENT_PREFIX DIST_DIR WEBP_LOSSLESS WEBP_QUALITY WEBP_METHOD WEBP_MAX_SIDE ALLOW_ICO
+    unset ICONSET_DIR ICON_BASE_URL PATH_SEGMENT_PREFIX DIST_DIR JSON_DIR WEBP_LOSSLESS WEBP_QUALITY WEBP_METHOD WEBP_MAX_SIDE ALLOW_ICO
     local active_config
     if [[ -n ${1-} ]]; then active_config=$1; else active_config=$CONFIG; fi
     # shellcheck disable=SC1090
@@ -73,6 +73,8 @@ load_config() {
     ICON_BASE_URL=${ICON_BASE_URL-https://raw.githubusercontent.com/Koolson/Qure/master}
     PATH_SEGMENT_PREFIX=${PATH_SEGMENT_PREFIX-}
     DIST_DIR=${DIST_DIR-dist}
+    # 只有显式设置 JSON_DIR 才分渠道存储；未设置的旧配置/独立输出仍可在目标目录内自包含。
+    # JSON_DIR 是 web/ 下的直接子目录名（配置 "github" 对应 web/github/），不放完整仓库路径。
     WEBP_LOSSLESS=${WEBP_LOSSLESS-0}
     WEBP_QUALITY=${WEBP_QUALITY-90}
     WEBP_METHOD=${WEBP_METHOD-6}
@@ -167,6 +169,41 @@ validate_config() {
     validate_nonnegative_int ALLOW_ICO "$ALLOW_ICO" 0 1
     [[ -n ${DIST_DIR-} ]] || die 'DIST_DIR 不可为空'
     [[ $DIST_DIR != *[[:cntrl:]]* ]] || die 'DIST_DIR 不能含换行符或控制字符'
+    if [[ -n ${JSON_DIR+x} ]]; then
+        [[ -n $JSON_DIR ]] || die 'JSON_DIR 不可为空；不要分渠道时删除该设置'
+        [[ $JSON_DIR != *[[:cntrl:]]* ]] || die 'JSON_DIR 不能含换行符或控制字符'
+        validate_path_component JSON_DIR "$JSON_DIR"
+        [[ $JSON_DIR != */* && $JSON_DIR != . && $JSON_DIR != .. ]] || die 'JSON_DIR 必须是渠道根下的直接子目录名，不能含 /、. 或 ..'
+        [[ $JSON_DIR != .* ]] || die 'JSON_DIR 不能以点开头（不要选隐藏或暂存目录）'
+        local fixed_json_path=$PROJECT_DIR/web/$JSON_DIR
+        if [[ -n ${ICON_PROXY_PROJECT_DIR-} || -n ${PROJECT_DIR-} ]]; then
+            local project=${ICON_PROXY_PROJECT_DIR:-${PROJECT_DIR-}}
+            local dist_path=${DIST_DIR}
+            [[ $dist_path == /* ]] || dist_path="$project/$dist_path"
+            local canonical_json_path canonical_dist_path
+            canonical_json_path=$(resolve_output "$fixed_json_path")
+            canonical_dist_path=$(resolve_output "$dist_path")
+            # JSON 在 web/ 下、图片在自己的目录；禁止相同最终目录名，绝不把清单和图片写给同一路径。
+            local dist_leaf=${canonical_dist_path##*/}
+            local json_check_code=0
+            if [[ $JSON_DIR == "$dist_leaf" ]]; then json_check_code=1; fi
+            if (( json_check_code == 1 )); then die 'JSON_DIR 必须和 DIST_DIR（图片目录）分开'; fi
+            # JSON 目录的 web 根必须存在且完全位于项目内，避免渠道路径通过父级软链接逃逸。
+            local json_parent_real
+            json_parent_real=$(resolve_existing "$(dirname -- "$canonical_json_path")")
+            local project_real plain_json_path
+            project_real=$(cd -P -- "$PROJECT_DIR" && pwd -P)
+            plain_json_path="$project_real/web/$JSON_DIR"
+            if [[ $project_real/web != "$(cd -P -- "$project_real/web" && pwd -P)" ]]; then die '渠道根 web 必须是独立项目目录，不能是软链接'; fi
+            if [[ $plain_json_path != "$canonical_json_path" || -L "$plain_json_path" || ! -d "$plain_json_path" ]]; then die 'JSON_DIR 必须是 web 下独立实目录，不能通过软链接指向其他位置'; fi
+            # 渠道名还须与本项目图片目录的最终叶名分开，以防尚未存在的 alias 被重用。
+            if [[ $JSON_DIR == "$dist_leaf" ]]; then die 'JSON_DIR 必须和 DIST_DIR（图片目录）分开'; fi
+            local plain_dist_root
+            plain_dist_root=$(resolve_existing "$(dirname -- "$canonical_dist_path")")
+            local plain_dist_path="$plain_dist_root/$dist_leaf"
+            if [[ $plain_dist_path == "$plain_json_path" ]]; then die 'JSON_DIR 必须和 DIST_DIR（图片目录）分开'; fi
+        fi
+    fi
     if [[ -n ${ICONSET_DIR+x} ]]; then
         validate_path_component ICONSET_DIR "$ICONSET_DIR" 1
         [[ $ICONSET_DIR != /* ]] || die 'ICONSET_DIR 应是相对仓库根目录的路径'

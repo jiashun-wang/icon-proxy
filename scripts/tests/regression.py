@@ -103,11 +103,13 @@ def inside_path(folder):
     return "/".join(quote(p, safe="._+-!~()*,:@;$&") for p in folder.split("/"))
 
 
-def verify_manifest(dest, base, inside, expected):
+def verify_manifest(dest, base, inside, expected, manifests=None):
     """用 Python 独立解码 URL 并核对文件对应关系，不调用被测试的生成器。"""
     # 按文件名可重复的图标集契约分别匹配目录、唯一相对路径和该 URL。
+    assert manifests is not None, '请从隔离测试项目定位渠道清单目录'
     actual = {}
-    for doc_path in sorted(dest.glob("*.json")):
+    assert not list(dest.rglob('*.json'))
+    for doc_path in sorted(manifests.glob("*.json")):
         doc = json.loads(doc_path.read_text(encoding="utf-8"))
         assert set(doc) == {"name", "icons"}
         label = doc["name"]
@@ -139,12 +141,12 @@ def verify_manifest(dest, base, inside, expected):
             assert (dest / ((folder + "/") if folder != ".root" else "") / candidate[1]).is_file()
         actual[label] = doc
     assert len(actual) == len(expected), (actual.keys(), expected.keys())
-    assert sorted(p.name for p in dest.glob("*.json")) == sorted("dist.json" if key == ".root" else key + ".json" for key in expected)
+    expected_manifests = sorted("dist.json" if key == ".root" else key + ".json" for key in expected)
+    assert sorted(p.name for p in manifests.glob("*.json")) == expected_manifests
     for folder, files in expected.items():
         doc_name = "dist.json" if folder == ".root" else folder + ".json"
         document = actual["proxy-" + ("" if folder == ".root" else folder)]
-        assert (dest / doc_name).is_file(), doc_name
-        assert sorted(p.name for p in dest.glob("*.json")) == sorted(("dist.json" if key == ".root" else key + ".json") for key in expected)
+        assert (manifests / doc_name).is_file(), doc_name
         expected_urls = {base + "/" + inside_path("/".join(([folder] if folder != ".root" else []) + full.split("/"))) for full in files.values()}
         assert {entry["url"] for entry in document["icons"]} == expected_urls
     # 按上方独立基线逐个图标集核对输出的文件名、所在目录和网络路径。
@@ -254,11 +256,12 @@ def main():
         work = Path(wd)
         ensure_test_tree(work)
         scripts = work / "project" / "scripts"
+        (work / 'project' / 'web' / 'github').mkdir(parents=True)
         shutil.copytree(ROOT / "scripts", scripts, ignore=shutil.ignore_patterns("__pycache__", "tests"))
         src = work / "upstream"
         original = make_source(src)
         target = work / "dist"
-        (scripts / "config.sh").write_text(f'ICON_BASE_URL="{BASE}"\nDIST_DIR="dist"\nPATH_SEGMENT_PREFIX="proxy-"\nALLOW_ICO=1\nWEBP_LOSSLESS=1\nWEBP_QUALITY=90\nWEBP_METHOD=6\nWEBP_MAX_SIDE=0\n')
+        (scripts / "config.sh").write_text(f'ICON_BASE_URL="{BASE}"\nJSON_DIR="github"\nDIST_DIR="dist"\nPATH_SEGMENT_PREFIX="proxy-"\nALLOW_ICO=1\nWEBP_LOSSLESS=1\nWEBP_QUALITY=90\nWEBP_METHOD=6\nWEBP_MAX_SIDE=0\n')
         # 独立配置文件与脚本自带配置内容相同，以免测试校验一份不同的参数。
         config = write_conf(work / "custom.conf", (scripts / "config.sh").read_text())
         env = os.environ.copy()
@@ -279,7 +282,7 @@ def main():
             "带 空格资源": {"alpha.gif": "nested/alpha.webp", "jpeg.jpg": "nested/jpeg.webp", "four.tiff": "nested/four.webp"},
         }
         # 最终验证版本在用户回归夹具中要复现同一份真实输出树。
-        verify_manifest(target, BASE, "", groups)
+        verify_manifest(target, BASE, "", groups, manifests=work / 'project' / 'web' / 'github')
         expected_paths = {f"{folder}/{new}" if folder != ".root" else new for folder, entries in groups.items() for new in entries.values()}
         actual_webps = {p.relative_to(target).as_posix() for p in target.rglob("*.webp")}
         assert actual_webps == expected_paths, (actual_webps, expected_paths)
@@ -292,7 +295,7 @@ def main():
         assert run("magick", "identify", "-quiet", "-format", "%n", str(target / "空目录" / "good.webp")).stdout.decode() == "1"
         assert run("magick", "identify", "-quiet", "-format", "%w %h", str(target / "浅色 set" / "vector.webp")).stdout.decode() == "14 10"
         # 有损版本可在不改上游的前提下构建；同时验证可选缩放、JPEG 有损画面容差。
-        lossy = write_conf(work / "lossy.conf", f'ICON_BASE_URL="{BASE}"\nPATH_SEGMENT_PREFIX="proxy-"\nWEBP_LOSSLESS=0\nWEBP_MAX_SIDE=8\nALLOW_ICO=1\nWEBP_QUALITY=95\n')
+        lossy = write_conf(work / "lossy.conf", f'ICON_BASE_URL="{BASE}"\nJSON_DIR="github"\nPATH_SEGMENT_PREFIX="proxy-"\nWEBP_LOSSLESS=0\nWEBP_MAX_SIDE=8\nALLOW_ICO=1\nWEBP_QUALITY=95\n')
         out = output(run("bash", str(scripts / "verify.sh"), "--config", str(lossy), "--target", str(target), env=env))
         assert "校验通过" in out, (out, error(run("bash", str(scripts / "verify.sh"), "--config", str(lossy), "--target", str(target), env=env, success=False)))
         rendered = run("magick", "identify", "-quiet", "-format", "%w %h", str(target / "浅色 set" / "vector.webp")).stdout.decode()
@@ -324,6 +327,7 @@ def main():
         assert "不一致" in error(failed) and snapshot(target) == old and snapshot(bad_src) == original_bad
         # 新的项目副本有独立空工作区，用原始坏源真正测试跳过坏图、旧版不回滚。
         bad_proj = work / "bad-project"
+        (bad_proj / 'web' / 'github').mkdir(parents=True)
         shutil.copytree(scripts, bad_proj / "scripts", ignore=shutil.ignore_patterns("__pycache__", "tests"))
         (bad_proj / "scripts" / "config.sh").write_text(config.read_text())
         failed = run("bash", str(bad_proj / "scripts" / "build.sh"), "--config", str(config), "--source", str(bad_src), "--target", str(target), env=env, success=False)
@@ -338,6 +342,7 @@ def main():
         original_ambig = snapshot(ambig)
         # 另一独立项目副本验证两个格式的命名；不复用坏图项目或已校验的官方源工作区。
         ambig_proj = work / 'ambiguous-project'
+        (ambig_proj / 'web' / 'github').mkdir(parents=True)
         shutil.copytree(bad_proj / "scripts", ambig_proj / "scripts")
         ambig_target = work / 'dist-ambiguous'
         run("bash", str(ambig_proj / "scripts" / "build.sh"), "--config", str(config), "--source", str(ambig), "--target", str(ambig_target), env=env)
@@ -347,9 +352,11 @@ def main():
         for mutation in ("json_incomplete", "remove_icon", "change_url", "corrupt_webp", "outside_file", "empty_dir"):
             broken = work / f"broken-{mutation}"
             shutil.copytree(target, broken)
-            doc_path = broken / "空目录.json"
+            # 分开之后，验证图片副本时也应检查项目的渠道 JSON，而不是副本内缺少 JSON 的旧版。
+            doc_path = work / 'project' / 'web' / 'github' / '空目录.json'
             if mutation == "json_incomplete":
-                doc = json.loads(doc_path.read_bytes()); doc["icons"].pop(); doc_path.write_text(json.dumps(doc), encoding="utf-8")
+                # 只修改隔离项目的渠道 JSON，完成后恢复才继续下一项图片副本测试。
+                doc = json.loads(doc_path.read_bytes()); saved_doc = doc_path.read_bytes(); doc["icons"].pop(); doc_path.write_text(json.dumps(doc), encoding="utf-8")
             elif mutation == "remove_icon":
                 (broken / "空目录" / "webp_same.webp").unlink()
             elif mutation == "change_url":
@@ -362,10 +369,13 @@ def main():
                 (broken / "空目录" / "ghost").mkdir()
             failed = run("bash", str(scripts / "verify.sh"), "--config", str(config), "--target", str(broken), success=False)
             assert failed.returncode != 0, mutation
+            if mutation == "json_incomplete":
+                doc_path.write_bytes(saved_doc)
             if mutation == "corrupt_webp":
                 assert any(phrase in error(failed) for phrase in ("校验失败", "cannot", "not an image")), error(failed)
         # 配置的错误值应被拒绝，不能测试成工作区来源不一致；用独立且匹配的本地夹具。
         config_proj = work / 'config-project'
+        (config_proj / 'web' / 'github').mkdir(parents=True)
         shutil.copytree(ambig_proj / "scripts", config_proj / "scripts")
         config_target = work / 'dist-config'
         run("bash", str(config_proj / "scripts" / "build.sh"), "--config", str(config), "--source", str(src), "--target", str(config_target), env=env)

@@ -15,7 +15,7 @@ usage() {
 
   --config FILE       覆盖默认配置（scripts/config.sh）
   --source DIR        覆盖 WebP 转换的源目录（默认 <项目>/data）
-  --target DIR        覆盖整个分发目录（默认 <项目>/dist）
+  --target DIR        覆盖图片分发目录（默认 <项目>/dist，不包含渠道 JSON）
   --skip-existing     已是 WebP 时复制原字节（默认也保留），仍会解码校验
   --render-timeout SEC 栅格解码和单个 SVG 渲染时限（默认 30，1..3600）
   --allow-static-ico  仅导出多尺寸 ICO 的静态最大一帧为 WebP（默认拒绝）
@@ -82,6 +82,18 @@ if [[ -z $TARGET ]]; then
     fi
 fi
 validate_config "$SOURCE" "$TARGET"
+if [[ -n ${JSON_DIR+x} ]]; then
+    JSON_TARGET="$PROJECT_DIR/web/$JSON_DIR"
+    json_parent=$(resolve_existing "$PROJECT_DIR/web")
+    json_path_canonical=$(resolve_output "$JSON_TARGET")
+    source_canonical=$(resolve_output "$SOURCE")
+    target_canonical=$(resolve_output "$TARGET")
+    data_canonical=$(resolve_output "$PROJECT_DIR/data")
+    [[ $json_path_canonical == "$json_parent/$JSON_DIR" ]] || die 'JSON_DIR 的渠道根 web 必须是独立目录，不能通过软链接指向其他位置'
+    [[ $json_path_canonical != "$source_canonical" && $source_canonical != "$json_parent/$JSON_DIR"/* && $json_path_canonical != "$data_canonical" && $json_path_canonical != "$data_canonical"/* ]] || die 'JSON_DIR 不能指向维护用的 data 目录或其内部'
+    [[ $json_path_canonical != "$target_canonical" ]] || die 'JSON_DIR 必须和 TARGET（图片目录）分开'
+    [[ ! -L $JSON_TARGET && ( ! -e $JSON_TARGET || -d $JSON_TARGET ) ]] || die 'JSON 分发目录必须是独立目录，不能是软链接或文件'
+fi
 require_commands find sort cwebp dwebp webpinfo mktemp grep python3
 # 入口前不预检选项：有输入时，真实 cwebp 会先校验并报告不兼容的选项。
 if (( SKIP_WEBP == 0 )); then
@@ -137,6 +149,7 @@ CLEANUP_STAGE=$STAGE
 CLEANUP_WORK=""
 # 可选旧后端仍支持单独运行 cwebp.sh 回归，不参与默认 CLI。
 if [[ ${ICON_PROXY_USE_RESUMABLE:-1} == 0 ]]; then
+    [[ -z ${JSON_DIR+x} ]] || die '分离渠道的 JSON_DIR 需要可续跑转换后端；请启用默认 ICON_PROXY_USE_RESUMABLE=1'
     export ICON_PROXY_WORK="$WORK" ICON_PROXY_STAGE="$STAGE"
 fi
 cleanup() {

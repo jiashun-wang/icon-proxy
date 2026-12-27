@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# 也可以单独校验已生成的 dist；设置 VERIFY_PIXELS=1 再做源图与输出图比对。
+# 可以单独校验 dist；设置 VERIFY_PIXELS=1 再做源图与输出图比对。配置中的渠道 JSON 由 JSON_DIR 指定。
 set -Eeuo pipefail
 umask 022
 SCRIPT_DIR=$(CDPATH= cd -P -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)
@@ -39,6 +39,13 @@ if [[ -z $DIST_OPTION ]]; then
 fi
 validate_config "$TARGET"
 TARGET=$(resolve_existing "$TARGET")
+JSON_TARGET=""
+if [[ -n ${JSON_DIR+x} ]]; then
+    web_root=$(resolve_existing "$PROJECT_DIR/web")
+    JSON_TARGET=$(resolve_existing "$web_root/$JSON_DIR")
+    [[ $(resolve_output "$JSON_TARGET") == "$web_root/$JSON_DIR" ]] || die 'JSON_DIR 的渠道根 web 必须是独立目录，不能通过软链接指向其他位置'
+    [[ $JSON_TARGET != "$TARGET" && $JSON_TARGET != "$TARGET"/* && $TARGET != "$JSON_TARGET"/* ]] || die 'JSON_DIR 与图片目录不能在彼此内部，请分别使用独立目录'
+fi
 TEMP_SOURCE=""
 cleanup_verify() { if [[ -n $TEMP_SOURCE && -d $TEMP_SOURCE ]]; then rmdir -- "$TEMP_SOURCE"; fi; }
 trap cleanup_verify EXIT
@@ -55,6 +62,7 @@ fi
 if [[ -n ${VERIFY_SOURCE:-} ]] || [[ -d $PROJECT_DIR/data ]]; then validate_paths "$SOURCE" "$TARGET"; fi
 require_commands webpinfo python3
 export ICON_PROXY_TARGET="$TARGET" ICON_PROXY_VERIFIED_SOURCE="$SOURCE"
+if [[ -n $JSON_TARGET ]]; then export ICON_PROXY_JSON_TARGET="$JSON_TARGET"; else unset ICON_PROXY_JSON_TARGET; fi
 export ICON_PROXY_VERIFY_PIXELS="${VERIFY_PIXELS:-0}"
 export ICONSET_DIR="${ICONSET_DIR-.}" ICON_BASE_URL PATH_SEGMENT_PREFIX WEBP_MAX_SIDE
 export WEBP_LOSSLESS WEBP_QUALITY

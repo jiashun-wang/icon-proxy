@@ -1,6 +1,6 @@
 # Icon Proxy · WebP 可分发图标集
 
-上游 `data/` 保持原样。脚本读取其中的图标，在隔离的暂存目录生成 **与上游同名的图标集目录 + 独立的同基础名称 JSON 清单**，校验通过后再换入 `dist/`。源文件、扩展名之外的图片名称、图标集的相对路径均保留；已是 WebP 的图片逐字节复用。
+上游 `data/` 保持原样。脚本读取其中的图标，在隔离的暂存目录生成与上游同名的 `dist/` 图标集目录，以及单独的渠道 JSON 清单；校验通过后，图片换入 `dist/`、清单换入对应渠道目录。默认 GitHub 渠道是 `web/github/`。源文件、扩展名之外的图片名称、图标集的相对路径均保留；已是 WebP 的图片逐字节复用。
 
 ## 一条命令全量构建
 
@@ -24,26 +24,28 @@ make clean                        # 可选：删除本项目的分发目录（�
 
 ### 批量修改 JSON 的 baseURL 和目录
 
-改 [scripts/config.sh](/Users/wjs/Desktop/个人技术开发项目/icon-proxy/scripts/config.sh) 里的 `ICON_BASE_URL`，**不重编码 WebP**，然后运行：
+改 [scripts/config.sh](/Users/wjs/Desktop/个人技术开发项目/icon-proxy/scripts/config.sh) 里的 `ICON_BASE_URL`，**不重编码 WebP**。渠道目录启用后，离线改写请用一份 JSON 目录的副本，并通过 `TARGET` 明确指向副本（不在 `data` 或 `dist` 内），例如旧式自包含分发副本；以下命令仅用于这种目录。若要在已迁到渠道的清单上改 URL，先复制清单目录到独立位置，再指向该副本。
 
 ```sh
-make rewrite-json                                  # 预览：列出将更新 URL 的 JSON
-make rewrite-json REWRITE_DRY_RUN=0                # 确认后写入 JSON
+make rewrite-json TARGET="$PWD/other/old-publish"                         # 预览
+make rewrite-json TARGET="$PWD/other/old-publish" REWRITE_DRY_RUN=0       # 写入该副本
 ```
 
-默认从现有 JSON 及其图片位置推导旧 URL 根；**不会将已改成新发布地址的 `ICON_BASE_URL` 当作旧地址比较**。旧清单即使仍用编码或带前缀的名称，也能按实际图片目录定位后迁移；迁移后使用文件夹原名对应的 JSON 文件名，磁盘图片不动。标准配置无需 `ICONSET_DIR`，一次迁移后，再次预览应显示无需修改。
+在自包含旧清单副本中从现有 JSON 及其图片位置推导旧 URL 根；**不会将已改成新发布地址的 `ICON_BASE_URL` 当作旧地址比较**。旧清单即使仍用编码或带前缀的名称，也能按实际图片目录定位后迁移；迁移后使用文件夹原名对应的 JSON 文件名，磁盘图片不动。标准配置无需 `ICONSET_DIR`，一次迁移后，再次预览应显示无需修改。
 
 - 只改目标 URL：用 `REWRITE_BASE_URL` 临时覆盖配置；目标路径可含公共目录，用 `REWRITE_ICONSET_DIR="CDN/Pack"`，不再套用旧配置的目录作 URL 路径。`REWRITE_ICONSET_DIR="."` 表示无额外 URL 目录。
 - 改清单名称前缀：增加 `REWRITE_RENAME_PREFIX=1 REWRITE_PREFIX=新前缀`；也可把 `REWRITE_PREFIX` 设为空来去掉前缀。需要自定义新目录尾名时用 `REWRITE_RENAME_SET=名称`，会更新简单 `name` 与对应清单文件名。
 - 自动推导仅接受有明确对应关系的清单。复杂自定义布局、不同旧 URL 根，或使用显式旧 `REWRITE_RENAME_SET` 等的旧编码名称时，请显式给出旧地址和旧普通布局中的 URL 目录：
 
 ```sh
-make rewrite-json \
+make rewrite-json TARGET="$PWD/other/old-publish" \
   REWRITE_OLD_BASE_URL="https://old.example.com" REWRITE_OLD_ICONSET_DIR="IconSet/Color" \
   REWRITE_BASE_URL="https://new.example.com" REWRITE_ICONSET_DIR="CDN/Pack"
 ```
 
 `REWRITE_OLD_BASE_URL` 省略时由现有 JSON 推导。提供旧 URL 但省略 `REWRITE_OLD_ICONSET_DIR` 时，路径前的公共目录直接写在旧 URL 中（等效 `.`）。`REWRITE_OLD_*` 只用于核对旧清单 URL，不会把旧值写回配置。`make rewrite-json` 不改 `data/`、不改图片、不运行转换器。**改完 URL 后不要直接再次运行 `make`**，它会重建分发图及清单；用新配置运行 `make verify` 检查。
+
+`JSON_DIR="github"`（配置值只是 `web/` 下的渠道目录名）将 JSON 发布到独立的 `web/github/`；默认图片目录 `dist/` **不再含 JSON**。其他 `web/` 渠道目录不会被改写；当前只配置 GitHub，Cloudflare、ESA 和 123pan 尚未配置各自链接规则。改 `JSON_DIR` 后重新发布只替换该渠道的清单目录，同一构建缓存可复用。不设置 `JSON_DIR` 的旧配置仍在图片目录内生成清单，适合自包含的独立分发。
 
 每次构建只将校验通过的 WebP 纳入候选产物；已确认输出和源指纹保留在项目的 `.icon-proxy-build/`，不要手工修改。正常重跑也校验源指纹和逐张输出校验码，只转换未完成项；修改源图后拒绝混用旧缓存，也不能以一次成功构建的同目录缓存代替后续另一组源图。转换耗时与图片数量不同，不能单凭终端停一行判断卡死；确认旧构建已退出后再运行，避免同时运行两个转换进程。失败项不会阻断其他图片的转换，处理后清理报告再复用同一命令。
 
@@ -59,7 +61,7 @@ make rewrite-json \
 bash scripts/build.sh
 ```
 
-会生成 `dist/<图标集>/<原相对路径>.webp` 及 `dist/<图标集>.json`。每个 JSON 使用 [QureColor-All.json](https://raw.githubusercontent.com/Koolson/Qure/refs/heads/master/Other/QureColor-All.json) 的 `name` / `icons` 字段和 `name` / `url` 条目结构：
+默认会生成 `dist/<图标集>/<原相对路径>.webp`，JSON 位于 `web/github/<图标集>.json`，**不在 `dist/` 内**。图片 URL 仍以 `ICON_BASE_URL` 指向的图片目录为根；更改 JSON 存放渠道不改变图片路径。每个 JSON 使用 [QureColor-All.json](https://raw.githubusercontent.com/Koolson/Qure/refs/heads/master/Other/QureColor-All.json) 的 `name` / `icons` 字段和 `name` / `url` 条目结构：
 
 ```json
 {
@@ -77,17 +79,18 @@ bash scripts/build.sh
 通常只需要编辑 [scripts/config.sh](scripts/config.sh)：
 
 ```sh
-# 远端仓库内图标集所在目录；也是 dist 下的目录名。
-ICONSET_DIR="IconSet/Color"
+# 图片在仓库 dist/ 下；JSON 单独放在本配置指定的渠道目录。
+DIST_DIR="dist"
+JSON_DIR="github"
 
 # 仅图片 URL 前缀，结尾无需斜杠。可换成 https://example.com/icons、assets 或 /icons。
-ICON_BASE_URL="https://raw.githubusercontent.com/Koolson/Qure/master"
+ICON_BASE_URL="https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist"
 
-# 可选：自定义 JSON 路径段的名称前缀。<前缀><图标集目录名>.json
+# 可选 JSON 的 name 前缀；不改磁盘上的文件夹或 JSON 文件名。
 PATH_SEGMENT_PREFIX=""
 ```
 
-目录与 URL 的规则是：`<ICON_BASE_URL>/<ICONSET_DIR>/<相对于图标集的路径>/<原文件名>.webp`。前缀可含端口或路径，不进行 URL 解码、路径规范化或额外的目录创建。
+`JSON_DIR` 是 `web/` 下的直接子目录名，不能带 `/`、`.`、`..`，也不能与图片根重叠；留空是报错。`JSON_DIR="github"` 生成 `web/github/<图标集>.json`；`JSON_DIR="CDN-ESA"` 等等价于另配目标渠道目录。配置不设置 `JSON_DIR` 时，JSON 仍生成在图片目录下。目录与 URL 的规则是：`<ICON_BASE_URL>/<图标集文件夹>/<文件夹内相对路径>/<原文件名>.webp`；`data/` 根目录的图片为 `<ICON_BASE_URL>/<原文件名>.webp`。JSON 所在的渠道目录不属于 URL 规则的一部分。前缀可含端口或路径，不进行 URL 解码、路径规范化或额外的目录创建。
 
 需要保留多套分发配置时，复制配置，只写不同的字段，然后通过 `--config` 传入；不必修改默认配置：
 
@@ -104,7 +107,7 @@ bash scripts/build.sh --config my-release.sh
 bash scripts/verify.sh --config my-release.sh
 ```
 
-也可运行 `bash scripts/launch.sh`，用于从其他目录或调度器调用。`--target DIR` 可指定整个分发目录，`--source DIR` 可指定另外一份同结构的源数据；也可以只读验证已有的分发目录：`bash scripts/verify.sh --target DIR`。自定义配置按 shell 语法加载，应只由自己维护；JSON 的 `name` 和所有 URL 都来自配置及实际产物，**不保留参考文件里的 Qure 名称或 URL 前缀**。
+上例没有设置 `JSON_DIR`，是 `releases/color/` 内的自包含分发。要另存 JSON 到渠道，需在配置里写 `JSON_DIR="..."` 并由项目 `web/` 承载；默认的 `github` 只是清单分发目录的名称，图片 URL 仍来自 `ICON_BASE_URL`。`--target DIR` 始终指向图片目录；`--source DIR` 可指定另一份同结构的源数据。也可以只读验证所配置的图片目录和对应渠道 JSON：`bash scripts/verify.sh --target DIR`（渠道由同一配置决定）。自定义配置按 shell 语法加载，应由自己维护；JSON 的 `name` 和所有 URL 来自配置及实际产物，不保留参考文件里 Qure 的名称或 URL 前缀。
 
 ## 格式与画质
 

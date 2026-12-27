@@ -120,6 +120,12 @@ def find_source(source, folder, stem):
 
 def verify():
     dest = Path(os.environ["ICON_PROXY_TARGET"]).resolve(strict=True)
+    manifests = Path(os.environ.get("ICON_PROXY_JSON_TARGET", str(dest))).resolve(strict=True)
+    if not manifests.is_dir():
+        fail(f"JSON 分发路径不是目录：{manifests}")
+    separated = manifests != dest
+    if separated and (manifests.is_relative_to(dest) or dest.is_relative_to(manifests)):
+        fail("JSON 目录和图片目录不能在彼此内部；请分别使用独立目录")
     source = Path(os.environ["ICON_PROXY_VERIFIED_SOURCE"]).resolve(strict=True)
     # 磁盘目录是实际图标集相对路径；ICON_BASE_URL 仅拼接网络地址。
     base = os.environ["ICON_BASE_URL"].rstrip("/")
@@ -144,13 +150,15 @@ def verify():
             if rel.parts[0].startswith(".") and rel.name != ".DS_Store":
                 fail(f"存在暂存文件或隐藏文件：{rel}")
             if p.suffix == ".json" and p.parent != dest:
-                fail(f"JSON 只能位于分发根目录：{rel}")
+                fail(f"JSON 只能位于清单目录根：{rel}")
             root_files[rel.as_posix()] = p
     image_paths = sorted(rel for rel in root_files if rel.endswith(".webp"))
     for rel, path in root_files.items():
         if path.suffix == ".json":
+            if separated:
+                fail(f"清单与图片分开时，图片目录内不应有 JSON：{rel}")
             if path.parent != dest:
-                fail(f"JSON 应位于分发根目录：{rel}")
+                fail(f"JSON 应位于清单目录根：{rel}")
         elif path.suffix != ".webp":
             fail(f"存在非预期文件：{rel}")
     if not image_paths:
@@ -198,7 +206,15 @@ def verify():
     # 每个图标集有一份清单；嵌套同级文件可以共享末级名称，判定依赖各份清单的完整 URL。
     labels_used = {}
     docs = {}
-    for m in sorted(dest.glob("*.json")):
+    if separated:
+        for p in manifests.rglob("*"):
+            if p.is_symlink():
+                fail(f"清单目录不能含软链接：{p.relative_to(manifests)}")
+            if p.is_file() and p.suffix != ".json" and p.name != ".DS_Store":
+                fail(f"清单目录存在非 JSON 文件：{p.relative_to(manifests)}")
+            if p.is_dir() and p.relative_to(manifests).parts[0].startswith("."):
+                fail(f"清单目录存在隐藏临时目录：{p.relative_to(manifests)}")
+    for m in sorted(manifests.glob("*.json")):
         try:
             doc = json.loads(m.read_text(encoding="utf-8"))
         except (UnicodeError, json.JSONDecodeError) as exc:
@@ -234,7 +250,7 @@ def verify():
             name, url = e["name"], e["url"]
             if "/" in name or "\\" in name or name in {"", ".webp", "..webp"} or not name.endswith(".webp") or any(ord(c) < 32 for c in name):
                 fail(f"不安全的图标名称：{m.name}：{name!r}")
-            # URL 路径包含实际图标集目录；根目录图片没有额外的目录前缀。
+            # URL 路径指向图片根；JSON 可以单独放在分发渠道目录，不改变链接前缀。
             candidates = []
             for folder, entries in expected.items():
                 for full in entries:

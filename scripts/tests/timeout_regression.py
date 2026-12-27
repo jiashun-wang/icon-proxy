@@ -2,6 +2,7 @@
 """隔离测试：超时即终止并报告、跳过损坏项、恢复后复用成功产物、改源拒绝旧缓存。"""
 import os
 from pathlib import Path
+import json
 import shutil
 import subprocess
 import sys
@@ -22,10 +23,10 @@ def main():
     root = Path(tempfile.mkdtemp(prefix='icon-safe-resume-'))
     try:
         proj, src, out = root/'project', root/'source'/'set', root/'out'
-        proj.mkdir(); src.mkdir(parents=True); out.mkdir()
+        proj.mkdir(); src.mkdir(parents=True); (proj/'web'/'test').mkdir(parents=True); out.mkdir()
         shutil.copytree(Path(__file__).resolve().parent.parent, proj/'scripts', ignore=shutil.ignore_patterns('__pycache__', 'tests'))
         conf = root/'conf.sh'
-        conf.write_text('ICON_BASE_URL="https://example.test"\nICONSET_DIR="assets"\nWEBP_LOSSLESS=1\nALLOW_ICO=1\n')
+        conf.write_text('ICON_BASE_URL="https://example.test"\nJSON_DIR="test"\nWEBP_LOSSLESS=1\nALLOW_ICO=1\n')
         rsvg = shutil.which('rsvg-convert')
         wrapper = root/'rsvg-convert'
         svg = '<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12"><rect width="12" height="12" fill="blue"/></svg>'
@@ -40,7 +41,7 @@ def main():
         report = (root/'failed.tsv').read_text()
         assert 'slow.svg' in report and '超过 1 秒' in report, (p.stderr, report)
         assert 'fast.svg' not in report, report
-        assert (out/'old.txt').read_text() == 'keep' and not list(out.rglob('*.webp'))
+        assert (out/'old.txt').read_text() == 'keep' and not list(out.rglob('*.webp')) and not list((proj/'web'/'test').glob('*.json'))
         cached = proj/'.icon-proxy-build/stage/set/fast.webp'
         assert cached.is_file(); before = cached.stat().st_mtime_ns
         # 同一显式报告路径已保留供排查，处理好失败项后可清理再续跑。
@@ -53,7 +54,9 @@ def main():
         assert not (root/'failed.tsv').exists() and not (out/'old.txt').exists()
         assert cached.stat().st_mtime_ns == before, '已校验的 fast.webp 应复用，不再次渲染'
         assert sorted(item.name for item in out.rglob('*.webp')) == ['fast.webp', 'slow.webp']
-        assert len(list(out.glob('*.json'))) == 1
+        assert not list(out.glob('*.json')) and (proj/'web'/'test'/'set.json').is_file()
+        published = json.loads((proj/'web'/'test'/'set.json').read_text(encoding='utf-8'))
+        assert published == {'name': 'set', 'icons': [{'name': name, 'url': f'https://example.test/set/{name}'} for name in ('fast.webp', 'slow.webp')]}, published
         print('超时、失败报告及成功后重试发布：通过')
         return 0
     finally:

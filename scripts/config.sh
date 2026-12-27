@@ -14,7 +14,8 @@ ICON_BASE_URL="https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/di
 # 例如 PATH_SEGMENT_PREFIX=icon- 生成 icon-<图标集目录名>.json。
 PATH_SEGMENT_PREFIX=""
 
-# 默认 --target 在 dist/；可换成其他独立输出目录。
+# 图片位于 dist/；JSON 单独放在渠道目录，必须与 dist 分开，按文件夹原名生成。
+JSON_DIR="github"
 DIST_DIR="dist"
 
 # 有损 WebP 默认设置。要无损转码可改为 1；不会放大原图片。
