@@ -43,7 +43,7 @@ def main():
     p=ArgumentParser();p.add_argument('source',type=Path);p.add_argument('work',type=Path);p.add_argument('target',type=Path);p.add_argument('--config',type=Path,required=True);args=p.parse_args()
     source,work,target=args.source.resolve(strict=True),args.work.resolve(strict=True),args.target.resolve()
     rows=json.loads((work/'images.json').read_text(encoding='utf-8'))
-    if (work/'source.sha256').read_text().strip()!=source_digest(source):raise ValueError('源目录与转换校验时不同；不发布')
+    if (work/'source.sha256').read_text().strip().partition('-')[0]!=source_digest(source):raise ValueError('源目录与转换校验时不同；不发布')
     for r in rows:
         out=work/'stage'/r['target'];fp=work/'checks'/f'{r["index"]}.sha256'
         if r.get('state')!='complete' or not out.is_file() or out.is_symlink() or not valid_image(out) or not fp.is_file() or checksum(out)!=fp.read_text().strip():raise ValueError(f'未完成或输出与校验记录不同：{r["target"]}')
@@ -109,7 +109,7 @@ def main():
                 raise ValueError(f'{channel}: 重复 JSON 文件名：{name}（根目录图标用 dist.json；请避免同时存在名为 dist 的顶层文件夹）')
             (staging_manifests / name).write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
         env = os.environ.copy()
-        env.update(ICON_PROXY_TARGET=str(release), ICON_PROXY_JSON_TARGET=str(staging_manifests), ICON_PROXY_VERIFIED_SOURCE=str(source), ICONSET_DIR='.', ICON_BASE_URL=base_url, PATH_SEGMENT_PREFIX=cfg['prefix'], WEBP_MAX_SIDE=cfg['max_side'], ICON_PROXY_VERIFY_PIXELS='0')
+        env.update(ICON_PROXY_TARGET=str(release), ICON_PROXY_JSON_TARGET=str(staging_manifests), ICON_PROXY_VERIFIED_SOURCE=str(source), ICONSET_DIR='.', ICON_BASE_URL=base_url, PATH_SEGMENT_PREFIX=cfg['prefix'], WEBP_MAX_SIDE=cfg['max_side'], WEBP_SVG_MIN_SIZE=cfg['svg_min_size'], ICON_PROXY_VERIFY_PIXELS='0')
         env.pop('VERIFY_PIXELS', None)
         checked = subprocess.run([sys.executable, str(ROOT / 'lib' / 'verify.py')], env=env, stdin=subprocess.DEVNULL)
         if checked.returncode:

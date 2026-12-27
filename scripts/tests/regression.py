@@ -293,19 +293,22 @@ def main():
         out = run("magick", "identify", "-quiet", "-format", "%w %h %m", str(target / "空目录" / "named_icon.webp")).stdout.decode()
         assert out == "12 12 WEBP", out
         assert run("magick", "identify", "-quiet", "-format", "%n", str(target / "空目录" / "good.webp")).stdout.decode() == "1"
-        assert run("magick", "identify", "-quiet", "-format", "%w %h", str(target / "浅色 set" / "vector.webp")).stdout.decode() == "14 10"
+        first_svg_render = run("magick", "identify", "-quiet", "-format", "%w %h", str(target / "浅色 set" / "vector.webp")).stdout.decode()
+        assert first_svg_render == "512 366", first_svg_render  # 矢量图按小画布的最长边 512px 放大，保持原比例。
         # 有损版本可在不改上游的前提下构建；同时验证可选缩放、JPEG 有损画面容差。
         lossy = write_conf(work / "lossy.conf", f'ICON_BASE_URL="{BASE}"\nJSON_DIR="github"\nPATH_SEGMENT_PREFIX="proxy-"\nWEBP_LOSSLESS=0\nWEBP_MAX_SIDE=8\nALLOW_ICO=1\nWEBP_QUALITY=95\n')
         out = output(run("bash", str(scripts / "verify.sh"), "--config", str(lossy), "--target", str(target), env=env))
         assert "校验通过" in out, (out, error(run("bash", str(scripts / "verify.sh"), "--config", str(lossy), "--target", str(target), env=env, success=False)))
         rendered = run("magick", "identify", "-quiet", "-format", "%w %h", str(target / "浅色 set" / "vector.webp")).stdout.decode()
-        assert rendered == "14 10", rendered  # 单独 verify 不改图片，只读验证当前配置下的 URL 契约。
+        assert rendered == "512 366", rendered  # 单独 verify 不改图片，只读验证当前配置下的 URL 契约。
         # 新配置的视觉设置需生效：来源已改，不能沿用旧尺寸缓存；用独立目标见证重建。
         changed_target = work / 'dist-lossy'
         run("bash", str(scripts / "build.sh"), "--config", str(lossy), "--source", str(src), "--target", str(changed_target), env=env)
         out = output(run("bash", str(scripts / "verify.sh"), "--config", str(lossy), "--target", str(changed_target), env=env))
         assert "校验通过" in out, (out, error(run("bash", str(scripts / "verify.sh"), "--config", str(lossy), "--target", str(changed_target), env=env, success=False)))
         assert run("magick", "identify", "-quiet", "-format", "%w %h", str(changed_target / "浅色 set" / "a.webp")).stdout.decode() == "8 8"
+        downscaled_svg = run("magick", "identify", "-quiet", "-format", "%w %h", str(changed_target / "浅色 set" / "vector.webp")).stdout.decode()
+        assert downscaled_svg == "8 8", downscaled_svg  # 对已有尺寸限制的 SVG 原尺寸重渲染后，由 cwebp 限制最大边。
         assert run("magick", "identify", "-quiet", "-format", "%w %h", str(changed_target / "带 空格资源" / "nested" / "jpeg.webp")).stdout.decode() == "8 8"
         assert len(list((changed_target / "空目录").glob("*.webp"))) == 4
         target = changed_target

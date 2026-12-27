@@ -23,7 +23,11 @@ ICON_CHANNEL_gitcode_BASE_URL="https://raw.gitcode.com/jiashun-wang/icon-proxy/r
 JSON_DIR="github"
 DIST_DIR="dist"
 
-# 有损 WebP 默认设置。要无损转码可改为 1；不会放大原图片。
+# SVG 矢量渲染目标：过小的原生画布放大到至少此尺寸（最长边 ≥ 此值），已有 WEBP_MAX_SIDE 时以它为输出上限。
+# 0 恢复各 SVG 的原尺寸。单独的 SVG 份数、大小阈值不由这里控制。
+SVG_MIN_SIZE=512
+
+# 有损 WebP 默认设置。要无损转码可改为 1；栅格原图不放大，SVG 遵循上面的矢量化尺寸。
 WEBP_LOSSLESS=0
 WEBP_QUALITY=90
 WEBP_METHOD=6

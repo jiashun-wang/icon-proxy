@@ -39,7 +39,7 @@ def run(args, seconds, detail, env=None):
         raise ValueError(f'{args[0]} 退出 {status}：{message[:350]}')
 
 
-def render(source, decoded, seconds, detail, max_side=0):
+def render(source, decoded, seconds, detail, max_side=0, svg_min_size=0):
     with source.open('rb') as f:
         sample = f.read(1024)
     kind = 'svg' if source.suffix.lower() in ('.svg', '.svgz') and b'<' in sample else ('ico' if source.suffix.lower() == '.ico' else 'raster')
@@ -58,13 +58,22 @@ def render(source, decoded, seconds, detail, max_side=0):
         args = ['rsvg-convert', '--keep-image-data']
         if max_side:
             args += ['--width', str(max_side), '--height', str(max_side)]
+        elif svg_min_size:
+            scale = subprocess.run([
+                sys.executable, str(Path(__file__).with_name('svg_target.py')), str(source),
+                '--min-side', str(svg_min_size),
+            ], stdin=subprocess.DEVNULL, capture_output=True, text=True, timeout=seconds)
+            if scale.returncode:
+                raise ValueError(scale.stderr.strip() or '无法计算 SVG 渲染比例')
+            args += scale.stdout.split()
         args += ['--format', 'png', '--output', str(decoded), '--', str(source)]
     else:
         args = ['magick', '-limit', 'thread', '2', '-limit', 'map', '512MiB',
                 '-define', 'png:exclude-chunks=date,time', str(source),
-                '-background', 'none', '-alpha', 'on', '-strip', 'PNG32:' + str(decoded)]
+                '-background', 'none', '-alpha', 'on', '-strip']
         if max_side:
             args += ['-resize', f'{max_side}x{max_side}>']
+        args += ['PNG32:' + str(decoded)]
     decoded.unlink(missing_ok=True)
     run(args, seconds, detail)
     if not decoded.is_file():
@@ -87,8 +96,10 @@ def main():
     if max_side:
         args += ['-resize', str(max_side), str(max_side)]
     try:
+        scratch.mkdir(parents=True, exist_ok=True)
         if not Path(detail).exists(): Path(detail).write_text('',encoding='utf-8')
-        kind = render(source, decode, seconds, detail, max_side)
+        svg_min_size = int(os.environ.get('WEBP_SVG_MIN_SIZE', '512'))
+        kind = render(source, decode, seconds, detail, max_side, svg_min_size)
         encoded.unlink(missing_ok=True)
         command = args + [str(decode), '-o', str(encoded)]
         run(command, max(10, seconds), detail, env=os.environ.copy())

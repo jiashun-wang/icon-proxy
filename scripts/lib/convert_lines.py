@@ -51,6 +51,7 @@ def main():
         return item, True, ''
 
     # 同 stem 的第二份使用内部 #2 目标，发布阶段再合入原名的 JSON，源文件不改动。
+    section=os.environ.get('WEBP_LOSSLESS')=='1' and f"lossless-m{os.environ['WEBP_METHOD']}-{os.environ.get('WEBP_MAX_SIDE','0')}-svg{os.environ.get('WEBP_SVG_MIN_SIZE','512')}" or f"q{os.environ.get('WEBP_QUALITY','90')}-m{os.environ.get('WEBP_METHOD','6')}-{os.environ.get('WEBP_MAX_SIDE','0')}-svg{os.environ.get('WEBP_SVG_MIN_SIZE','512')}"
     failed = []
     started = time.monotonic()
     with ThreadPoolExecutor(max_workers=threads) as executor:
@@ -65,16 +66,19 @@ def main():
             item, ok, error = f.result()
             if ok:
                 item['state'] = 'complete'; item['output'] = item['target']
+                item['codec'] = section
+                if item['source']['format'] == 'svg' and int(os.environ.get('WEBP_SVG_MIN_SIZE', '0')) > 0:
+                    item['rendered_min_size'] = int(os.environ['WEBP_SVG_MIN_SIZE'])
                 print(f'  [{item["index"]}/{len(images)}] {item["target"]}', flush=True)
             else:
                 item['state'] = 'failed'; item['error'] = error
                 failed.append(item); print(f'  跳过 [{item["index"]}/{len(images)}] {item["source"]["relative"]}：{error}', flush=True)
     for item in images:
-        if item['state']=='complete':
-            sumfile=work/'checks'/(str(item['index'])+'.sha256')
-            sumfile.parent.mkdir(exist_ok=True)
-            import hashlib
-            out=stage/item['target']
+        if item['state']!='complete': continue
+        sumfile=work/'checks'/(str(item['index'])+'.sha256')
+        sumfile.parent.mkdir(exist_ok=True)
+        import hashlib
+        out=stage/item['target']
         if not out.is_file() or out.is_symlink() or out.stat().st_size<16:
             item['state']='failed'; item['error']='结果文件不存在或不安全'
         else:

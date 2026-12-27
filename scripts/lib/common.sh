@@ -67,7 +67,7 @@ load_config() {
     local channel_old
     for channel_old in ${!ICON_CHANNEL_@}; do unset "$channel_old"; done
     declare -gA ICON_CHANNEL_BASE_URLS=()
-    unset ICONSET_DIR ICON_BASE_URL PATH_SEGMENT_PREFIX DIST_DIR JSON_DIR ICON_CHANNEL_NAMED_BASES WEBP_LOSSLESS WEBP_QUALITY WEBP_METHOD WEBP_MAX_SIDE ALLOW_ICO
+    unset ICONSET_DIR ICON_BASE_URL PATH_SEGMENT_PREFIX DIST_DIR JSON_DIR ICON_CHANNEL_NAMED_BASES WEBP_LOSSLESS WEBP_QUALITY WEBP_METHOD WEBP_MAX_SIDE WEBP_SVG_MIN_SIZE ALLOW_ICO
     local active_config
     if [[ -n ${1-} ]]; then active_config=$1; else active_config=$CONFIG; fi
     # shellcheck disable=SC1090
@@ -106,6 +106,7 @@ load_config() {
     WEBP_QUALITY=${WEBP_QUALITY-90}
     WEBP_METHOD=${WEBP_METHOD-6}
     WEBP_MAX_SIDE=${WEBP_MAX_SIDE-0}
+    WEBP_SVG_MIN_SIZE=${WEBP_SVG_MIN_SIZE-512}
     ALLOW_ICO=${ALLOW_ICO-0}
 }
 
@@ -193,6 +194,7 @@ validate_config() {
     validate_nonnegative_int WEBP_QUALITY "$WEBP_QUALITY" 0 100
     validate_nonnegative_int WEBP_METHOD "$WEBP_METHOD" 0 6
     validate_nonnegative_int WEBP_MAX_SIDE "$WEBP_MAX_SIDE" 0 100000
+    validate_nonnegative_int WEBP_SVG_MIN_SIZE "$WEBP_SVG_MIN_SIZE" 0 100000
     validate_nonnegative_int ALLOW_ICO "$ALLOW_ICO" 0 1
     [[ -n ${DIST_DIR-} ]] || die 'DIST_DIR 不可为空'
     [[ $DIST_DIR != *[[:cntrl:]]* ]] || die 'DIST_DIR 不能含换行符或控制字符'
@@ -349,8 +351,8 @@ check_encoder_options() {
         die 'cwebp 无法用当前配置探测合成图片'
     }
     rm -f -- "$probe" "$sample"
-    printf '编码设置：quality=%s，method=%s，lossless=%s，alpha_q=100，不改原分辨率%s\n' \
-        "$WEBP_QUALITY" "$WEBP_METHOD" "$WEBP_LOSSLESS" "$( (( WEBP_MAX_SIDE > 0 )) && printf '；仅限最大边为 %spx 的缩放' "$WEBP_MAX_SIDE" || true )"
+    printf '编码设置：quality=%s，method=%s，lossless=%s，alpha_q=100，栅格不改原分辨率%s；SVG 矢量化最小最长边：%spx\n' \
+        "$WEBP_QUALITY" "$WEBP_METHOD" "$WEBP_LOSSLESS" "$( (( WEBP_MAX_SIDE > 0 )) && printf '；仅限最大边为 %spx 的缩放' "$WEBP_MAX_SIDE" || true )" "$WEBP_SVG_MIN_SIZE"
     printf 'CWebP：%s\n' "$(cwebp -version)"
 }
 

@@ -63,12 +63,13 @@ validate_nonnegative_int OPTIONS_RENDER_ATTEMPTS "$OPTIONS_RENDER_ATTEMPTS" 1 10
 if [[ -n ${ICON_PROXY_RENDER_TIMEOUT+x} ]]; then validate_nonnegative_int ICON_PROXY_RENDER_TIMEOUT "$ICON_PROXY_RENDER_TIMEOUT" 1 3600; fi
 if [[ -n ${ICON_PROXY_RENDER_ATTEMPTS+x} ]]; then validate_nonnegative_int ICON_PROXY_RENDER_ATTEMPTS "$ICON_PROXY_RENDER_ATTEMPTS" 1 10; fi
 # 配置路径未解析前，明确拒绝环境预设的无效测试值；环境参数优先于默认配置。
-for key in WEBP_LOSSLESS WEBP_QUALITY WEBP_METHOD WEBP_MAX_SIDE ALLOW_ICO; do
+for key in WEBP_LOSSLESS WEBP_QUALITY WEBP_METHOD WEBP_MAX_SIDE WEBP_SVG_MIN_SIZE ALLOW_ICO; do
     if [[ -n ${!key+x} ]]; then
         case $key in
             WEBP_QUALITY) validate_nonnegative_int WEBP_QUALITY "$WEBP_QUALITY" 0 100 ;;
             WEBP_METHOD) validate_nonnegative_int WEBP_METHOD "$WEBP_METHOD" 0 6 ;;
             WEBP_MAX_SIDE) validate_nonnegative_int WEBP_MAX_SIDE "$WEBP_MAX_SIDE" 0 100000 ;;
+            WEBP_SVG_MIN_SIZE) validate_nonnegative_int WEBP_SVG_MIN_SIZE "$WEBP_SVG_MIN_SIZE" 0 100000 ;;
             *) validate_nonnegative_int "$key" "${!key}" 0 1 ;;
         esac
     fi
@@ -197,7 +198,7 @@ if [[ ${ICON_PROXY_USE_RESUMABLE:-1} == 0 ]]; then
     build_images
 elif [[ ${ICON_PROXY_USE_RESUMABLE:-1} == 1 ]]; then
     if [[ "${ICON_PROXY_USE_RESUMABLE:-1}" == 1 ]]; then
-        export WEBP_QUALITY=$WEBP_QUALITY WEBP_METHOD=$WEBP_METHOD WEBP_LOSSLESS=$WEBP_LOSSLESS WEBP_MAX_SIDE=$WEBP_MAX_SIDE ALLOW_ICO=$ALLOW_ICO
+        export WEBP_QUALITY=$WEBP_QUALITY WEBP_METHOD=$WEBP_METHOD WEBP_LOSSLESS=$WEBP_LOSSLESS WEBP_MAX_SIDE=$WEBP_MAX_SIDE WEBP_SVG_MIN_SIZE=$WEBP_SVG_MIN_SIZE ALLOW_ICO=$ALLOW_ICO
     fi
     export RENDER_TIMEOUT=$ICON_PROXY_RENDER_TIMEOUT WORKERS=${ICON_PROXY_WORKERS:-2}
     # 编码参数从脚本已加载的配置导出，避免 CLI 继承到旧值。

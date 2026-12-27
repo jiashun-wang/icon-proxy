@@ -6,6 +6,7 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import sys
@@ -39,11 +40,11 @@ def work_arguments(config):
     script = '''import json, os, subprocess
 loader = r\'\'\'
 set -eu
-unset ICON_BASE_URL ICONSET_DIR PATH_SEGMENT_PREFIX WEBP_MAX_SIDE WEBP_QUALITY WEBP_METHOD WEBP_LOSSLESS ALLOW_ICO JSON_DIR
+unset ICON_BASE_URL ICONSET_DIR PATH_SEGMENT_PREFIX WEBP_MAX_SIDE WEBP_QUALITY WEBP_METHOD WEBP_LOSSLESS WEBP_SVG_MIN_SIZE ALLOW_ICO JSON_DIR
 unset ICON_CHANNEL_BASE_URLS
 for old in ${!ICON_CHANNEL_@}; do unset "$old"; done
 source "$1"
-printf '%s\\0%s\\0%s\\0%s\\0%s\\0%s\\0%s\\0%s\\0%s\\0' "${ICON_BASE_URL-}" "${ICONSET_DIR-.}" "${PATH_SEGMENT_PREFIX-}" "${WEBP_MAX_SIDE-0}" "${WEBP_QUALITY-90}" "${WEBP_METHOD-6}" "${WEBP_LOSSLESS-0}" "${ALLOW_ICO-0}" "${JSON_DIR-.}"
+printf '%s\\0%s\\0%s\\0%s\\0%s\\0%s\\0%s\\0%s\\0%s\\0%s\\0' "${ICON_BASE_URL-}" "${ICONSET_DIR-.}" "${PATH_SEGMENT_PREFIX-}" "${WEBP_MAX_SIDE-0}" "${WEBP_QUALITY-90}" "${WEBP_METHOD-6}" "${WEBP_LOSSLESS-0}" "${ALLOW_ICO-0}" "${JSON_DIR-.}" "${WEBP_SVG_MIN_SIZE-512}"
 for variable in ${!ICON_CHANNEL_@}; do
     case "$variable" in ICON_CHANNEL_*_BASE_URL)
         channel=${variable#ICON_CHANNEL_}
@@ -55,7 +56,7 @@ done
 \'\'\'
 p=subprocess.run(["bash","-c",loader,"self",os.environ["SESSION_CONFIG"]],capture_output=True,check=True)
 fields=p.stdout.split(b"\\0")
-keys=("base","set_dir","prefix","max_side","quality","method","lossless","allow_ico","manifest_dir")
+keys=("base","set_dir","prefix","max_side","quality","method","lossless","allow_ico","manifest_dir","svg_min_size")
 heads=dict(zip(keys,(v.decode() for v in fields[:len(keys)])))
 rem=fields[len(keys):]
 if rem and rem[-1] == b"": rem.pop()
@@ -82,7 +83,7 @@ def completed(work, rows):
     accepted=[]
     for r in rows:
         out=work/'stage'/r['target']
-        # 未经本次成功校验的残留不能复用；即使文件存在也须有相同内容指纹及成功状态。
+        # 未经本次成功校验的残留不能复用；只接受校验码一致且状态完整的输出。
         fp=work/'checks'/(str(r['index'])+'.sha256')
         ok=(r.get('state')=='complete' and fp.is_file() and out.is_file() and not out.is_symlink() and fp.read_text().strip()==checksum(out))
         accepted.append(ok)
@@ -106,17 +107,46 @@ def main():
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
     except BlockingIOError:
         raise ValueError(f'此工作区正被另一构建占用：{work}')
-    fp_file=work/'source.sha256'
     digest=source_digest(source)
-    if fp_file.is_file():
-        if fp_file.read_text().strip()!=digest: raise ValueError('源目录与工作区记录不一致，不能混用旧产物')
-    else: fp_file.write_text(digest+'\n',encoding='ascii')
+    fp_file=work/'source.sha256'
+    fp_file.parent.mkdir(parents=True, exist_ok=True)
+    if int(cfg['lossless']):
+        style = f"lossless-m{cfg['method']}-{cfg['max_side']}-svg{cfg['svg_min_size']}"
+    else:
+        style = f"q{cfg['quality']}-m{cfg['method']}-{cfg['max_side']}-svg{cfg['svg_min_size']}"
+    # 旧版指纹与固定默认策略对应；新的文件按各自实际编解码设置记录。
+    source_key=re.fullmatch(r'([0-9a-f]{64})(?:-(q[0-9]+-m[0-9]+-[0-9]+-svg[0-9]+))?', fp_file.read_text().strip()) if fp_file.exists() else None
+    if fp_file.exists() and not source_key: raise ValueError('工作区源指纹格式无效；请换用独立构建目录')
+    if source_key and source_key.group(1) != digest: raise ValueError('源目录与工作区记录不一致，不能混用旧产物')
+    old_style=source_key.group(2) if source_key else None
+    svg_quality=style == 'q90-m6-0-svg512'
+    legacy_default=old_style is None
+    if old_style is not None and old_style != style:
+        if old_style=='q90-m6-0-svg0' and svg_quality: pass
+        else: raise ValueError('无法读取该旧策略的独立缓存，请换用单独的输出配置与工作区')
     plan=work/'images.json'; rows=json.loads(plan.read_text(encoding='utf-8')) if plan.is_file() else None
     if rows is None:
         rows=inventory(source,work)
     for index,row in enumerate(rows,1):
         row.setdefault('index',index)
+    # 精确复用同一编码设置且已验证完成的输出；旧策略只能迁移同次的 SVG 分辨率升级。
+    a_int_svg_min_size = int(cfg['svg_min_size'])
+    custom=cfg['lossless']=='1' or cfg['max_side']!='0' or cfg['quality']!='90' or cfg['method']!='6'
+    for row in rows:
+        old_owner=row.get('codec') or old_style
+        if old_owner==style and row.get('state')=='complete':
+            if row['source']['format']=='svg' and row.get('rendered_min_size') is None and svg_quality:
+                row['rendered_min_size']=a_int_svg_min_size
+            continue
+        if svg_quality and row.get('state')=='complete' and row['source']['format']!='svg' and (old_owner in {'q90-m6-0-svg0'} or old_style is None):
+            row['codec']=style
+            continue
+        row['state']='pending';row.pop('output',None)
+        if row['source']['format']=='svg': row.pop('rendered_min_size',None)
+    fp_file.write_text(digest + (f'-{style}' if svg_quality else '') + '\n', encoding='ascii')
     good=completed(work,rows)
+    for r,ok in zip(rows,good):
+        if not ok and (work/'stage'/r['target']).is_file(): (work/'stage'/r['target']).unlink()
     blocked=[]
     for row, ok in zip(rows, good):
         if ok:
@@ -135,8 +165,8 @@ def main():
     if not all(good):
         stage=work/'stage';stage.mkdir(exist_ok=True);(work/'tmp').mkdir(exist_ok=True)
         # 只调用独立 worker；每张按其索引的临时文件转换，结果不与旧缓存混写。
-        env=os.environ.copy();env.update(WEBP_QUALITY=cfg['quality'],WEBP_METHOD=cfg['method'],WEBP_LOSSLESS=cfg['lossless'],WEBP_MAX_SIDE=cfg['max_side'],ALLOW_ICO='1' if a.allow_static_ico else cfg['allow_ico'],ICON_PROXY_RENDER_TIMEOUT=os.environ.get('RENDER_TIMEOUT','30'))
-        env['ICON_PROXY_WORKERS']=os.environ.get('WORKERS','2')
+        env=os.environ.copy();env.update(WEBP_QUALITY=cfg['quality'],WEBP_METHOD=cfg['method'],WEBP_LOSSLESS=cfg['lossless'],WEBP_MAX_SIDE=cfg['max_side'],WEBP_SVG_MIN_SIZE=cfg['svg_min_size'],ALLOW_ICO='1' if a.allow_static_ico else cfg['allow_ico'],ICON_PROXY_RENDER_TIMEOUT=os.environ.get('RENDER_TIMEOUT','30'))
+        env['ICON_PROXY_WORKERS']=os.environ.get('ICON_PROXY_WORKERS','2')
         previous_results=work/'results.json'
         if previous_results.exists(): previous_results.unlink()
         if not (work/'tmp').is_dir() or any((work/'tmp').iterdir()):

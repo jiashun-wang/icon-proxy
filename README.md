@@ -134,8 +134,8 @@ bash scripts/verify.sh --config my-release.sh
 
 ## 格式与画质
 
-- PNG、JPEG、GIF 等栅格输入用 ImageMagick 解码为 PNG，SVG 用 `rsvg-convert` 按原尺寸栅格化，再由 `cwebp` 编码为 WebP。原尺寸、透明通道、内嵌 SVG 图片保留；不裁切、不放大、不转换为 GIF。
-- 已是 **WebP** 的图片直接复制原始字节，不再次有损压缩。非 WebP 默认有损质量 `WEBP_QUALITY=90`、压缩方法 `WEBP_METHOD=6`、透明度质量 100；改为 `WEBP_LOSSLESS=1` 可以无损 WebP 编码（不是把 JPEG/SVG 变回无损源）。`WEBP_MAX_SIDE` 默认 `0` 不限尺寸；设为正整数时才等比缩小超过该边的栅格图和 SVG。
+- PNG、JPEG、GIF 等栅格输入用 ImageMagick 解码为 PNG，SVG 用 `rsvg-convert` 做矢量渲染后，再由 `cwebp` 编码为 WebP。SVG 保持比例和内嵌图片。默认 `WEBP_SVG_MIN_SIZE=512`：最长边小于 512px 的小画布会先放大矢量画布，避免 `1em` 等微型画布变成约 12px 的图标；原生尺寸已达标的 SVG 不额外放大。将此值设为 `0` 恢复 SVG 极简模式（仅按原生尺寸转换），也可设为更大的值，非 SVG 不受此设置影响。透明通道及内嵌 SVG 图片保留，不裁切、不转换为 GIF。
+- 已是 **WebP** 的图片直接复制原始字节，不再次有损压缩。非 WebP 默认有损质量 `WEBP_QUALITY=90`、压缩方法 `WEBP_METHOD=6`、透明度质量 100；改为 `WEBP_LOSSLESS=1` 可以无损编码非 WebP 源（不是把 JPEG 或 SVG 变回无损源）。`WEBP_MAX_SIDE` 默认 `0` 不限尺寸；设为正整数时才等比缩小超过该边的栅格图和非栅格化 SVG。两者同时设置时 SVG 先提升到 `WEBP_SVG_MIN_SIZE` 的目标，再受 `WEBP_MAX_SIDE` 上限约束。
 - `ALLOW_ICO=0` 默认拒绝多尺寸 ICO，防止仅发布一个尺寸后令其它像素尺寸的视觉内容丢失。本项目的上游 ICO 为单层 16×16，构建时可显式使用 `ALLOW_ICO=1`；对多层 ICO 转换结果仅为**最大面积、最高色深的一层**的静态 WebP。这不是多帧 ICO 的等价替代；GIF 等动画发布的是首帧静态图标。需要动态图片时，应交给单独的流程。
 - 上游的 `.DS_Store` 等隐式辅助文件不会输出。有不支持的、无扩展名的或具名非图片文件时，构建失败，不做静默跳过。改变的扩展名不改变原名称，匹配保留扩展名之外的部分；同集若同时存在 `foo.png` 和 `foo.svg`，两者目标相同，会被拒绝，而不是任选其一。
 

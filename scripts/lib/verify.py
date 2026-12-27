@@ -133,6 +133,7 @@ def verify():
         base += '/'
     prefix_name = os.environ["PATH_SEGMENT_PREFIX"]
     max_side = int(os.environ["WEBP_MAX_SIDE"])
+    svg_min_size = int(os.environ.get("WEBP_SVG_MIN_SIZE", "512"))
     pixel_check = os.environ.get("VERIFY_PIXELS", os.environ.get("ICON_PROXY_VERIFY_PIXELS", "0")) == "1"
     allow_svg_diff = os.environ.get("VERIFY_ALLOW_SVG_DIFF") == "1"
     found_dirs = set()
@@ -327,7 +328,18 @@ def verify():
                         svg_pixels = tmp / "vector.png"
                         webp = tmp / "lossless.webp"
                         size_args = ["--width", str(max_side), "--height", str(max_side)] if max_side else []
-                        checked(["rsvg-convert", "--keep-image-data", *size_args, "--format", "png", "--output", str(svg_pixels), "--", str(src)], src, "SVG 渲染失败")
+                        zoom = []
+                        if not max_side and svg_min_size:
+                            try:
+                                from svg_target import sized_zoom
+                                value = sized_zoom(src.read_bytes(), svg_min_size)
+                            except (OSError, ValueError, subprocess.TimeoutExpired) as exc:
+                                fail(f"SVG 对照尺寸读取失败：{src}：{exc}")
+                            zoom = ['--width', value[0], '--height', value[1]] if isinstance(value, tuple) else ['--zoom', format(value, '.9g')]
+                        try:
+                            checked(["rsvg-convert", "--keep-image-data", *size_args, *zoom, "--format", "png", "--output", str(svg_pixels), "--", str(src)], src, "SVG 渲染失败")
+                        except (OSError, ValueError) as exc:
+                            fail(f"SVG 对照渲染失败：{src}：{exc}")
                         checked(["cwebp", "-quiet", "-lossless", "-exact", "-z", "6", "-metadata", "none", str(svg_pixels), "-o", str(webp)], src, "SVG 对照编码失败")
                         compare_source(svg_pixels, webp, tmp, 0)
         counts["webp"] += 1

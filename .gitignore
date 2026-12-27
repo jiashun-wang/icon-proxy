@@ -1,13 +1,14 @@
 # 本地运行产物。dist/ 和 web/ 是分发文件，不要忽略。
 # 以 / 开头只匹配仓库根；写入已追踪的同名文件不会清除它的 Git 追踪。
-/.icon-proxy-build/
-/.icon-proxy-stage.*/
-/.icon-proxy-work.*/
-/.icon-proxy-old.*/
-/.icon-proxy-stage.*
-/.icon-proxy-work.*
-/icon-proxy-failures.tsv
-/.icon-proxy-json.lock
+.icon-proxy-build/
+# /.icon-proxy-stage.*/
+# /.icon-proxy-work.*/
+# /.icon-proxy-old.*/
+# /.icon-proxy-stage.*
+# /.icon-proxy-work.*
+# /icon-proxy-failures.tsv
+# /.icon-pr
+.icon-svg-quality-build/
 
 # Python 缓存、虚拟环境和常用本地工具缓存。
 __pycache__/
