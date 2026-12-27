@@ -1,0 +1,35 @@
+# 本地运行产物。dist/ 和 web/ 是分发文件，不要忽略。
+# 以 / 开头只匹配仓库根；写入已追踪的同名文件不会清除它的 Git 追踪。
+/.icon-proxy-build/
+/.icon-proxy-stage.*/
+/.icon-proxy-work.*/
+/.icon-proxy-old.*/
+/.icon-proxy-stage.*
+/.icon-proxy-work.*
+/icon-proxy-failures.tsv
+/.icon-proxy-json.lock
+
+# Python 缓存、虚拟环境和常用本地工具缓存。
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 本地发布副本、临时文件、日志和编辑器状态。
+/other/
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+.DS_Store
+._*
+
+# 不作为提交内容的临时目录。
+/scripts/tests/tmp/

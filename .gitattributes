@@ -1,0 +1,29 @@
+# 文本文件检出时使用 LF；图片、压缩文件按二进制处理，不做文本 diff。
+# SVG 是文本格式，保留文本属性，方便比较路径数据。
+* text=auto eol=lf
+
+*.sh text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+Makefile text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+*.json text eol=lf linguist-generated=true
+*.sha256 text eol=lf linguist-generated=true
+dist.json text eol=lf linguist-generated=true
+
+# 图片和归档只按二进制处理，不推断为文本或生成文本 diff。
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.icns binary
+*.tif binary
+*.tiff binary
+*.bmp binary
+*.heic binary
+*.avif binary
+*.zip binary
