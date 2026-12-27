@@ -19,7 +19,6 @@ PATH_SEGMENT_PREFIX=""
 # 图片地址已确认的渠道默认同时生成。新增渠道时在这里登记；123pan 尚未确认链接规则。
 # 渠道小写，变量名为 ICON_CHANNEL_<通道>_BASE_URL；每项对应已有 web/<通道>/。
 ICON_CHANNEL_github_BASE_URL="https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist"
-ICON_CHANNEL_cstcloud_BASE_URL="https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist"
 ICON_CHANNEL_gitcode_BASE_URL="https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist"
 JSON_DIR="github"
 DIST_DIR="dist"

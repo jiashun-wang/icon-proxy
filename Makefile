@@ -44,7 +44,7 @@ help:
 		'有超时/失败时会跳过该项并写报告；若有未交付图标则保留旧版 dist 且返回非零。' \
 		'可覆盖变量：PYTHON、SOURCE、TARGET、CONFIG；URL 在 scripts/config.sh 修改。' \
 		'JSON_DIR 是 web/ 下的渠道目录名（默认 github）；JSON 不在 dist/。' \
-		'构建生成 config 中 ICON_CHANNEL_<渠道>_BASE_URL 已登记的渠道；默认 github、cstcloud、gitcode。' \
+		'构建生成 config 中 ICON_CHANNEL_<渠道>_BASE_URL 已登记的渠道；默认 github、gitcode。' \
 		'图标集目录从 data/ 自动推导，JSON 保留原名，根图片用 dist.json；无需 ICONSET_DIR。' \
 		'基础 URL、可选清单前缀、WebP 质量等仍在 scripts/config.sh 或 CONFIG 指定的配置中修改。'
 
