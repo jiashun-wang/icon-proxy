@@ -1,0 +1,281 @@
+{
+  "name": "表情包-新浪微博",
+  "icons": [
+    {
+      "name": "d_1.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_1.webp"
+    },
+    {
+      "name": "d_22.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_22.webp"
+    },
+    {
+      "name": "d_23.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_23.webp"
+    },
+    {
+      "name": "d_24.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_24.webp"
+    },
+    {
+      "name": "d_25.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_25.webp"
+    },
+    {
+      "name": "d_26.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_26.webp"
+    },
+    {
+      "name": "d_27.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_27.webp"
+    },
+    {
+      "name": "d_28.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_28.webp"
+    },
+    {
+      "name": "d_29.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_29.webp"
+    },
+    {
+      "name": "d_30.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_30.webp"
+    },
+    {
+      "name": "d_31.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_31.webp"
+    },
+    {
+      "name": "d_32.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_32.webp"
+    },
+    {
+      "name": "d_33.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_33.webp"
+    },
+    {
+      "name": "d_4.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_4.webp"
+    },
+    {
+      "name": "d_5.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_5.webp"
+    },
+    {
+      "name": "d_6.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_6.webp"
+    },
+    {
+      "name": "d_7.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_7.webp"
+    },
+    {
+      "name": "d_8.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_8.webp"
+    },
+    {
+      "name": "d_9.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_9.webp"
+    },
+    {
+      "name": "d_aini.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_aini.webp"
+    },
+    {
+      "name": "d_aoteman.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_aoteman.webp"
+    },
+    {
+      "name": "d_bingbujiandan.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_bingbujiandan.webp"
+    },
+    {
+      "name": "d_bishi.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_bishi.webp"
+    },
+    {
+      "name": "d_dahaqi.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_dahaqi.webp"
+    },
+    {
+      "name": "d_dalian.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_dalian.webp"
+    },
+    {
+      "name": "d_ding.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_ding.webp"
+    },
+    {
+      "name": "d_dlamcj.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_dlamcj.webp"
+    },
+    {
+      "name": "d_dlamx.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_dlamx.webp"
+    },
+    {
+      "name": "d_feizao.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_feizao.webp"
+    },
+    {
+      "name": "d_ganmao.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_ganmao.webp"
+    },
+    {
+      "name": "d_guile.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_guile.webp"
+    },
+    {
+      "name": "d_guzhang.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_guzhang.webp"
+    },
+    {
+      "name": "d_heng.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_heng.webp"
+    },
+    {
+      "name": "d_huaxin.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_huaxin.webp"
+    },
+    {
+      "name": "d_keai.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_keai.webp"
+    },
+    {
+      "name": "d_ku.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_ku.webp"
+    },
+    {
+      "name": "d_lei.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_lei.webp"
+    },
+    {
+      "name": "d_qian.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_qian.webp"
+    },
+    {
+      "name": "d_shenshou.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_shenshou.webp"
+    },
+    {
+      "name": "d_shiwang.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_shiwang.webp"
+    },
+    {
+      "name": "d_shuai.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_shuai.webp"
+    },
+    {
+      "name": "d_sikao.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_sikao.webp"
+    },
+    {
+      "name": "d_taikaixin.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_taikaixin.webp"
+    },
+    {
+      "name": "d_tu.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_tu.webp"
+    },
+    {
+      "name": "d_tuzi.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_tuzi.webp"
+    },
+    {
+      "name": "d_xiongmao.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_xiongmao.webp"
+    },
+    {
+      "name": "d_xixi.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_xixi.webp"
+    },
+    {
+      "name": "d_xu.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_xu.webp"
+    },
+    {
+      "name": "d_youhengheng.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_youhengheng.webp"
+    },
+    {
+      "name": "d_yun.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_yun.webp"
+    },
+    {
+      "name": "d_zhuakuang.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_zhuakuang.webp"
+    },
+    {
+      "name": "d_zhutou.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_zhutou.webp"
+    },
+    {
+      "name": "d_zuohengheng.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/d_zuohengheng.webp"
+    },
+    {
+      "name": "f_geili.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/f_geili.webp"
+    },
+    {
+      "name": "f_hufen.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/f_hufen.webp"
+    },
+    {
+      "name": "f_jiong.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/f_jiong.webp"
+    },
+    {
+      "name": "f_meng.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/f_meng.webp"
+    },
+    {
+      "name": "f_shenma.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/f_shenma.webp"
+    },
+    {
+      "name": "f_v5.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/f_v5.webp"
+    },
+    {
+      "name": "f_xi.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/f_xi.webp"
+    },
+    {
+      "name": "f_zhi.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/f_zhi.webp"
+    },
+    {
+      "name": "weibo_dog1.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/weibo_dog1.webp"
+    },
+    {
+      "name": "weibo_dog11.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/weibo_dog11.webp"
+    },
+    {
+      "name": "weibo_dog12.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/weibo_dog12.webp"
+    },
+    {
+      "name": "weibo_dog3.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/weibo_dog3.webp"
+    },
+    {
+      "name": "weibo_dog4.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/weibo_dog4.webp"
+    },
+    {
+      "name": "weibo_dog5.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/weibo_dog5.webp"
+    },
+    {
+      "name": "weibo_dog6.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/weibo_dog6.webp"
+    },
+    {
+      "name": "weibo_dog7.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E8%A1%A8%E6%83%85%E5%8C%85-%E6%96%B0%E6%B5%AA%E5%BE%AE%E5%8D%9A/weibo_dog7.webp"
+    }
+  ]
+}

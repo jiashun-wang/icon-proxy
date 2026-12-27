@@ -274,7 +274,7 @@ def main():
         build = ["bash", str(scripts / "build.sh"), "--config", str(config), "--source", str(src), "--target", str(target)]
         verify = ["bash", str(scripts / "verify.sh"), "--config", str(config), "--target", str(target)]
         out = output(run(*build, env=env))
-        assert "代理软件" not in out and "11 个图标" in out and "3 个 JSON" in out, (out, config.read_bytes())
+        assert "代理软件" not in out and "每渠道 3 个 JSON" in out and "每渠道 3 个 JSON，共 3 份" in out, (out, config.read_bytes())
         assert snapshot(src) == original
         groups = {
             "空目录": {"good.png": "good.webp", "webp_same.webp": "webp_same.webp", "空 格++.webp": "空 格++.webp", "named_icon.ico": "named_icon.webp"},

@@ -1,0 +1,325 @@
+{
+  "name": "场景-科教学术",
+  "icons": [
+    {
+      "name": "978-3-662-03204-6.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/978-3-662-03204-6.webp"
+    },
+    {
+      "name": "9781107065505.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/9781107065505.webp"
+    },
+    {
+      "name": "AGU.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/AGU.webp"
+    },
+    {
+      "name": "American_Association_for_the_Advancement_of_Science_logo.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/American_Association_for_the_Advancement_of_Science_logo.webp"
+    },
+    {
+      "name": "AMS.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/AMS.webp"
+    },
+    {
+      "name": "ArcGIS-1.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/ArcGIS-1.webp"
+    },
+    {
+      "name": "ArcGIS-2.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/ArcGIS-2.webp"
+    },
+    {
+      "name": "Argo_logo_tallspacer.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/Argo_logo_tallspacer.webp"
+    },
+    {
+      "name": "cast.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/cast.webp"
+    },
+    {
+      "name": "cds.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/cds.webp"
+    },
+    {
+      "name": "china-mooc.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/china-mooc.webp"
+    },
+    {
+      "name": "CLVT.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/CLVT.webp"
+    },
+    {
+      "name": "CMIP6_DECK_400x400-258x258.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/CMIP6_DECK_400x400-258x258.webp"
+    },
+    {
+      "name": "Copernius.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/Copernius.webp"
+    },
+    {
+      "name": "cropped-mdpilogo2.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/cropped-mdpilogo2.webp"
+    },
+    {
+      "name": "CSC-01.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/CSC-01.webp"
+    },
+    {
+      "name": "CSIRO_Logo.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/CSIRO_Logo.webp"
+    },
+    {
+      "name": "cso.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/cso.webp"
+    },
+    {
+      "name": "Cushman-Roisin.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/Cushman-Roisin.webp"
+    },
+    {
+      "name": "dhi-white-logo.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/dhi-white-logo.webp"
+    },
+    {
+      "name": "ECCO.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/ECCO.webp"
+    },
+    {
+      "name": "Elsevier Logo-1.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/Elsevier%20Logo-1.webp"
+    },
+    {
+      "name": "Elsevier Logo-2.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/Elsevier%20Logo-2.webp"
+    },
+    {
+      "name": "Elsevier.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/Elsevier.webp"
+    },
+    {
+      "name": "EndNote logo.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/EndNote%20logo.webp"
+    },
+    {
+      "name": "fio.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/fio.webp"
+    },
+    {
+      "name": "frontierslogo_bigcubes_blog1.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/frontierslogo_bigcubes_blog1.webp"
+    },
+    {
+      "name": "gdou.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/gdou.webp"
+    },
+    {
+      "name": "gebco-logo.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/gebco-logo.webp"
+    },
+    {
+      "name": "GHRSST.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/GHRSST.webp"
+    },
+    {
+      "name": "GRE_logo.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/GRE_logo.webp"
+    },
+    {
+      "name": "heu.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/heu.webp"
+    },
+    {
+      "name": "hycom-logo-150x150.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/hycom-logo-150x150.webp"
+    },
+    {
+      "name": "icon_Grapher_Old.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/icon_Grapher_Old.webp"
+    },
+    {
+      "name": "icon_Surfer_Old.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/icon_Surfer_Old.webp"
+    },
+    {
+      "name": "icons8-anki.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/icons8-anki.webp"
+    },
+    {
+      "name": "ieee mb blue.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/ieee%20mb%20blue.webp"
+    },
+    {
+      "name": "IELTS.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/IELTS.webp"
+    },
+    {
+      "name": "IOCAS-QDIO-CAS.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/IOCAS-QDIO-CAS.webp"
+    },
+    {
+      "name": "Jochum-Physical Oceanography Developments Since 1950.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/Jochum-Physical%20Oceanography%20Developments%20Since%201950.webp"
+    },
+    {
+      "name": "kindle.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/kindle.webp"
+    },
+    {
+      "name": "latex-project-logo_288x288.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/latex-project-logo_288x288.webp"
+    },
+    {
+      "name": "LDOCE5++ V 2-15.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/LDOCE5++%20V%202-15.webp"
+    },
+    {
+      "name": "Logo_gruen_de_eps.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/Logo_gruen_de_eps.webp"
+    },
+    {
+      "name": "logo_wikipedia.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/logo_wikipedia.webp"
+    },
+    {
+      "name": "logos_khan-academy-icon.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/logos_khan-academy-icon.webp"
+    },
+    {
+      "name": "maldpe.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/maldpe.webp"
+    },
+    {
+      "name": "mathematica.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/mathematica.webp"
+    },
+    {
+      "name": "met-office-seeklogo.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/met-office-seeklogo.webp"
+    },
+    {
+      "name": "mitgcm.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/mitgcm.webp"
+    },
+    {
+      "name": "Nasa.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/Nasa.webp"
+    },
+    {
+      "name": "ncar.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/ncar.webp"
+    },
+    {
+      "name": "NCLMainImage_logos.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/NCLMainImage_logos.webp"
+    },
+    {
+      "name": "noaa_digital_logo.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/noaa_digital_logo.webp"
+    },
+    {
+      "name": "NSF.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/NSF.webp"
+    },
+    {
+      "name": "NSFC.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/NSFC.webp"
+    },
+    {
+      "name": "oaldpe.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/oaldpe.webp"
+    },
+    {
+      "name": "onr.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/onr.webp"
+    },
+    {
+      "name": "overleaf-o-logo-primary.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/overleaf-o-logo-primary.webp"
+    },
+    {
+      "name": "Oxford Learner_s Dictionary of Academic English.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/Oxford%20Learner_s%20Dictionary%20of%20Academic%20English.webp"
+    },
+    {
+      "name": "Pedlosky-Geophysical Fluid Dynamics.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/Pedlosky-Geophysical%20Fluid%20Dynamics.webp"
+    },
+    {
+      "name": "podaac-logo.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/podaac-logo.webp"
+    },
+    {
+      "name": "qr_bk_logo.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/qr_bk_logo.webp"
+    },
+    {
+      "name": "readpaper.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/readpaper.webp"
+    },
+    {
+      "name": "scor.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/scor.webp"
+    },
+    {
+      "name": "seadas_logo_80px.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/seadas_logo_80px.webp"
+    },
+    {
+      "name": "springer-logo.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/springer-logo.webp"
+    },
+    {
+      "name": "Symscape.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/Symscape.webp"
+    },
+    {
+      "name": "tech_Einstein_96px.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/tech_Einstein_96px.webp"
+    },
+    {
+      "name": "TUDelft_logo_rgb.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/TUDelft_logo_rgb.webp"
+    },
+    {
+      "name": "UCAS.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/UCAS.webp"
+    },
+    {
+      "name": "ucsd-seal.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/ucsd-seal.webp"
+    },
+    {
+      "name": "unidata_logo_vertical_400x400.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/unidata_logo_vertical_400x400.webp"
+    },
+    {
+      "name": "United-Nations-UN.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/United-Nations-UN.webp"
+    },
+    {
+      "name": "university-of-hawaii-system-seeklogo.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/university-of-hawaii-system-seeklogo.webp"
+    },
+    {
+      "name": "vectorseek.com-Wto Logo Vector.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/vectorseek.com-Wto%20Logo%20Vector.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-wikitext.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/vscode-icons_file-type-wikitext.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-wolfram.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/vscode-icons_file-type-wolfram.webp"
+    },
+    {
+      "name": "WHOI.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/WHOI.webp"
+    },
+    {
+      "name": "zotero.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E7%A7%91%E6%95%99%E5%AD%A6%E6%9C%AF/zotero.webp"
+    }
+  ]
+}

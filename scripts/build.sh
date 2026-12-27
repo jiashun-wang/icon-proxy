@@ -74,6 +74,16 @@ if [[ -n $OPT_CONFIG ]]; then CONFIG=$(resolve_config "$OPT_CONFIG" "$CALLER_PWD
 require_config "$CONFIG"
 # 命令行路径先保留为字面绝对路径；真正加载时统一填充默认值。
 load_config "$CONFIG"
+# 渠道映射在每次构建时读取；如果 config 错误映射到未注册的 web 通道，必须提前拒绝，不继续替换图片。
+for configured_channel in "${!ICON_CHANNEL_BASE_URLS[@]}"; do
+    channel_url=${ICON_CHANNEL_BASE_URLS[$configured_channel]}
+    [[ $configured_channel =~ ^[a-z0-9][a-z0-9_-]*$ ]] || die "无效渠道名：$configured_channel"
+    [[ $channel_url == https://* && $channel_url != */ && $channel_url != *[[:cntrl:]#?%\\]* ]] || die "无效的渠道图片 URL（应是不含查询或 # 的 https:// 前缀）：$configured_channel"
+    [[ -d $PROJECT_DIR/web/$configured_channel && ! -L $PROJECT_DIR/web/$configured_channel ]] || die "请先创建渠道实目录 web/$configured_channel"
+    channel_url_host=${channel_url#https://}
+    channel_url_host=${channel_url_host%%/*}
+    [[ -n $channel_url_host && ! $channel_url_host =~ ^[^/@:]+:[^/:]+ ]] || die "渠道地址缺少主机或包含不安全端口：$configured_channel"
+done
 if [[ -n $OPT_TARGET ]]; then TARGET=$OPT_TARGET; fi
 if [[ -n $OPT_SOURCE ]]; then SOURCE=$OPT_SOURCE; fi
 if [[ -z $TARGET ]]; then
@@ -93,6 +103,8 @@ if [[ -n ${JSON_DIR+x} ]]; then
     [[ $json_path_canonical != "$source_canonical" && $source_canonical != "$json_parent/$JSON_DIR"/* && $json_path_canonical != "$data_canonical" && $json_path_canonical != "$data_canonical"/* ]] || die 'JSON_DIR 不能指向维护用的 data 目录或其内部'
     [[ $json_path_canonical != "$target_canonical" ]] || die 'JSON_DIR 必须和 TARGET（图片目录）分开'
     [[ ! -L $JSON_TARGET && ( ! -e $JSON_TARGET || -d $JSON_TARGET ) ]] || die 'JSON 分发目录必须是独立目录，不能是软链接或文件'
+    image_root_path=$(resolve_output "$PROJECT_DIR/dist")
+    [[ $(resolve_output "$JSON_TARGET") != "$image_root_path" && $(resolve_output "$JSON_TARGET") != "$image_root_path"/* ]] || die 'JSON 渠道不能放在共享图片目录 dist 或它的子目录中'
 fi
 require_commands find sort cwebp dwebp webpinfo mktemp grep python3
 # 入口前不预检选项：有输入时，真实 cwebp 会先校验并报告不兼容的选项。

@@ -1,0 +1,113 @@
+{
+  "name": "场景-搜索引擎和浏览器",
+  "icons": [
+    {
+      "name": "baidu.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E5%92%8C%E6%B5%8F%E8%A7%88%E5%99%A8/baidu.webp"
+    },
+    {
+      "name": "bing-1.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E5%92%8C%E6%B5%8F%E8%A7%88%E5%99%A8/bing-1.webp"
+    },
+    {
+      "name": "Bing-2.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E5%92%8C%E6%B5%8F%E8%A7%88%E5%99%A8/Bing-2.webp"
+    },
+    {
+      "name": "bing-color.variant-2.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E5%92%8C%E6%B5%8F%E8%A7%88%E5%99%A8/bing-color.variant-2.webp"
+    },
+    {
+      "name": "bing-color.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E5%92%8C%E6%B5%8F%E8%A7%88%E5%99%A8/bing-color.webp"
+    },
+    {
+      "name": "google-1.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E5%92%8C%E6%B5%8F%E8%A7%88%E5%99%A8/google-1.webp"
+    },
+    {
+      "name": "Google-2.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E5%92%8C%E6%B5%8F%E8%A7%88%E5%99%A8/Google-2.webp"
+    },
+    {
+      "name": "Google-3.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E5%92%8C%E6%B5%8F%E8%A7%88%E5%99%A8/Google-3.webp"
+    },
+    {
+      "name": "google-color.variant-2.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E5%92%8C%E6%B5%8F%E8%A7%88%E5%99%A8/google-color.variant-2.webp"
+    },
+    {
+      "name": "google-color.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E5%92%8C%E6%B5%8F%E8%A7%88%E5%99%A8/google-color.webp"
+    },
+    {
+      "name": "google.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E5%92%8C%E6%B5%8F%E8%A7%88%E5%99%A8/google.webp"
+    },
+    {
+      "name": "Google_Search.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E5%92%8C%E6%B5%8F%E8%A7%88%E5%99%A8/Google_Search.webp"
+    },
+    {
+      "name": "logo_brower_chrome.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E5%92%8C%E6%B5%8F%E8%A7%88%E5%99%A8/logo_brower_chrome.webp"
+    },
+    {
+      "name": "logo_brower_firefox.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E5%92%8C%E6%B5%8F%E8%A7%88%E5%99%A8/logo_brower_firefox.webp"
+    },
+    {
+      "name": "logo_brower_microsoft_new_edge.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E5%92%8C%E6%B5%8F%E8%A7%88%E5%99%A8/logo_brower_microsoft_new_edge.webp"
+    },
+    {
+      "name": "logo_google_icon.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E5%92%8C%E6%B5%8F%E8%A7%88%E5%99%A8/logo_google_icon.webp"
+    },
+    {
+      "name": "logos_chrome.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E5%92%8C%E6%B5%8F%E8%A7%88%E5%99%A8/logos_chrome.webp"
+    },
+    {
+      "name": "logos_duckduckgo.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E5%92%8C%E6%B5%8F%E8%A7%88%E5%99%A8/logos_duckduckgo.webp"
+    },
+    {
+      "name": "logos_firefox.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E5%92%8C%E6%B5%8F%E8%A7%88%E5%99%A8/logos_firefox.webp"
+    },
+    {
+      "name": "logos_google-icon.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E5%92%8C%E6%B5%8F%E8%A7%88%E5%99%A8/logos_google-icon.webp"
+    },
+    {
+      "name": "logos_internetexplorer.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E5%92%8C%E6%B5%8F%E8%A7%88%E5%99%A8/logos_internetexplorer.webp"
+    },
+    {
+      "name": "logos_microsoft-edge.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E5%92%8C%E6%B5%8F%E8%A7%88%E5%99%A8/logos_microsoft-edge.webp"
+    },
+    {
+      "name": "logos_tor-browser.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E5%92%8C%E6%B5%8F%E8%A7%88%E5%99%A8/logos_tor-browser.webp"
+    },
+    {
+      "name": "Yahoo.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E5%92%8C%E6%B5%8F%E8%A7%88%E5%99%A8/Yahoo.webp"
+    },
+    {
+      "name": "Yahoo_1.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E5%92%8C%E6%B5%8F%E8%A7%88%E5%99%A8/Yahoo_1.webp"
+    },
+    {
+      "name": "yandex-1.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E5%92%8C%E6%B5%8F%E8%A7%88%E5%99%A8/yandex-1.webp"
+    },
+    {
+      "name": "yandex-2.webp",
+      "url": "https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist/%E5%9C%BA%E6%99%AF-%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E5%92%8C%E6%B5%8F%E8%A7%88%E5%99%A8/yandex-2.webp"
+    }
+  ]
+}

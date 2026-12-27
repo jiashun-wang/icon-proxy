@@ -21,6 +21,9 @@ CONFIG="$PROJECT_DIR/scripts/config.sh"
 TARGET="$PROJECT_DIR/dist"
 DIST_OPTION=""
 CONFIG_PATH_PARENT=$PWD
+# Make verify 可为指定渠道临时提供 JSON_DIR 与图片 URL；这两个显式值覆盖本轮配置。
+if [[ -n ${JSON_DIR+x} ]]; then VERIFY_JSON_DIR_OVERRIDE=$JSON_DIR; else unset VERIFY_JSON_DIR_OVERRIDE; fi
+if [[ -n ${ICON_BASE_URL+x} ]]; then VERIFY_BASE_URL_OVERRIDE=$ICON_BASE_URL; else unset VERIFY_BASE_URL_OVERRIDE; fi
 while [[ $# -gt 0 ]]; do
     case $1 in
         --config) [[ $# -ge 2 && -n $2 ]] || die '--config 需要文件名'; CONFIG_CLI=$2; shift 2 ;;
@@ -32,6 +35,8 @@ done
 if [[ -n ${CONFIG_CLI:-} ]]; then CONFIG=$(resolve_config "$CONFIG_CLI" "$CONFIG_PATH_PARENT"); fi
 require_config "$CONFIG"
 load_config
+if [[ -n ${VERIFY_JSON_DIR_OVERRIDE+x} ]]; then JSON_DIR=$VERIFY_JSON_DIR_OVERRIDE; fi
+if [[ -n ${VERIFY_BASE_URL_OVERRIDE+x} ]]; then ICON_BASE_URL=$VERIFY_BASE_URL_OVERRIDE; fi
 if [[ -z $DIST_OPTION ]]; then
     if [[ $DIST_DIR == /* ]]; then TARGET=$DIST_DIR
     else TARGET="$PROJECT_DIR/$DIST_DIR"

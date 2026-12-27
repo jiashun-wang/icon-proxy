@@ -23,10 +23,10 @@ def main():
     root = Path(tempfile.mkdtemp(prefix='icon-safe-resume-'))
     try:
         proj, src, out = root/'project', root/'source'/'set', root/'out'
-        proj.mkdir(); src.mkdir(parents=True); (proj/'web'/'test').mkdir(parents=True); out.mkdir()
+        proj.mkdir(); src.mkdir(parents=True); (proj/'web'/'test').mkdir(parents=True); (proj/'web'/'mirror'/'extra').mkdir(parents=True); (proj/'web'/'mirror'/'extra'/'keep.txt').write_text('keep'); out.mkdir()
         shutil.copytree(Path(__file__).resolve().parent.parent, proj/'scripts', ignore=shutil.ignore_patterns('__pycache__', 'tests'))
         conf = root/'conf.sh'
-        conf.write_text('ICON_BASE_URL="https://example.test"\nJSON_DIR="test"\nWEBP_LOSSLESS=1\nALLOW_ICO=1\n')
+        conf.write_text('ICON_BASE_URL="https://example.test"\nICON_CHANNEL_test_BASE_URL="https://example.test"\nICON_CHANNEL_mirror_BASE_URL="https://mirror.test/cdn"\nJSON_DIR="test"\nWEBP_LOSSLESS=1\nALLOW_ICO=1\n')
         rsvg = shutil.which('rsvg-convert')
         wrapper = root/'rsvg-convert'
         svg = '<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12"><rect width="12" height="12" fill="blue"/></svg>'
@@ -57,6 +57,9 @@ def main():
         assert not list(out.glob('*.json')) and (proj/'web'/'test'/'set.json').is_file()
         published = json.loads((proj/'web'/'test'/'set.json').read_text(encoding='utf-8'))
         assert published == {'name': 'set', 'icons': [{'name': name, 'url': f'https://example.test/set/{name}'} for name in ('fast.webp', 'slow.webp')]}, published
+        mirrored = json.loads((proj/'web'/'mirror'/'set.json').read_text(encoding='utf-8'))
+        assert mirrored['name'] == 'set' and [(x['name'], x['url']) for x in mirrored['icons']] == [(x['name'], x['url'].replace('https://example.test/', 'https://mirror.test/cdn/')) for x in published['icons']], mirrored
+        assert (proj/'web'/'mirror'/'extra'/'keep.txt').read_text() == 'keep' and (proj/'web'/'test'/'set.json').is_file()
         print('超时、失败报告及成功后重试发布：通过')
         return 0
     finally:

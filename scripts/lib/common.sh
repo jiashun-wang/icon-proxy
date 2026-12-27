@@ -64,11 +64,31 @@ resolve_config() {
 
 load_config() {
     # 清掉上一次的会话值；未设置项用默认，配置里显式写空值则保留空值以报错。
+    local channel_old
+    for channel_old in ${!ICON_CHANNEL_@}; do unset "$channel_old"; done
+    declare -gA ICON_CHANNEL_BASE_URLS=()
     unset ICONSET_DIR ICON_BASE_URL PATH_SEGMENT_PREFIX DIST_DIR JSON_DIR WEBP_LOSSLESS WEBP_QUALITY WEBP_METHOD WEBP_MAX_SIDE ALLOW_ICO
     local active_config
     if [[ -n ${1-} ]]; then active_config=$1; else active_config=$CONFIG; fi
     # shellcheck disable=SC1090
+    # 在这个 Bash 中，source 会为 -A 数组保留外层变量名；不要把它包进命令替换，否则会得到空数组。
     source "$active_config"
+    # 每个渠道由 ICON_CHANNEL_<渠道>_BASE_URL 单独配置，不要在 Bash 函数里用 declare -A 赋值。
+    local channel_variable channel_key channel_value
+    for channel_variable in ${!ICON_CHANNEL_@}; do
+        [[ $channel_variable == ICON_CHANNEL_*_BASE_URL ]] || continue
+        channel_key=${channel_variable#ICON_CHANNEL_}
+        channel_key=${channel_key%_BASE_URL}
+        channel_value=${!channel_variable}
+        [[ $channel_key =~ ^[a-z0-9][a-z0-9_-]*$ ]] || die "无效的渠道名：$channel_key"
+        [[ $channel_key != . && $channel_key != .. ]] || die "无效的渠道名：$channel_key"
+        [[ $channel_value == https://* && $channel_value != */ && $channel_value != *[[:cntrl:]#?%\\]* ]] || die "$channel_variable 应为没有查询片段或转义符的 https:// 图片 URL 前缀"
+        local channel_url_path=${channel_value#https://}
+        channel_url_path=${channel_url_path%%/*}
+        [[ -n $channel_url_path && ! $channel_url_path =~ ^[^/@:]+:[^/:]+ ]] || die "$channel_variable 缺少 URL 主机或包含不安全端口"
+        if [[ -n ${PROJECT_DIR-} && ( ! -d $PROJECT_DIR/web/$channel_key || -L $PROJECT_DIR/web/$channel_key ) ]]; then die "$channel_variable 对应的 web/$channel_key 须为已存在的独立文件夹"; fi
+        ICON_CHANNEL_BASE_URLS[$channel_key]=$channel_value
+    done
     # 未指定 ICONSET_DIR（新默认）时，以 "." 表示相对于 ICON_BASE_URL 没有额外路径段。
     ICON_BASE_URL=${ICON_BASE_URL-https://raw.githubusercontent.com/Koolson/Qure/master}
     PATH_SEGMENT_PREFIX=${PATH_SEGMENT_PREFIX-}
@@ -188,20 +208,33 @@ validate_config() {
             local json_check_code=0
             if [[ $JSON_DIR == "$dist_leaf" ]]; then json_check_code=1; fi
             if (( json_check_code == 1 )); then die 'JSON_DIR 必须和 DIST_DIR（图片目录）分开'; fi
-            # JSON 目录的 web 根必须存在且完全位于项目内，避免渠道路径通过父级软链接逃逸。
-            local json_parent_real
-            json_parent_real=$(resolve_existing "$(dirname -- "$canonical_json_path")")
-            local project_real plain_json_path
+            # 渠道路径须留在项目内，不能借父级软链接转到其他位置。
+            local project_real web_parent_real
             project_real=$(cd -P -- "$PROJECT_DIR" && pwd -P)
-            plain_json_path="$project_real/web/$JSON_DIR"
-            if [[ $project_real/web != "$(cd -P -- "$project_real/web" && pwd -P)" ]]; then die '渠道根 web 必须是独立项目目录，不能是软链接'; fi
-            if [[ $plain_json_path != "$canonical_json_path" || -L "$plain_json_path" || ! -d "$plain_json_path" ]]; then die 'JSON_DIR 必须是 web 下独立实目录，不能通过软链接指向其他位置'; fi
-            # 渠道名还须与本项目图片目录的最终叶名分开，以防尚未存在的 alias 被重用。
-            if [[ $JSON_DIR == "$dist_leaf" ]]; then die 'JSON_DIR 必须和 DIST_DIR（图片目录）分开'; fi
-            local plain_dist_root
-            plain_dist_root=$(resolve_existing "$(dirname -- "$canonical_dist_path")")
-            local plain_dist_path="$plain_dist_root/$dist_leaf"
-            if [[ $plain_dist_path == "$plain_json_path" ]]; then die 'JSON_DIR 必须和 DIST_DIR（图片目录）分开'; fi
+            web_parent_real=$(resolve_existing "$project_real/web")
+            local expected_parent="$project_real/web"
+            local json_candidate="$web_parent_real/$JSON_DIR"
+            local json_check_status
+            ICON_PROJECT_FOR_CHECK="$project_real" ICON_DIST_FOR_CHECK="$canonical_dist_path" ICON_JSON_FOR_CHECK="$json_candidate" python3 - <<'PY'
+import os, sys
+project = os.environ["ICON_PROJECT_FOR_CHECK"]
+web = os.path.join(project, "web")
+json_path = os.environ["ICON_JSON_FOR_CHECK"]
+dist_path = os.environ["ICON_DIST_FOR_CHECK"]
+if os.path.realpath(web) != web:
+    sys.exit(3)
+if os.path.islink(json_path) or not os.path.isdir(json_path):
+    sys.exit(4)
+if os.path.normpath(json_path) != json_path:
+    sys.exit(5)
+if os.path.exists(dist_path) and os.path.samefile(json_path, dist_path):
+    sys.exit(6)
+if not os.path.exists(dist_path) and json_path == os.path.normpath(dist_path):
+    sys.exit(6)
+PY
+            json_check_status=$?
+            if (( json_check_status == 6 )); then die 'JSON_DIR 必须和 DIST_DIR（图片目录）分开'; fi
+            if (( json_check_status != 0 )); then die 'JSON_DIR 必须是项目 web 下的独立实目录，不能通过软链接指向其他位置'; fi
         fi
     fi
     if [[ -n ${ICONSET_DIR+x} ]]; then

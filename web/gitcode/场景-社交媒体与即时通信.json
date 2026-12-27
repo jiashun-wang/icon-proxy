@@ -1,0 +1,257 @@
+{
+  "name": "场景-社交媒体与即时通信",
+  "icons": [
+    {
+      "name": "b16c92b79cedb653.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/b16c92b79cedb653.webp"
+    },
+    {
+      "name": "blogger.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/blogger.webp"
+    },
+    {
+      "name": "Discord-1.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/Discord-1.webp"
+    },
+    {
+      "name": "Discord-2.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/Discord-2.webp"
+    },
+    {
+      "name": "Facebook-1.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/Facebook-1.webp"
+    },
+    {
+      "name": "Facebook-2.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/Facebook-2.webp"
+    },
+    {
+      "name": "Gmail.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/Gmail.webp"
+    },
+    {
+      "name": "GoogleVoice.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/GoogleVoice.webp"
+    },
+    {
+      "name": "Instagram.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/Instagram.webp"
+    },
+    {
+      "name": "Kakao.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/Kakao.webp"
+    },
+    {
+      "name": "Line-1.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/Line-1.webp"
+    },
+    {
+      "name": "Line-2.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/Line-2.webp"
+    },
+    {
+      "name": "LinkCube.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/LinkCube.webp"
+    },
+    {
+      "name": "linkedin-1.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/linkedin-1.webp"
+    },
+    {
+      "name": "Linkedin-2.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/Linkedin-2.webp"
+    },
+    {
+      "name": "logo_baidu_tieba_logo.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/logo_baidu_tieba_logo.webp"
+    },
+    {
+      "name": "logo_instagram.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/logo_instagram.webp"
+    },
+    {
+      "name": "logo_tencent_qq.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/logo_tencent_qq.webp"
+    },
+    {
+      "name": "logo_tencent_qq_news.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/logo_tencent_qq_news.webp"
+    },
+    {
+      "name": "logo_tiktok_logo.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/logo_tiktok_logo.webp"
+    },
+    {
+      "name": "logo_twitter.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/logo_twitter.webp"
+    },
+    {
+      "name": "logo_weibo_icon.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/logo_weibo_icon.webp"
+    },
+    {
+      "name": "logo_weixin_icon.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/logo_weixin_icon.webp"
+    },
+    {
+      "name": "logo_zhihu.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/logo_zhihu.webp"
+    },
+    {
+      "name": "logos_linkedin-icon.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/logos_linkedin-icon.webp"
+    },
+    {
+      "name": "logos_reddit-icon.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/logos_reddit-icon.webp"
+    },
+    {
+      "name": "logos_skype.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/logos_skype.webp"
+    },
+    {
+      "name": "logos_tiktok-icon.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/logos_tiktok-icon.webp"
+    },
+    {
+      "name": "logos_twitter.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/logos_twitter.webp"
+    },
+    {
+      "name": "QQ.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/QQ.webp"
+    },
+    {
+      "name": "social-douban.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/social-douban.webp"
+    },
+    {
+      "name": "telegram-1.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/telegram-1.webp"
+    },
+    {
+      "name": "Telegram-2.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/Telegram-2.webp"
+    },
+    {
+      "name": "Telegram_X.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/Telegram_X.webp"
+    },
+    {
+      "name": "tencent-qzone.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/tencent-qzone.webp"
+    },
+    {
+      "name": "The_Economist-Logo.wine.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/The_Economist-Logo.wine.webp"
+    },
+    {
+      "name": "threads.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/threads.webp"
+    },
+    {
+      "name": "tiktok-1.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/tiktok-1.webp"
+    },
+    {
+      "name": "TikTok-2.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/TikTok-2.webp"
+    },
+    {
+      "name": "TikTok-3.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/TikTok-3.webp"
+    },
+    {
+      "name": "TikTok_1.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/TikTok_1.webp"
+    },
+    {
+      "name": "TikTok_2.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/TikTok_2.webp"
+    },
+    {
+      "name": "tinder.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/tinder.webp"
+    },
+    {
+      "name": "Twitch.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/Twitch.webp"
+    },
+    {
+      "name": "twitter-1.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/twitter-1.webp"
+    },
+    {
+      "name": "Twitter-2.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/Twitter-2.webp"
+    },
+    {
+      "name": "Twitter1.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/Twitter1.webp"
+    },
+    {
+      "name": "Vimeo.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/Vimeo.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-wxml.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/vscode-icons_file-type-wxml.webp"
+    },
+    {
+      "name": "wechat-1.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/wechat-1.webp"
+    },
+    {
+      "name": "WeChat-2.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/WeChat-2.webp"
+    },
+    {
+      "name": "wechat.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/wechat.webp"
+    },
+    {
+      "name": "weibo-1.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/weibo-1.webp"
+    },
+    {
+      "name": "Weibo-2.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/Weibo-2.webp"
+    },
+    {
+      "name": "WhatsApp.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/WhatsApp.webp"
+    },
+    {
+      "name": "x-1.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/x-1.webp"
+    },
+    {
+      "name": "X-2.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/X-2.webp"
+    },
+    {
+      "name": "zhihu.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/zhihu.webp"
+    },
+    {
+      "name": "朋友网高清图标.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/%E6%9C%8B%E5%8F%8B%E7%BD%91%E9%AB%98%E6%B8%85%E5%9B%BE%E6%A0%87.webp"
+    },
+    {
+      "name": "腾讯微博-logo-透明背景.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/%E8%85%BE%E8%AE%AF%E5%BE%AE%E5%8D%9A-logo-%E9%80%8F%E6%98%8E%E8%83%8C%E6%99%AF.webp"
+    },
+    {
+      "name": "腾讯微博-蓝底白图.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/%E8%85%BE%E8%AE%AF%E5%BE%AE%E5%8D%9A-%E8%93%9D%E5%BA%95%E7%99%BD%E5%9B%BE.webp"
+    },
+    {
+      "name": "腾讯微博-长条.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/%E8%85%BE%E8%AE%AF%E5%BE%AE%E5%8D%9A-%E9%95%BF%E6%9D%A1.webp"
+    },
+    {
+      "name": "腾讯微博logo-蓝色.webp",
+      "url": "https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist/%E5%9C%BA%E6%99%AF-%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E4%B8%8E%E5%8D%B3%E6%97%B6%E9%80%9A%E4%BF%A1/%E8%85%BE%E8%AE%AF%E5%BE%AE%E5%8D%9Alogo-%E8%93%9D%E8%89%B2.webp"
+    }
+  ]
+}

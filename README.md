@@ -1,6 +1,6 @@
 # Icon Proxy · WebP 可分发图标集
 
-上游 `data/` 保持原样。脚本读取其中的图标，在隔离的暂存目录生成与上游同名的 `dist/` 图标集目录，以及单独的渠道 JSON 清单；校验通过后，图片换入 `dist/`、清单换入对应渠道目录。默认 GitHub 渠道是 `web/github/`。源文件、扩展名之外的图片名称、图标集的相对路径均保留；已是 WebP 的图片逐字节复用。
+上游 `data/` 保持原样。脚本读取其中的图标，在隔离的暂存目录生成与上游同名的 `dist/` 图标集目录，以及单独的渠道 JSON 清单；校验通过后，图片换入 `dist/`、清单换入对应渠道目录。默认同时生成 `web/github/`、`web/cstcloud/` 和 `web/gitcode/` 三个渠道，各 22 份 JSON，共用 `dist/` 的图片。源文件、扩展名之外的图片名称、图标集的相对路径均保留；已是 WebP 的图片逐字节复用。
 
 ## 一条命令全量构建
 
@@ -45,7 +45,7 @@ make rewrite-json TARGET="$PWD/other/old-publish" \
 
 `REWRITE_OLD_BASE_URL` 省略时由现有 JSON 推导。提供旧 URL 但省略 `REWRITE_OLD_ICONSET_DIR` 时，路径前的公共目录直接写在旧 URL 中（等效 `.`）。`REWRITE_OLD_*` 只用于核对旧清单 URL，不会把旧值写回配置。`make rewrite-json` 不改 `data/`、不改图片、不运行转换器。**改完 URL 后不要直接再次运行 `make`**，它会重建分发图及清单；用新配置运行 `make verify` 检查。
 
-`JSON_DIR="github"`（配置值只是 `web/` 下的渠道目录名）将 JSON 发布到独立的 `web/github/`；默认图片目录 `dist/` **不再含 JSON**。其他 `web/` 渠道目录不会被改写；当前只配置 GitHub，Cloudflare、ESA 和 123pan 尚未配置各自链接规则。改 `JSON_DIR` 后重新发布只替换该渠道的清单目录，同一构建缓存可复用。不设置 `JSON_DIR` 的旧配置仍在图片目录内生成清单，适合自包含的独立分发。
+默认图片目录 `dist/` **不含 JSON**。`ICON_CHANNEL_github_BASE_URL`、`ICON_CHANNEL_cstcloud_BASE_URL`、`ICON_CHANNEL_gitcode_BASE_URL` 分别是三个渠道的图片根 URL，构建为每个已配置渠道生成渠道根目录下的同名 JSON。Cloudflare、ESA、123pan 等尚未登记 URL 规则的目录不改动。`JSON_DIR` 指定默认渠道目录（`github`），`ICON_BASE_URL` 仍决定该默认渠道在未登记渠道 URL 时的图片根。同一批构建共享图片和转换缓存，按渠道的图片 URL 独立生成与校验。不设置渠道变量及 `JSON_DIR` 的旧配置仍可生成单目录、自包含清单，适合独立分发。
 
 每次构建只将校验通过的 WebP 纳入候选产物；已确认输出和源指纹保留在项目的 `.icon-proxy-build/`，不要手工修改。正常重跑也校验源指纹和逐张输出校验码，只转换未完成项；修改源图后拒绝混用旧缓存，也不能以一次成功构建的同目录缓存代替后续另一组源图。转换耗时与图片数量不同，不能单凭终端停一行判断卡死；确认旧构建已退出后再运行，避免同时运行两个转换进程。失败项不会阻断其他图片的转换，处理后清理报告再复用同一命令。
 
@@ -79,18 +79,23 @@ bash scripts/build.sh
 通常只需要编辑 [scripts/config.sh](scripts/config.sh)：
 
 ```sh
-# 图片在仓库 dist/ 下；JSON 单独放在本配置指定的渠道目录。
+# 图片在仓库 dist/ 下；每个渠道的 JSON 单独放在 web/<渠道>/。
 DIST_DIR="dist"
 JSON_DIR="github"
 
-# 仅图片 URL 前缀，结尾无需斜杠。可换成 https://example.com/icons、assets 或 /icons。
+# 各渠道的图片 URL 根；JSON 在渠道根的 <图标集>.json，图片共用 dist。
+ICON_CHANNEL_github_BASE_URL="https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist"
+ICON_CHANNEL_cstcloud_BASE_URL="https://gitservice.cstcloud.cn/jiashun-wang/icon-proxy/raw/branch/main/dist"
+ICON_CHANNEL_gitcode_BASE_URL="https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist"
+
+# 默认图片根，兼容自带单目录清单、且不登记渠道映射的旧配置。
 ICON_BASE_URL="https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist"
 
 # 可选 JSON 的 name 前缀；不改磁盘上的文件夹或 JSON 文件名。
 PATH_SEGMENT_PREFIX=""
 ```
 
-`JSON_DIR` 是 `web/` 下的直接子目录名，不能带 `/`、`.`、`..`，也不能与图片根重叠；留空是报错。`JSON_DIR="github"` 生成 `web/github/<图标集>.json`；`JSON_DIR="CDN-ESA"` 等等价于另配目标渠道目录。配置不设置 `JSON_DIR` 时，JSON 仍生成在图片目录下。目录与 URL 的规则是：`<ICON_BASE_URL>/<图标集文件夹>/<文件夹内相对路径>/<原文件名>.webp`；`data/` 根目录的图片为 `<ICON_BASE_URL>/<原文件名>.webp`。JSON 所在的渠道目录不属于 URL 规则的一部分。前缀可含端口或路径，不进行 URL 解码、路径规范化或额外的目录创建。
+`ICON_CHANNEL_<渠道>_BASE_URL` 的 `<渠道>` 是 `web/` 下已存在的小写实目录名（仅字母、数字、`_` 或 `-`）；可登记多个渠道，JSON 都是渠道根下 `<图标集>.json`。各渠道图片前缀各自生成、各自校验；前缀须是不以 `/` 结尾的 https URL，不带查询串或片段，不带嵌入用户信息。没登记的渠道不动。例如将 cstcloud 的图片前缀写错，会使本轮构建的该渠道校验失败，不会把该错误 URL 发布到任何渠道。`JSON_DIR` 必须是 `web/` 下直接子目录名且与 `dist` 分隔；未提供渠道表时默认用 `ICON_BASE_URL` 生成自包含清单。目录与 URL 的规则是：`<该渠道的图片根>/<图标集文件夹>/<文件夹内相对路径>/<原文件名>.webp`；`data/` 根目录的图片为 `<该渠道的图片根>/<原文件名>.webp`。JSON 所在的渠道目录不属于 URL 规则的一部分。前缀可含端口或路径，不进行 URL 解码、路径规范化或额外的目录创建。
 
 需要保留多套分发配置时，复制配置，只写不同的字段，然后通过 `--config` 传入；不必修改默认配置：
 
@@ -107,7 +112,7 @@ bash scripts/build.sh --config my-release.sh
 bash scripts/verify.sh --config my-release.sh
 ```
 
-上例没有设置 `JSON_DIR`，是 `releases/color/` 内的自包含分发。要另存 JSON 到渠道，需在配置里写 `JSON_DIR="..."` 并由项目 `web/` 承载；默认的 `github` 只是清单分发目录的名称，图片 URL 仍来自 `ICON_BASE_URL`。`--target DIR` 始终指向图片目录；`--source DIR` 可指定另一份同结构的源数据。也可以只读验证所配置的图片目录和对应渠道 JSON：`bash scripts/verify.sh --target DIR`（渠道由同一配置决定）。自定义配置按 shell 语法加载，应由自己维护；JSON 的 `name` 和所有 URL 来自配置及实际产物，不保留参考文件里 Qure 的名称或 URL 前缀。
+上例没有设置 `JSON_DIR` 或渠道 URL 表，是 `releases/color/` 内的自包含分发，不会更新项目三个渠道的 JSON。`--target DIR` 始终指向图片目录；`--source DIR` 可指定另一份同结构的源数据。默认配置下，`make verify` 会逐个校验配置的三个渠道及其共享图片目录；直接对某渠道使用 `bash scripts/verify.sh --target DIR` 时，可用 `JSON_DIR`、`ICON_BASE_URL` 指定要校对的渠道与图片根。自定义配置按 shell 语法加载，应由自己维护；JSON 的 `name` 和 URL 来自配置及实际产物，不保留参考文件里 Qure 的名称或 URL 前缀。
 
 ## 格式与画质
 
@@ -159,4 +164,4 @@ sudo apt install bash coreutils findutils python3 curl webp imagemagick librsvg2
 brew install bash coreutils findutils python3 curl webp imagemagick librsvg
 ```
 
-建议将这些工具版本与应用一起记录/固定；SVG 光栅化结果受渲染库、字体和版本影响。本流程只生成文件，不联网上传或修改仓库远端；将 `dist` 放到与 `ICON_BASE_URL` 对应的静态站点后，清单 URL 才可访问。
+建议将这些工具版本与应用一起记录/固定；SVG 光栅化结果受渲染库、字体和版本影响。本流程只生成文件，不联网上传或修改仓库远端；将 `dist` 放到各渠道图片根 URL 对应的静态站点后，该渠道的清单 URL 才可访问。

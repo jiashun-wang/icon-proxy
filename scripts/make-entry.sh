@@ -119,6 +119,45 @@ if [[ $action == verify ]]; then
     if [[ -n $SOURCE_OPTION ]]; then export VERIFY_SOURCE="$SOURCE_OPTION"; fi
     export VERIFY_PIXELS="${VERIFY_PIXELS:-0}"
     export PYTHONPATH="$SCRIPT_DIR/lib${PYTHONPATH:+:$PYTHONPATH}"
+    if [[ -n $CONFIG_OPTION ]]; then CONFIG_OPTION=$(resolve_config "$CONFIG_OPTION" "$PWD"); fi
+    if [[ -z $CONFIG_OPTION ]]; then
+        if [[ -f $PROJECT_DIR/scripts/config.sh && ! -L $PROJECT_DIR/scripts/config.sh ]]; then CONFIG_OPTION="$PROJECT_DIR/scripts/config.sh"; fi
+    fi
+    load_config "$CONFIG_OPTION"
+    channel_count=0
+    for channel_candidate in "${!ICON_CHANNEL_BASE_URLS[@]}"; do
+        if [[ -d $PROJECT_DIR/web/$channel_candidate ]]; then channel_count=$((channel_count + 1)); fi
+    done
+    if (( channel_count > 0 )); then
+        ICON_VERIFY_CONFIG="$CONFIG_OPTION" ICON_VERIFY_PROJECT="$PROJECT_DIR" PYTHONPATH="$SCRIPT_DIR/lib${PYTHONPATH:+:$PYTHONPATH}" python3 - "$TARGET_OPTION" "${!ICON_CHANNEL_BASE_URLS[@]}" <<'PY'
+import os, subprocess, sys
+from pathlib import Path
+from conversion_session import work_arguments
+
+project = Path(os.environ["ICON_VERIFY_PROJECT"])
+config = Path(os.environ["ICON_VERIFY_CONFIG"])
+cfg = work_arguments(config)
+result = 0
+for channel in sys.argv[2:]:
+    if not (project / "web" / channel).is_dir():
+        print(f"配置中的 JSON 渠道目录不存在（已有渠道不能自动创建）：{project / 'web' / channel}", flush=True)
+        result = 1
+        continue
+    print(f'校验渠道 {channel}：', flush=True)
+    cmd = [
+        os.environ.get("BASH", "bash"), str(project / "scripts/verify.sh"),
+        "--config", str(config), "--target", sys.argv[1],
+    ]
+    env = dict(os.environ, ICON_BASE_URL=cfg["channel_bases"][channel], JSON_DIR=channel)
+    check = subprocess.run(cmd, env=env)
+    if check.returncode:
+        result = check.returncode
+raise SystemExit(result)
+PY
+            result=$?
+            if (( ${#ICON_CHANNEL_BASE_URLS[@]} > 0 )) || (( result != 0 )); then exit "$result"; fi
+    fi
+    # 旧配置没有渠道表时走原来的单目标校验入口；有渠道名但尚未注册目录也直接校验图片目录。
     args=(--target "$TARGET_OPTION")
     if [[ -n $CONFIG_OPTION ]]; then args+=(--config "$CONFIG_OPTION"); fi
     exec "${BASH:-bash}" "$SCRIPT_DIR/verify.sh" "${args[@]}"

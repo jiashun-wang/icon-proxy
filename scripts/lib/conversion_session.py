@@ -37,10 +37,35 @@ def source_digest(source):
 def work_arguments(config):
     # 配置由可信的项目维护者编写；只输出已定义的布局值，不直接 eval Make 传入的任意文本。
     script = '''import json, os, subprocess
-p=subprocess.run(["bash","-c",'set -eu; unset ICON_BASE_URL ICONSET_DIR PATH_SEGMENT_PREFIX WEBP_MAX_SIDE WEBP_QUALITY WEBP_METHOD WEBP_LOSSLESS ALLOW_ICO JSON_DIR; source "$1"; printf "%s\\\\0" "${ICON_BASE_URL-}" "${ICONSET_DIR-.}" "${PATH_SEGMENT_PREFIX-}" "${WEBP_MAX_SIDE-0}" "${WEBP_QUALITY-90}" "${WEBP_METHOD-6}" "${WEBP_LOSSLESS-0}" "${ALLOW_ICO-0}" "${JSON_DIR-.}"', "self", os.environ["SESSION_CONFIG"]], capture_output=True, check=True)
-print(json.dumps([x.decode() for x in p.stdout.split(b"\\0")[:9]]))'''
-    process = subprocess.run([sys.executable,'-c',script],env={**os.environ,'SESSION_CONFIG':str(config)},capture_output=True,text=True,check=True)
-    return dict(zip(('base','set_dir','prefix','max_side','quality','method','lossless','allow_ico','manifest_dir'),json.loads(process.stdout)))
+loader = r\'\'\'
+set -eu
+unset ICON_BASE_URL ICONSET_DIR PATH_SEGMENT_PREFIX WEBP_MAX_SIDE WEBP_QUALITY WEBP_METHOD WEBP_LOSSLESS ALLOW_ICO JSON_DIR
+unset ICON_CHANNEL_BASE_URLS
+for old in ${!ICON_CHANNEL_@}; do unset "$old"; done
+source "$1"
+printf '%s\\0%s\\0%s\\0%s\\0%s\\0%s\\0%s\\0%s\\0%s\\0' "${ICON_BASE_URL-}" "${ICONSET_DIR-.}" "${PATH_SEGMENT_PREFIX-}" "${WEBP_MAX_SIDE-0}" "${WEBP_QUALITY-90}" "${WEBP_METHOD-6}" "${WEBP_LOSSLESS-0}" "${ALLOW_ICO-0}" "${JSON_DIR-.}"
+for variable in ${!ICON_CHANNEL_@}; do
+    case "$variable" in ICON_CHANNEL_*_BASE_URL)
+        channel=${variable#ICON_CHANNEL_}
+        channel=${channel%_BASE_URL}
+        printf '%s\\0%s\\0' "$channel" "${!variable}"
+        ;;
+    esac
+done
+\'\'\'
+p=subprocess.run(["bash","-c",loader,"self",os.environ["SESSION_CONFIG"]],capture_output=True,check=True)
+fields=p.stdout.split(b"\\0")
+keys=("base","set_dir","prefix","max_side","quality","method","lossless","allow_ico","manifest_dir")
+heads=dict(zip(keys,(v.decode() for v in fields[:len(keys)])))
+rem=fields[len(keys):]
+if rem and rem[-1] == b"": rem.pop()
+if len(rem)%2: raise ValueError("invalid ICON_CHANNEL_<channel>_BASE_URL entry")
+heads["channel_bases"]=dict(zip((rem[i].decode() for i in range(0,len(rem),2)),(rem[i+1].decode() for i in range(0,len(rem),2))))
+print(json.dumps(heads))'''
+    process = subprocess.run([sys.executable,'-c',script],env={**os.environ,'SESSION_CONFIG':str(config)},capture_output=True,text=True)
+    if process.returncode:
+        raise RuntimeError(process.stderr.strip() or '无法读取渠道配置')
+    return json.loads(process.stdout)
 
 
 def valid_image(p):
