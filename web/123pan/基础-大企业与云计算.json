@@ -1,0 +1,149 @@
+{
+  "name": "基础-大企业与云计算",
+  "icons": [
+    {
+      "name": "AWS.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0m000dlnm5s7vuc9la6yfgfDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Alibaba.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0m000dlnm5u29k2d2a4lzxlDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Cloudflare-2.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0l000dlnm5t8b9smrui7agiDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Nvidia-Logo.wine-1.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0m000dlnm5qzjmxjha1xqecDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Nvidia-Logo.wine-2.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0l000dlnm5q6cc4pnufj97kDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "WestData1.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0n000dlnm5sxmxr8tptj2r2DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "adobe-color.variant-2.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0l000dlnm5rf2v7wbukiy58DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "adobe-color.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0n000dlnm5rqe1afjpo34gyDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "adobefirefly-color.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0l000dlnm5t8b9s12ui6dyrDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "alibaba-color.variant-2.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0m000dlnm5s7vub7ea6x11tDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "alibaba-color.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0l000dlnm5q6cc119ufcihwDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "alibabacloud-color.variant-2.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0n000dlnm5sxmxmk9ptal2zDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "alibabacloud-color.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0l000dlnm5rf2v8lyukj194DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "aws-color.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0m000dlnm5qzjmuesa1rk57DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "azure.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0n000dlnm5rqe1b0upo41b5DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "baiducloud-color.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0n000dlnm5usi3an3pqyi6iDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "cisco.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0n000dlnm5sxmxn2zptbjpfDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "cloudflare-1.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0l000dlnm5q6cc1m0ufd2riDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "cloudflare-color.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0m000dlnm5qzjmux5a1sc5lDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "huaweicloud-color.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0l000dlnm5rf2v9ymukk34sDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "ibm.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0m000dlnm5s7vudj6a6z6f3DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "logo_china-mobile-1.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0n000dlnm5rqe1bjbpo5yh1DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "logo_china-telecom.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0n000dlnm5usi3a43pqxwdtDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "logo_china-unicom-1.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0m000dlnm5qzjmvfla1t3h1DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "logo_xiaomi_logo.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0l000dlnm5t8b9tveui9k2cDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "logos_adobe-icon.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0m000dlnm5s7vufl4a71z52DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "logos_cloud9.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0l000dlnm5rf2vglluknuqjDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "logos_google-cloud.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0n000dlnm5rqe1d35po8mdqDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "logos_microsoft-azure.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0m000dlnm5qzjmwz6a1wxkkDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "meta.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0l000dlnm5t8b9voguicp20DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "nvidia-color.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0m000dlnm5s7vuis5a74ce9DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "openit.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0l000dlnm5q6cc583ufkjxeDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "oracle.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0l000dlnm5t8b9z9vuieryeDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "tencentcloud-color.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0l000dlnm5t8b9zzwuif5ihDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "tencentcloud.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0m000dlnm5s7vum76a76z37DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "vscode-icons_file-type-aws.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0n000dlnm5rqe1f63pocly1DIYwDdQzDwJzDGxvAIi2.webp"
+    }
+  ]
+}

@@ -1,0 +1,401 @@
+{
+  "name": "基础-国家地区党政",
+  "icons": [
+    {
+      "name": "AR.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0n000dlnm5sxmwo9ips8vnaDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "AU.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0n000dlnm5usi2dkyppwrt7DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Africa_Map.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0l000dlnm5q6cb6rduea6wtDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "America_Map.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0l000dlnm5t8b92mquh4h8vDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Argentina.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0m000dlnm5qzjm65ya0pyoyDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Asia_Map.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0m000dlnm5u29ja56a3jkx9DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Australia-2.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0l000dlnm5rf2ummnujha4sDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "BR.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0m000dlnm5s7vs7ela5whojDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Brazil.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0m000dlnm5u29japxa3kpwtDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "CA.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0n000dlnm5sxmwounps9mmfDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "CC.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0l000dlnm5q6cbaieuecjnnDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "CN.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0m000dlnm5qzjm891a0tklqDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Canada.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0n000dlnm5rqe0r1upn330yDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "China.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0l000dlnm5q6cbewzueeeesDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "China_Map.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0m000dlnm5u29jbvqa3m4doDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "DE.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0m000dlnm5qzjm9ssa0wikmDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Danghui-2.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0l000dlnm5t8b992cuhbc92DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "EG.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0l000dlnm5t8b99o7uhcytdDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "EU.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0n000dlnm5usi2hu1pq42keDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Egypt.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0l000dlnm5rf2uquwujpoq3DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Europe_Map.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0m000dlnm5s7vsthta64rlvDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "European_Union.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0l000dlnm5q6cbl0ruejrueDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "FI.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0l000dlnm5t8b9aa3uhds7xDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "FR.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0n000dlnm5sxmwtfwpshd6oDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Finland.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0m000dlnm5u29jfeoa3sxfhDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "France.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0m000dlnm5qzjmatna0yzwsDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Germany.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0l000dlnm5rf2urdaujqk61DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "HC.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0n000dlnm5usi2icgpq5og0DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "HK.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0m000dlnm5s7vszp8a656nkDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Hong_Kong.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0l000dlnm5q6cblleuek8a1DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "IN.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0l000dlnm5t8b9avuuhe7rlDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "India.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0m000dlnm5u29jfzia3tjmcDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "JP.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0m000dlnm5qzjmbcea0zsajDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Japan.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0n000dlnm5sxmwtyapsixkvDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "KR.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0l000dlnm5rf2urvrujr4n6DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Korea-1.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0n000dlnm5usi2iuupq6ovhDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Korea-2.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0l000dlnm5t8b9bhnuhfho7DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "LA.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0m000dlnm5u29jgkda3ugjbDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "LA_Map.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0n000dlnm5rqe0vyspnc15lDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "MO.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0m000dlnm5qzjmbuua10b38DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "MY.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0n000dlnm5rqe0wjypndy2yDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Macao.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0l000dlnm5q6cbm4guelyagDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Malaysia.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0n000dlnm5usi2jdipq7kuqDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Null_Nation.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0m000dlnm5u29jh5ga3vwy0DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Oceania_Map.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0l000dlnm5q6cbmn7uem0d1DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "PH.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0l000dlnm5rf2usy3ujtystDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Philippines.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0m000dlnm5qzjmcd8a11u2xDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Pirate_Nation.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0n000dlnm5usi2jwhpq8efmDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "RU.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0m000dlnm5s7vt2zva68dxbDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Russia.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0n000dlnm5sxmwvm4pslt9jDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "SG.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0m000dlnm5u29jhq7a3wdxdDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Singapore.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0l000dlnm5q6cbn7kuenhpjDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "StreamingCN.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0m000dlnm5s7vt42fa69g3dDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "TH.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0l000dlnm5t8b9dzduhjo8rDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "TR.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0m000dlnm5s7vt8c1a6d7t5DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "TW.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0n000dlnm5rqe10axpnkt0cDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Taiwan.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0m000dlnm5u29jib3a3xiw9DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Thailand.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0l000dlnm5rf2uuidujwn7kDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Turkey-2.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0n000dlnm5rqe0zscpnjdoiDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "UA.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0n000dlnm5sxmwywnpsrwo7DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "UK.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0n000dlnm5rqe10vcpnlkzgDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "UN.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0m000dlnm5u29jlsla43mkcDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "US.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0m000dlnm5s7vtcl8a6hiukDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Ukraine.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0l000dlnm5t8b9h24uhoqx1DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "United_Kingdom.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0m000dlnm5s7vtbgya6gtrpDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "United_Nations.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0m000dlnm5u29jmd8a44j12DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "United_States.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0l000dlnm5rf2uxmwuk27kfDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "United_States_Map.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0n000dlnm5usi2p44pqh6bjDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "bigben.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0l000dlnm5t8b95dyuh540yDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "brandenburggate.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0l000dlnm5q6cb7p7ueb1z8DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "chiangkaishekmemorialhouse.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0m000dlnm5s7vsaxqa5yna1DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "christtheredeemer.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0n000dlnm5sxmwqk0psc4w3DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "cntower.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0l000dlnm5t8b97uuuh9v77DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "colosseum.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0m000dlnm5s7vsg4ra61r0dDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "cppcc.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0l000dlnm5t8b98gfuhal9vDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "cso.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0l000dlnm5rf2uptpujnextDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "eiffeltower.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0m000dlnm5qzjmab7a0xk7yDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "gyeongbokgungpalace.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0n000dlnm5rqe0vg6pnbf8cDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "leaningtowerofpisa.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0m000dlnm5s7vt0t8a668idDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "londoneye.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0n000dlnm5sxmwuikpsj21eDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "merlion.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0l000dlnm5rf2use4ujsp5hDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "nationalmonument.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0l000dlnm5t8b9c38uhgam0DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "obeliscodebuenosaires.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0m000dlnm5s7vt1z7a67phjDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "petronastowers.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0n000dlnm5sxmwv21psks50DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "ruinsofsaintpauls.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0l000dlnm5t8b9cp1uhhxh4DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "saintbasilscathedral.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0n000dlnm5rqe0x2apneok2DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "skylines.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0l000dlnm5rf2utgouju907DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "statueofliberty.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0m000dlnm5qzjmcvsa12jjfDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "stonehenge.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0n000dlnm5usi2kexpq9lr8DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "sultanahmedmosque.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0l000dlnm5t8b9ddiuhiy8lDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "sydneyoperahouse.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0n000dlnm5sxmww4upsmcjiDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "taipei101.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0n000dlnm5rqe0xkqpnf7ttDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "tajmahal.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0l000dlnm5rf2utzzujvvslDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "thefederalassembly.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0n000dlnm5rqe0yofpnhocnDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "thegreatwall.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0m000dlnm5u29jjh2a3zoeqDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "thewhitehouse.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0n000dlnm5rqe0z6wpni3gfDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "torii.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0n000dlnm5usi2mhlpqddt3DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "youth.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0m000dlnm5qzjmh10a1au54DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "国徽1024.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0m000dlnm5s7vs61oa5vq96DIYwDdQzDwJzDGxvAIi2.webp"
+    }
+  ]
+}

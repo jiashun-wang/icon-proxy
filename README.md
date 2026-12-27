@@ -74,6 +74,22 @@ bash scripts/build.sh
 
 `name` 保留磁盘上的原文件名，只把扩展名改为 `.webp`；`url` 保留表示相对路径和子目录的 `/`，对其余路径段中的中文、空格及 `#`、`?`、`%` 等字符做 UTF-8 百分号编码，与 HTTP 客户端的字面路径一致。含空格和非 ASCII 字符的图标集通过可移植的 ASCII JSON 文件名保存清单，完整原名在 JSON 的 `name` 字段及 URL 解码后的路径中。目录名不合并成一段。清单文件名前缀默认为空（`<图标集目录名>.json`）；可在配置中用 `PATH_SEGMENT_PREFIX` 区分多份清单（例如 `Color-<目录名>.json`）。每个顶层图标集目录生成一份清单，其下嵌套文件保留在 URL 中。例如对 `通用泛用/时间logo/day_01_96px.webp`，`url` 的目录部分是 `通用泛用/时间logo/` 的相应 URL 编码，而不是把整个相对目录当作单个文件名编码。
 
+### 单独生成 123pan 清单
+
+`123pan` 的图片地址来自上传后的分享链接，不能用公共图片根拼接，也不参与上面的 `make CHANNEL=...` 渠道构建。把导出的工作簿放在项目的 [data/202612280416583381202.xlsx](</Users/wjs/Desktop/个人技术开发项目/icon-proxy/data/202612280416583381202.xlsx>)（这是 123pan 的输入位置，不是图标源目录 `icon/`），然后运行：
+
+```sh
+python3 scripts/build-123pan.py --dry-run  # 只预览图标集和条目数量
+python3 scripts/build-123pan.py --check-dist  # 对照 dist 与工作簿，列出缺失的 WebP
+python3 scripts/build-123pan.py --check-dist dist --workbook data/202612280416583381202.xlsx
+python3 scripts/build-123pan.py            # 生成到 web/123pan/
+python3 scripts/tests/test_build_123pan.py  # 离线合成工作簿测试
+```
+
+`--check-dist [DIR]` 只读核对 `DIR` 下每个顶层图标集目录的 `.webp` 是否在选定工作簿的 `文件夹` 列中有完整位置；可传别的 `DIR`，默认项目的 `dist/`。有缺失时列出分类和文件名，退出码为 `1`，无缺失为 `0`。不按分享链接或数值大小判断是否已上传；检测不到该目录或工作簿错误时也会报错退出。检查不会改写清单、生成图片或上传，`dist` 的嵌套子目录不另生成清单。
+
+脚本只使用 Python 标准库，从活动工作表按 `源名称`、`文件夹`、`文件大小`、`文件链接` 四列读取记录。按 `文件夹` 里的 `/图标集/…/文件名.webp` 顶层图标集分组，保留每条原始文件链接，生成与 GitHub 相同的 `name` / `icons[name,url]` 结构；不翻译、编码或猜测分享地址，也不改写 `url` 为某个公共前缀。工作簿未列出的图标和分类不生成，空行忽略。JSON 按图标名排序并使用 UTF-8 文本；图片只链接原工作簿中的地址，不上传、不复制或转换。脚本只替换它生成的同名清单，其他分类及手工文件保持原样；`--sheet 工作表名` 可指定表，`--target DIR` 可指定既有目录，`--source icon` 可额外检查工作簿内各文件是否与该源目录下的 WebP 同名。格式、重复或冲突条目有误时不会替换现有清单。
+
 ## 修改配置
 
 通常只需要编辑 [scripts/config.sh](scripts/config.sh)：

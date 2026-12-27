@@ -1,0 +1,109 @@
+{
+  "name": "场景-搜索引擎和浏览器",
+  "icons": [
+    {
+      "name": "Bing-2.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0n000dlnm5sxmy5wopu31e6DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Google-2.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0m000dlnm5u29kl6ha5esnnDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Google-3.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0m000dlnm5s7vv8y7a7r5xkDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Google_Search.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0l000dlnm5rf2vtvsulc3qqDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Yahoo.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0l000dlnm5t8bao99uj4m6kDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "Yahoo_1.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0m000dlnm5qzjnkuea2o86bDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "baidu.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0m000dlnm5s7vv7xaa7q0y5DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "bing-1.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0n000dlnm5rqe1u95powapaDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "bing-color.variant-2.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0l000dlnm5q6ccg5rug5dcdDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "bing-color.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0l000dlnm5t8baho8uizcd7DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "google-1.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0m000dlnm5qzjnilga2kfloDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "google-color.variant-2.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0n000dlnm5rqe1uropoxr39DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "google-color.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0n000dlnm5usi3pp2prr72uDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "google.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0n000dlnm5sxmy83opu43kzDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "logo_brower_chrome.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0l000dlnm5q6ccgobug6qlfDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "logo_brower_firefox.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0m000dlnm5u29klrza5fia7DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "logo_brower_microsoft_new_edge.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0l000dlnm5rf2vuekuld3usDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "logo_google_icon.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0m000dlnm5qzjnj7ga2lyaaDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "logos_chrome.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0m000dlnm5s7vv9zda7sw26DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "logos_duckduckgo.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0n000dlnm5rqe1vazpoy2qiDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "logos_firefox.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0n000dlnm5usi3q7lprs33sDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "logos_google-icon.webp",
+      "url": "https://vip.123pan.cn/1830663561/ynf1no03t0m000dlnm5qzjnjsxa2mdf2DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "logos_internetexplorer.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0l000dlnm5t8balbiuj2hbcDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "logos_microsoft-edge.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0m000dlnm5u29kmxta5hucgDIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "logos_tor-browser.webp",
+      "url": "https://vip.123pan.cn/1830663561/yk6baz03t0l000dlnm5rf2vw09ulgrr0DIYwDdQzDwJzDGxvAIi2.webp"
+    },
+    {
+      "name": "yandex-1.webp",
+      "url": "https://vip.123pan.cn/1830663561/ymjew503t0n000dlnm5usi3p6nprqz7gDIYwDdQzDwJzDGxvAIi2.webp"
+    }
+  ]
+}
