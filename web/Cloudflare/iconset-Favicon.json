@@ -1,0 +1,2561 @@
+{
+  "name": "iconset-Favicon",
+  "icons": [
+    {
+      "name": "aarch64-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/aarch64-original.webp"
+    },
+    {
+      "name": "adonisjs-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/adonisjs-original.webp"
+    },
+    {
+      "name": "aerospike-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/aerospike-original.webp"
+    },
+    {
+      "name": "aframe-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/aframe-original.webp"
+    },
+    {
+      "name": "aftereffects-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/aftereffects-original.webp"
+    },
+    {
+      "name": "aiassistant-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/aiassistant-original.webp"
+    },
+    {
+      "name": "akka-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/akka-original.webp"
+    },
+    {
+      "name": "algolia-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/algolia-original.webp"
+    },
+    {
+      "name": "almalinux-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/almalinux-original.webp"
+    },
+    {
+      "name": "alpinejs-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/alpinejs-original.webp"
+    },
+    {
+      "name": "amazonwebservices-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/amazonwebservices-original.webp"
+    },
+    {
+      "name": "anaconda-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/anaconda-original.webp"
+    },
+    {
+      "name": "android-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/android-original.webp"
+    },
+    {
+      "name": "androidstudio-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/androidstudio-original.webp"
+    },
+    {
+      "name": "angular-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/angular-original.webp"
+    },
+    {
+      "name": "angularjs-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/angularjs-original.webp"
+    },
+    {
+      "name": "angularmaterial-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/angularmaterial-original.webp"
+    },
+    {
+      "name": "ansible-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/ansible-original.webp"
+    },
+    {
+      "name": "ansys-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/ansys-original.webp"
+    },
+    {
+      "name": "antdesign-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/antdesign-original.webp"
+    },
+    {
+      "name": "antigravity-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/antigravity-original.webp"
+    },
+    {
+      "name": "apache-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/apache-original.webp"
+    },
+    {
+      "name": "apacheairflow-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/apacheairflow-original.webp"
+    },
+    {
+      "name": "apacheignite-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/apacheignite-original.webp"
+    },
+    {
+      "name": "apachekafka-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/apachekafka-original.webp"
+    },
+    {
+      "name": "apachespark-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/apachespark-original.webp"
+    },
+    {
+      "name": "apex-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/apex-original.webp"
+    },
+    {
+      "name": "apify-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/apify-original.webp"
+    },
+    {
+      "name": "apl-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/apl-original.webp"
+    },
+    {
+      "name": "apollographql-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/apollographql-original.webp"
+    },
+    {
+      "name": "appcelerator-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/appcelerator-original.webp"
+    },
+    {
+      "name": "apple-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/apple-original.webp"
+    },
+    {
+      "name": "appwrite-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/appwrite-original.webp"
+    },
+    {
+      "name": "archlinux-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/archlinux-original.webp"
+    },
+    {
+      "name": "arduino-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/arduino-original.webp"
+    },
+    {
+      "name": "argocd-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/argocd-original.webp"
+    },
+    {
+      "name": "artixlinux-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/artixlinux-original.webp"
+    },
+    {
+      "name": "aspire-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/aspire-original.webp"
+    },
+    {
+      "name": "astro-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/astro-original.webp"
+    },
+    {
+      "name": "atom-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/atom-original.webp"
+    },
+    {
+      "name": "awk-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/awk-original.webp"
+    },
+    {
+      "name": "azure-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/azure-original.webp"
+    },
+    {
+      "name": "azuredatafactory-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/azuredatafactory-original.webp"
+    },
+    {
+      "name": "azuredevops-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/azuredevops-original.webp"
+    },
+    {
+      "name": "azuresqldatabase-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/azuresqldatabase-original.webp"
+    },
+    {
+      "name": "babel-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/babel-original.webp"
+    },
+    {
+      "name": "babylonjs-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/babylonjs-original.webp"
+    },
+    {
+      "name": "backbonejs-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/backbonejs-original.webp"
+    },
+    {
+      "name": "ballerina-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/ballerina-original.webp"
+    },
+    {
+      "name": "bamboo-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/bamboo-original.webp"
+    },
+    {
+      "name": "bash-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/bash-original.webp"
+    },
+    {
+      "name": "bazel-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/bazel-original.webp"
+    },
+    {
+      "name": "beats-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/beats-original.webp"
+    },
+    {
+      "name": "behance-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/behance-original.webp"
+    },
+    {
+      "name": "bevyengine-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/bevyengine-original.webp"
+    },
+    {
+      "name": "biome-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/biome-original.webp"
+    },
+    {
+      "name": "bitbucket-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/bitbucket-original.webp"
+    },
+    {
+      "name": "blazor-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/blazor-original.webp"
+    },
+    {
+      "name": "blender-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/blender-original.webp"
+    },
+    {
+      "name": "bootstrap-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/bootstrap-original.webp"
+    },
+    {
+      "name": "bower-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/bower-original.webp"
+    },
+    {
+      "name": "browserstack-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/browserstack-original.webp"
+    },
+    {
+      "name": "bruno-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/bruno-original.webp"
+    },
+    {
+      "name": "bun-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/bun-original.webp"
+    },
+    {
+      "name": "burpsuite-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/burpsuite-original.webp"
+    },
+    {
+      "name": "c-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/c-original.webp"
+    },
+    {
+      "name": "cachyos-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/cachyos-original.webp"
+    },
+    {
+      "name": "cairo-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/cairo-original.webp"
+    },
+    {
+      "name": "cake-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/cake-original.webp"
+    },
+    {
+      "name": "cakephp-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/cakephp-original.webp"
+    },
+    {
+      "name": "canva-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/canva-original.webp"
+    },
+    {
+      "name": "capacitor-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/capacitor-original.webp"
+    },
+    {
+      "name": "carbon-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/carbon-original.webp"
+    },
+    {
+      "name": "cassandra-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/cassandra-original.webp"
+    },
+    {
+      "name": "centos-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/centos-original.webp"
+    },
+    {
+      "name": "ceph-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/ceph-original.webp"
+    },
+    {
+      "name": "ceylon-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/ceylon-original.webp"
+    },
+    {
+      "name": "chakraui-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/chakraui-original.webp"
+    },
+    {
+      "name": "chartjs-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/chartjs-original.webp"
+    },
+    {
+      "name": "chrome-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/chrome-original.webp"
+    },
+    {
+      "name": "clarity-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/clarity-original.webp"
+    },
+    {
+      "name": "claude-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/claude-original.webp"
+    },
+    {
+      "name": "claudecode-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/claudecode-original.webp"
+    },
+    {
+      "name": "clickhouse-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/clickhouse-original.webp"
+    },
+    {
+      "name": "clion-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/clion-original.webp"
+    },
+    {
+      "name": "clojure-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/clojure-original.webp"
+    },
+    {
+      "name": "clojurescript-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/clojurescript-original.webp"
+    },
+    {
+      "name": "cloudflare-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/cloudflare-original.webp"
+    },
+    {
+      "name": "cloudflareworkers-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/cloudflareworkers-original.webp"
+    },
+    {
+      "name": "cloudrun-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/cloudrun-original.webp"
+    },
+    {
+      "name": "cmake-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/cmake-original.webp"
+    },
+    {
+      "name": "cobol-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/cobol-original.webp"
+    },
+    {
+      "name": "codeac-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/codeac-original.webp"
+    },
+    {
+      "name": "codeberg-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/codeberg-original.webp"
+    },
+    {
+      "name": "codepen-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/codepen-original.webp"
+    },
+    {
+      "name": "codex-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/codex-original.webp"
+    },
+    {
+      "name": "coffeescript-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/coffeescript-original.webp"
+    },
+    {
+      "name": "composer-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/composer-original.webp"
+    },
+    {
+      "name": "confluence-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/confluence-original.webp"
+    },
+    {
+      "name": "consul-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/consul-original.webp"
+    },
+    {
+      "name": "contao-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/contao-original.webp"
+    },
+    {
+      "name": "cordova-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/cordova-original.webp"
+    },
+    {
+      "name": "corejs-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/corejs-original.webp"
+    },
+    {
+      "name": "cosmosdb-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/cosmosdb-original.webp"
+    },
+    {
+      "name": "couchbase-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/couchbase-original.webp"
+    },
+    {
+      "name": "couchdb-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/couchdb-original.webp"
+    },
+    {
+      "name": "cpanel-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/cpanel-original.webp"
+    },
+    {
+      "name": "cplusplus-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/cplusplus-original.webp"
+    },
+    {
+      "name": "crystal-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/crystal-original.webp"
+    },
+    {
+      "name": "csharp-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/csharp-original.webp"
+    },
+    {
+      "name": "css-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/css-original.webp"
+    },
+    {
+      "name": "css3-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/css3-original.webp"
+    },
+    {
+      "name": "cursor-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/cursor-original.webp"
+    },
+    {
+      "name": "cypressio-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/cypressio-original.webp"
+    },
+    {
+      "name": "d3js-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/d3js-original.webp"
+    },
+    {
+      "name": "dart-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/dart-original.webp"
+    },
+    {
+      "name": "datadog-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/datadog-original.webp"
+    },
+    {
+      "name": "datagrip-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/datagrip-original.webp"
+    },
+    {
+      "name": "dataspell-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/dataspell-original.webp"
+    },
+    {
+      "name": "datatables-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/datatables-original.webp"
+    },
+    {
+      "name": "dbeaver-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/dbeaver-original.webp"
+    },
+    {
+      "name": "debian-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/debian-original.webp"
+    },
+    {
+      "name": "delphi-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/delphi-original.webp"
+    },
+    {
+      "name": "denojs-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/denojs-original.webp"
+    },
+    {
+      "name": "detaspace-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/detaspace-original.webp"
+    },
+    {
+      "name": "devicon-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/devicon-original.webp"
+    },
+    {
+      "name": "digitalocean-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/digitalocean-original.webp"
+    },
+    {
+      "name": "discloud-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/discloud-original.webp"
+    },
+    {
+      "name": "discordjs-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/discordjs-original.webp"
+    },
+    {
+      "name": "djangorest-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/djangorest-original.webp"
+    },
+    {
+      "name": "docker-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/docker-original.webp"
+    },
+    {
+      "name": "doctrine-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/doctrine-original.webp"
+    },
+    {
+      "name": "dot-net-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/dot-net-original.webp"
+    },
+    {
+      "name": "dotnetcore-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/dotnetcore-original.webp"
+    },
+    {
+      "name": "dovecot-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/dovecot-original.webp"
+    },
+    {
+      "name": "dreamweaver-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/dreamweaver-original.webp"
+    },
+    {
+      "name": "dropwizard-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/dropwizard-original.webp"
+    },
+    {
+      "name": "drupal-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/drupal-original.webp"
+    },
+    {
+      "name": "duckdb-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/duckdb-original.webp"
+    },
+    {
+      "name": "dyalog-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/dyalog-original.webp"
+    },
+    {
+      "name": "dynamodb-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/dynamodb-original.webp"
+    },
+    {
+      "name": "dynatrace-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/dynatrace-original.webp"
+    },
+    {
+      "name": "eclipse-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/eclipse-original.webp"
+    },
+    {
+      "name": "ecto-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/ecto-original.webp"
+    },
+    {
+      "name": "elasticsearch-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/elasticsearch-original.webp"
+    },
+    {
+      "name": "electron-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/electron-original.webp"
+    },
+    {
+      "name": "eleventy-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/eleventy-original.webp"
+    },
+    {
+      "name": "elixir-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/elixir-original.webp"
+    },
+    {
+      "name": "elm-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/elm-original.webp"
+    },
+    {
+      "name": "emacs-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/emacs-original.webp"
+    },
+    {
+      "name": "emailjs-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/emailjs-original.webp"
+    },
+    {
+      "name": "embeddedc-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/embeddedc-original.webp"
+    },
+    {
+      "name": "ember-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/ember-original.webp"
+    },
+    {
+      "name": "entityframeworkcore-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/entityframeworkcore-original.webp"
+    },
+    {
+      "name": "envoy-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/envoy-original.webp"
+    },
+    {
+      "name": "erlang-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/erlang-original.webp"
+    },
+    {
+      "name": "eslint-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/eslint-original.webp"
+    },
+    {
+      "name": "expo-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/expo-original.webp"
+    },
+    {
+      "name": "express-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/express-original.webp"
+    },
+    {
+      "name": "facebook-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/facebook-original.webp"
+    },
+    {
+      "name": "fastapi-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/fastapi-original.webp"
+    },
+    {
+      "name": "fastify-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/fastify-original.webp"
+    },
+    {
+      "name": "faunadb-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/faunadb-original.webp"
+    },
+    {
+      "name": "feathersjs-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/feathersjs-original.webp"
+    },
+    {
+      "name": "fedora-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/fedora-original.webp"
+    },
+    {
+      "name": "fiber-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/fiber-original.webp"
+    },
+    {
+      "name": "figma-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/figma-original.webp"
+    },
+    {
+      "name": "filamentphp-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/filamentphp-original.webp"
+    },
+    {
+      "name": "filezilla-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/filezilla-original.webp"
+    },
+    {
+      "name": "firebase-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/firebase-original.webp"
+    },
+    {
+      "name": "firebird-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/firebird-original.webp"
+    },
+    {
+      "name": "firefox-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/firefox-original.webp"
+    },
+    {
+      "name": "fish-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/fish-original.webp"
+    },
+    {
+      "name": "flask-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/flask-original.webp"
+    },
+    {
+      "name": "flutter-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/flutter-original.webp"
+    },
+    {
+      "name": "flyway-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/flyway-original.webp"
+    },
+    {
+      "name": "forgejo-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/forgejo-original.webp"
+    },
+    {
+      "name": "fortran-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/fortran-original.webp"
+    },
+    {
+      "name": "foundation-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/foundation-original.webp"
+    },
+    {
+      "name": "framework7-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/framework7-original.webp"
+    },
+    {
+      "name": "frankenphp-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/frankenphp-original.webp"
+    },
+    {
+      "name": "fsharp-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/fsharp-original.webp"
+    },
+    {
+      "name": "fusion-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/fusion-original.webp"
+    },
+    {
+      "name": "gardener-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/gardener-original.webp"
+    },
+    {
+      "name": "gatling-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/gatling-original.webp"
+    },
+    {
+      "name": "gatsby-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/gatsby-original.webp"
+    },
+    {
+      "name": "gazebo-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/gazebo-original.webp"
+    },
+    {
+      "name": "gcc-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/gcc-original.webp"
+    },
+    {
+      "name": "gentoo-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/gentoo-original.webp"
+    },
+    {
+      "name": "ghidra-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/ghidra-original.webp"
+    },
+    {
+      "name": "ghost-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/ghost-original.webp"
+    },
+    {
+      "name": "gimp-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/gimp-original.webp"
+    },
+    {
+      "name": "git-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/git-original.webp"
+    },
+    {
+      "name": "gitbook-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/gitbook-original.webp"
+    },
+    {
+      "name": "gitea-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/gitea-original.webp"
+    },
+    {
+      "name": "github-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/github-original.webp"
+    },
+    {
+      "name": "githubactions-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/githubactions-original.webp"
+    },
+    {
+      "name": "githubcodespaces-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/githubcodespaces-original.webp"
+    },
+    {
+      "name": "githubcopilot-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/githubcopilot-original.webp"
+    },
+    {
+      "name": "gitkraken-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/gitkraken-original.webp"
+    },
+    {
+      "name": "gitlab-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/gitlab-original.webp"
+    },
+    {
+      "name": "gitpod-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/gitpod-original.webp"
+    },
+    {
+      "name": "gleam-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/gleam-original.webp"
+    },
+    {
+      "name": "glitch-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/glitch-original.webp"
+    },
+    {
+      "name": "gnuradio-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/gnuradio-original.webp"
+    },
+    {
+      "name": "go-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/go-original.webp"
+    },
+    {
+      "name": "godot-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/godot-original.webp"
+    },
+    {
+      "name": "goland-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/goland-original.webp"
+    },
+    {
+      "name": "google-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/google-original.webp"
+    },
+    {
+      "name": "googleappscript-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/googleappscript-original.webp"
+    },
+    {
+      "name": "googlecloud-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/googlecloud-original.webp"
+    },
+    {
+      "name": "googlecolab-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/googlecolab-original.webp"
+    },
+    {
+      "name": "gradle-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/gradle-original.webp"
+    },
+    {
+      "name": "grafana-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/grafana-original.webp"
+    },
+    {
+      "name": "grafanaloki-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/grafanaloki-original.webp"
+    },
+    {
+      "name": "grails-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/grails-original.webp"
+    },
+    {
+      "name": "groovy-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/groovy-original.webp"
+    },
+    {
+      "name": "grpc-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/grpc-original.webp"
+    },
+    {
+      "name": "grunt-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/grunt-original.webp"
+    },
+    {
+      "name": "hadoop-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/hadoop-original.webp"
+    },
+    {
+      "name": "handlebars-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/handlebars-original.webp"
+    },
+    {
+      "name": "haproxy-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/haproxy-original.webp"
+    },
+    {
+      "name": "harbor-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/harbor-original.webp"
+    },
+    {
+      "name": "hardhat-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/hardhat-original.webp"
+    },
+    {
+      "name": "harvester-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/harvester-original.webp"
+    },
+    {
+      "name": "haskell-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/haskell-original.webp"
+    },
+    {
+      "name": "haxe-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/haxe-original.webp"
+    },
+    {
+      "name": "helix-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/helix-original.webp"
+    },
+    {
+      "name": "helm-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/helm-original.webp"
+    },
+    {
+      "name": "heroku-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/heroku-original.webp"
+    },
+    {
+      "name": "hibernate-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/hibernate-original.webp"
+    },
+    {
+      "name": "homebrew-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/homebrew-original.webp"
+    },
+    {
+      "name": "hoppscotch-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/hoppscotch-original.webp"
+    },
+    {
+      "name": "html5-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/html5-original.webp"
+    },
+    {
+      "name": "htmx-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/htmx-original.webp"
+    },
+    {
+      "name": "huggingface-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/huggingface-original.webp"
+    },
+    {
+      "name": "hugo-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/hugo-original.webp"
+    },
+    {
+      "name": "hyperv-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/hyperv-original.webp"
+    },
+    {
+      "name": "hyprland-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/hyprland-original.webp"
+    },
+    {
+      "name": "icinga-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/icinga-original.webp"
+    },
+    {
+      "name": "idris-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/idris-original.webp"
+    },
+    {
+      "name": "ie10-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/ie10-original.webp"
+    },
+    {
+      "name": "ifttt-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/ifttt-original.webp"
+    },
+    {
+      "name": "illustrator-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/illustrator-original.webp"
+    },
+    {
+      "name": "inertiajs-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/inertiajs-original.webp"
+    },
+    {
+      "name": "influxdb-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/influxdb-original.webp"
+    },
+    {
+      "name": "inkscape-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/inkscape-original.webp"
+    },
+    {
+      "name": "insomnia-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/insomnia-original.webp"
+    },
+    {
+      "name": "intellij-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/intellij-original.webp"
+    },
+    {
+      "name": "ionic-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/ionic-original.webp"
+    },
+    {
+      "name": "istio-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/istio-original.webp"
+    },
+    {
+      "name": "jaegertracing-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/jaegertracing-original.webp"
+    },
+    {
+      "name": "jamstack-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/jamstack-original.webp"
+    },
+    {
+      "name": "jasmine-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/jasmine-original.webp"
+    },
+    {
+      "name": "java-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/java-original.webp"
+    },
+    {
+      "name": "javascript-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/javascript-original.webp"
+    },
+    {
+      "name": "jeet-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/jeet-original.webp"
+    },
+    {
+      "name": "jekyll-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/jekyll-original.webp"
+    },
+    {
+      "name": "jenkins-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/jenkins-original.webp"
+    },
+    {
+      "name": "jetbrains-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/jetbrains-original.webp"
+    },
+    {
+      "name": "jetpackcompose-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/jetpackcompose-original.webp"
+    },
+    {
+      "name": "jhipster-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/jhipster-original.webp"
+    },
+    {
+      "name": "jira-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/jira-original.webp"
+    },
+    {
+      "name": "jiraalign-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/jiraalign-original.webp"
+    },
+    {
+      "name": "jquery-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/jquery-original.webp"
+    },
+    {
+      "name": "json-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/json-original.webp"
+    },
+    {
+      "name": "jule-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/jule-original.webp"
+    },
+    {
+      "name": "julia-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/julia-original.webp"
+    },
+    {
+      "name": "junie-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/junie-original.webp"
+    },
+    {
+      "name": "junit-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/junit-original.webp"
+    },
+    {
+      "name": "jupyter-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/jupyter-original.webp"
+    },
+    {
+      "name": "jwt-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/jwt-original.webp"
+    },
+    {
+      "name": "k3os-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/k3os-original.webp"
+    },
+    {
+      "name": "k3s-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/k3s-original.webp"
+    },
+    {
+      "name": "k6-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/k6-original.webp"
+    },
+    {
+      "name": "kaggle-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/kaggle-original.webp"
+    },
+    {
+      "name": "kaldi-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/kaldi-original.webp"
+    },
+    {
+      "name": "kalilinux-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/kalilinux-original.webp"
+    },
+    {
+      "name": "karatelabs-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/karatelabs-original.webp"
+    },
+    {
+      "name": "karma-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/karma-original.webp"
+    },
+    {
+      "name": "kdeneon-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/kdeneon-original.webp"
+    },
+    {
+      "name": "keras-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/keras-original.webp"
+    },
+    {
+      "name": "kibana-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/kibana-original.webp"
+    },
+    {
+      "name": "knexjs-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/knexjs-original.webp"
+    },
+    {
+      "name": "kotlin-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/kotlin-original.webp"
+    },
+    {
+      "name": "krakenjs-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/krakenjs-original.webp"
+    },
+    {
+      "name": "ktor-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/ktor-original.webp"
+    },
+    {
+      "name": "kubeflow-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/kubeflow-original.webp"
+    },
+    {
+      "name": "kubernetes-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/kubernetes-original.webp"
+    },
+    {
+      "name": "labview-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/labview-original.webp"
+    },
+    {
+      "name": "laminas-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/laminas-original.webp"
+    },
+    {
+      "name": "laravel-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/laravel-original.webp"
+    },
+    {
+      "name": "laraveljetstream-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/laraveljetstream-original.webp"
+    },
+    {
+      "name": "latex-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/latex-original.webp"
+    },
+    {
+      "name": "leetcode-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/leetcode-original.webp"
+    },
+    {
+      "name": "libgdx-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/libgdx-original.webp"
+    },
+    {
+      "name": "linear-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/linear-original.webp"
+    },
+    {
+      "name": "linkedin-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/linkedin-original.webp"
+    },
+    {
+      "name": "linux-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/linux-original.webp"
+    },
+    {
+      "name": "linuxmint-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/linuxmint-original.webp"
+    },
+    {
+      "name": "liquibase-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/liquibase-original.webp"
+    },
+    {
+      "name": "livewire-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/livewire-original.webp"
+    },
+    {
+      "name": "llvm-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/llvm-original.webp"
+    },
+    {
+      "name": "lodash-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/lodash-original.webp"
+    },
+    {
+      "name": "logstash-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/logstash-original.webp"
+    },
+    {
+      "name": "lovable-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/lovable-original.webp"
+    },
+    {
+      "name": "love2d-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/love2d-original.webp"
+    },
+    {
+      "name": "lua-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/lua-original.webp"
+    },
+    {
+      "name": "luau-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/luau-original.webp"
+    },
+    {
+      "name": "lumen-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/lumen-original.webp"
+    },
+    {
+      "name": "magento-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/magento-original.webp"
+    },
+    {
+      "name": "mapbox-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/mapbox-original.webp"
+    },
+    {
+      "name": "mariadb-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/mariadb-original.webp"
+    },
+    {
+      "name": "markdown-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/markdown-original.webp"
+    },
+    {
+      "name": "materializecss-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/materializecss-original.webp"
+    },
+    {
+      "name": "materialui-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/materialui-original.webp"
+    },
+    {
+      "name": "matlab-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/matlab-original.webp"
+    },
+    {
+      "name": "matplotlib-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/matplotlib-original.webp"
+    },
+    {
+      "name": "mattermost-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/mattermost-original.webp"
+    },
+    {
+      "name": "maven-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/maven-original.webp"
+    },
+    {
+      "name": "maya-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/maya-original.webp"
+    },
+    {
+      "name": "memcached-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/memcached-original.webp"
+    },
+    {
+      "name": "mercurial-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/mercurial-original.webp"
+    },
+    {
+      "name": "metabase-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/metabase-original.webp"
+    },
+    {
+      "name": "meteor-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/meteor-original.webp"
+    },
+    {
+      "name": "microsoftsqlserver-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/microsoftsqlserver-original.webp"
+    },
+    {
+      "name": "minitab-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/minitab-original.webp"
+    },
+    {
+      "name": "mithril-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/mithril-original.webp"
+    },
+    {
+      "name": "mobx-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/mobx-original.webp"
+    },
+    {
+      "name": "mocha-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/mocha-original.webp"
+    },
+    {
+      "name": "modx-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/modx-original.webp"
+    },
+    {
+      "name": "moleculer-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/moleculer-original.webp"
+    },
+    {
+      "name": "mongock-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/mongock-original.webp"
+    },
+    {
+      "name": "mongodb-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/mongodb-original.webp"
+    },
+    {
+      "name": "mongoose-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/mongoose-original.webp"
+    },
+    {
+      "name": "monogame-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/monogame-original.webp"
+    },
+    {
+      "name": "moodle-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/moodle-original.webp"
+    },
+    {
+      "name": "motion-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/motion-original.webp"
+    },
+    {
+      "name": "msbuild-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/msbuild-original.webp"
+    },
+    {
+      "name": "msdos-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/msdos-original.webp"
+    },
+    {
+      "name": "mysql-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/mysql-original.webp"
+    },
+    {
+      "name": "n8n-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/n8n-original.webp"
+    },
+    {
+      "name": "nano-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/nano-original.webp"
+    },
+    {
+      "name": "nasm-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/nasm-original.webp"
+    },
+    {
+      "name": "nats-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/nats-original.webp"
+    },
+    {
+      "name": "neo4j-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/neo4j-original.webp"
+    },
+    {
+      "name": "neovim-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/neovim-original.webp"
+    },
+    {
+      "name": "nestjs-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/nestjs-original.webp"
+    },
+    {
+      "name": "netbeans-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/netbeans-original.webp"
+    },
+    {
+      "name": "netbox-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/netbox-original.webp"
+    },
+    {
+      "name": "netlify-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/netlify-original.webp"
+    },
+    {
+      "name": "networkx-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/networkx-original.webp"
+    },
+    {
+      "name": "newrelic-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/newrelic-original.webp"
+    },
+    {
+      "name": "nextjs-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/nextjs-original.webp"
+    },
+    {
+      "name": "nginx-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/nginx-original.webp"
+    },
+    {
+      "name": "ngrok-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/ngrok-original.webp"
+    },
+    {
+      "name": "ngrx-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/ngrx-original.webp"
+    },
+    {
+      "name": "nhibernate-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/nhibernate-original.webp"
+    },
+    {
+      "name": "nim-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/nim-original.webp"
+    },
+    {
+      "name": "nimble-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/nimble-original.webp"
+    },
+    {
+      "name": "nixos-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/nixos-original.webp"
+    },
+    {
+      "name": "nodejs-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/nodejs-original.webp"
+    },
+    {
+      "name": "nodemon-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/nodemon-original.webp"
+    },
+    {
+      "name": "nodered-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/nodered-original.webp"
+    },
+    {
+      "name": "nodewebkit-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/nodewebkit-original.webp"
+    },
+    {
+      "name": "nomad-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/nomad-original.webp"
+    },
+    {
+      "name": "norg-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/norg-original.webp"
+    },
+    {
+      "name": "notion-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/notion-original.webp"
+    },
+    {
+      "name": "novelwriter-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/novelwriter-original.webp"
+    },
+    {
+      "name": "npm-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/npm-original.webp"
+    },
+    {
+      "name": "npss-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/npss-original.webp"
+    },
+    {
+      "name": "nuget-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/nuget-original.webp"
+    },
+    {
+      "name": "numpy-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/numpy-original.webp"
+    },
+    {
+      "name": "nuxt-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/nuxt-original.webp"
+    },
+    {
+      "name": "nuxtjs-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/nuxtjs-original.webp"
+    },
+    {
+      "name": "oauth-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/oauth-original.webp"
+    },
+    {
+      "name": "ocaml-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/ocaml-original.webp"
+    },
+    {
+      "name": "odin-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/odin-original.webp"
+    },
+    {
+      "name": "ohmyzsh-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/ohmyzsh-original.webp"
+    },
+    {
+      "name": "okta-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/okta-original.webp"
+    },
+    {
+      "name": "ollama-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/ollama-original.webp"
+    },
+    {
+      "name": "openal-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/openal-original.webp"
+    },
+    {
+      "name": "openapi-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/openapi-original.webp"
+    },
+    {
+      "name": "opencl-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/opencl-original.webp"
+    },
+    {
+      "name": "opencv-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/opencv-original.webp"
+    },
+    {
+      "name": "opengl-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/opengl-original.webp"
+    },
+    {
+      "name": "openstack-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/openstack-original.webp"
+    },
+    {
+      "name": "opensuse-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/opensuse-original.webp"
+    },
+    {
+      "name": "opentelemetry-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/opentelemetry-original.webp"
+    },
+    {
+      "name": "opera-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/opera-original.webp"
+    },
+    {
+      "name": "opnsense-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/opnsense-original.webp"
+    },
+    {
+      "name": "oracle-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/oracle-original.webp"
+    },
+    {
+      "name": "ory-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/ory-original.webp"
+    },
+    {
+      "name": "p5js-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/p5js-original.webp"
+    },
+    {
+      "name": "packer-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/packer-original.webp"
+    },
+    {
+      "name": "pandas-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/pandas-original.webp"
+    },
+    {
+      "name": "passport-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/passport-original.webp"
+    },
+    {
+      "name": "payloadcms-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/payloadcms-original.webp"
+    },
+    {
+      "name": "perl-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/perl-original.webp"
+    },
+    {
+      "name": "pfsense-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/pfsense-original.webp"
+    },
+    {
+      "name": "phalcon-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/phalcon-original.webp"
+    },
+    {
+      "name": "phoenix-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/phoenix-original.webp"
+    },
+    {
+      "name": "photonengine-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/photonengine-original.webp"
+    },
+    {
+      "name": "photoshop-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/photoshop-original.webp"
+    },
+    {
+      "name": "php-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/php-original.webp"
+    },
+    {
+      "name": "phpstorm-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/phpstorm-original.webp"
+    },
+    {
+      "name": "pixijs-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/pixijs-original.webp"
+    },
+    {
+      "name": "playwright-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/playwright-original.webp"
+    },
+    {
+      "name": "plotly-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/plotly-original.webp"
+    },
+    {
+      "name": "pm2-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/pm2-original.webp"
+    },
+    {
+      "name": "pnpm-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/pnpm-original.webp"
+    },
+    {
+      "name": "podman-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/podman-original.webp"
+    },
+    {
+      "name": "poetry-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/poetry-original.webp"
+    },
+    {
+      "name": "polygon-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/polygon-original.webp"
+    },
+    {
+      "name": "portainer-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/portainer-original.webp"
+    },
+    {
+      "name": "positron-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/positron-original.webp"
+    },
+    {
+      "name": "postcss-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/postcss-original.webp"
+    },
+    {
+      "name": "postgresql-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/postgresql-original.webp"
+    },
+    {
+      "name": "postman-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/postman-original.webp"
+    },
+    {
+      "name": "powershell-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/powershell-original.webp"
+    },
+    {
+      "name": "premierepro-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/premierepro-original.webp"
+    },
+    {
+      "name": "prestashop-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/prestashop-original.webp"
+    },
+    {
+      "name": "primeng-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/primeng-original.webp"
+    },
+    {
+      "name": "prisma-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/prisma-original.webp"
+    },
+    {
+      "name": "processing-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/processing-original.webp"
+    },
+    {
+      "name": "processwire-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/processwire-original.webp"
+    },
+    {
+      "name": "prolog-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/prolog-original.webp"
+    },
+    {
+      "name": "prometheus-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/prometheus-original.webp"
+    },
+    {
+      "name": "protractor-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/protractor-original.webp"
+    },
+    {
+      "name": "proxmox-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/proxmox-original.webp"
+    },
+    {
+      "name": "pug-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/pug-original.webp"
+    },
+    {
+      "name": "pulsar-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/pulsar-original.webp"
+    },
+    {
+      "name": "pulumi-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/pulumi-original.webp"
+    },
+    {
+      "name": "puppeteer-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/puppeteer-original.webp"
+    },
+    {
+      "name": "purescript-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/purescript-original.webp"
+    },
+    {
+      "name": "putty-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/putty-original.webp"
+    },
+    {
+      "name": "pycharm-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/pycharm-original.webp"
+    },
+    {
+      "name": "pypi-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/pypi-original.webp"
+    },
+    {
+      "name": "pytest-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/pytest-original.webp"
+    },
+    {
+      "name": "python-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/python-original.webp"
+    },
+    {
+      "name": "pytorch-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/pytorch-original.webp"
+    },
+    {
+      "name": "qiskit-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/qiskit-original.webp"
+    },
+    {
+      "name": "qodana-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/qodana-original.webp"
+    },
+    {
+      "name": "qt-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/qt-original.webp"
+    },
+    {
+      "name": "qtest-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/qtest-original.webp"
+    },
+    {
+      "name": "quarkus-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/quarkus-original.webp"
+    },
+    {
+      "name": "quasar-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/quasar-original.webp"
+    },
+    {
+      "name": "qwik-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/qwik-original.webp"
+    },
+    {
+      "name": "r-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/r-original.webp"
+    },
+    {
+      "name": "rabbitmq-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/rabbitmq-original.webp"
+    },
+    {
+      "name": "racket-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/racket-original.webp"
+    },
+    {
+      "name": "radstudio-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/radstudio-original.webp"
+    },
+    {
+      "name": "railway-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/railway-original.webp"
+    },
+    {
+      "name": "rancher-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/rancher-original.webp"
+    },
+    {
+      "name": "raspberrypi-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/raspberrypi-original.webp"
+    },
+    {
+      "name": "ravendb-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/ravendb-original.webp"
+    },
+    {
+      "name": "reach-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/reach-original.webp"
+    },
+    {
+      "name": "react-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/react-original.webp"
+    },
+    {
+      "name": "reactbootstrap-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/reactbootstrap-original.webp"
+    },
+    {
+      "name": "reactnative-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/reactnative-original.webp"
+    },
+    {
+      "name": "reactnavigation-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/reactnavigation-original.webp"
+    },
+    {
+      "name": "reactrouter-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/reactrouter-original.webp"
+    },
+    {
+      "name": "readthedocs-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/readthedocs-original.webp"
+    },
+    {
+      "name": "realm-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/realm-original.webp"
+    },
+    {
+      "name": "rect-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/rect-original.webp"
+    },
+    {
+      "name": "redhat-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/redhat-original.webp"
+    },
+    {
+      "name": "redis-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/redis-original.webp"
+    },
+    {
+      "name": "redux-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/redux-original.webp"
+    },
+    {
+      "name": "reflex-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/reflex-original.webp"
+    },
+    {
+      "name": "remix-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/remix-original.webp"
+    },
+    {
+      "name": "renpy-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/renpy-original.webp"
+    },
+    {
+      "name": "replit-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/replit-original.webp"
+    },
+    {
+      "name": "rexx-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/rexx-original.webp"
+    },
+    {
+      "name": "rider-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/rider-original.webp"
+    },
+    {
+      "name": "rocksdb-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/rocksdb-original.webp"
+    },
+    {
+      "name": "rockylinux-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/rockylinux-original.webp"
+    },
+    {
+      "name": "rollup-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/rollup-original.webp"
+    },
+    {
+      "name": "ros-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/ros-original.webp"
+    },
+    {
+      "name": "rspec-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/rspec-original.webp"
+    },
+    {
+      "name": "rstudio-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/rstudio-original.webp"
+    },
+    {
+      "name": "ruby-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/ruby-original.webp"
+    },
+    {
+      "name": "rubymine-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/rubymine-original.webp"
+    },
+    {
+      "name": "rust-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/rust-original.webp"
+    },
+    {
+      "name": "rxjs-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/rxjs-original.webp"
+    },
+    {
+      "name": "safari-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/safari-original.webp"
+    },
+    {
+      "name": "salesforce-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/salesforce-original.webp"
+    },
+    {
+      "name": "sanity-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/sanity-original.webp"
+    },
+    {
+      "name": "sass-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/sass-original.webp"
+    },
+    {
+      "name": "scala-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/scala-original.webp"
+    },
+    {
+      "name": "scaleway-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/scaleway-original.webp"
+    },
+    {
+      "name": "scalingo-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/scalingo-original.webp"
+    },
+    {
+      "name": "scikitlearn-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/scikitlearn-original.webp"
+    },
+    {
+      "name": "sdl-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/sdl-original.webp"
+    },
+    {
+      "name": "seaborn-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/seaborn-original.webp"
+    },
+    {
+      "name": "selenium-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/selenium-original.webp"
+    },
+    {
+      "name": "sema-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/sema-original.webp"
+    },
+    {
+      "name": "sentry-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/sentry-original.webp"
+    },
+    {
+      "name": "sequelize-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/sequelize-original.webp"
+    },
+    {
+      "name": "sfml-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/sfml-original.webp"
+    },
+    {
+      "name": "shadcn-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/shadcn-original.webp"
+    },
+    {
+      "name": "shopware-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/shopware-original.webp"
+    },
+    {
+      "name": "shotgrid-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/shotgrid-original.webp"
+    },
+    {
+      "name": "sketch-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/sketch-original.webp"
+    },
+    {
+      "name": "slack-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/slack-original.webp"
+    },
+    {
+      "name": "socketio-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/socketio-original.webp"
+    },
+    {
+      "name": "solidity-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/solidity-original.webp"
+    },
+    {
+      "name": "solidjs-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/solidjs-original.webp"
+    },
+    {
+      "name": "sonarqube-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/sonarqube-original.webp"
+    },
+    {
+      "name": "sourceengine-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/sourceengine-original.webp"
+    },
+    {
+      "name": "sourcetree-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/sourcetree-original.webp"
+    },
+    {
+      "name": "spack-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/spack-original.webp"
+    },
+    {
+      "name": "spicedb-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/spicedb-original.webp"
+    },
+    {
+      "name": "spring-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/spring-original.webp"
+    },
+    {
+      "name": "spss-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/spss-original.webp"
+    },
+    {
+      "name": "spyder-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/spyder-original.webp"
+    },
+    {
+      "name": "sqlalchemy-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/sqlalchemy-original.webp"
+    },
+    {
+      "name": "sqldeveloper-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/sqldeveloper-original.webp"
+    },
+    {
+      "name": "sqlite-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/sqlite-original.webp"
+    },
+    {
+      "name": "ssh-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/ssh-original.webp"
+    },
+    {
+      "name": "stackblitz-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/stackblitz-original.webp"
+    },
+    {
+      "name": "stackoverflow-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/stackoverflow-original.webp"
+    },
+    {
+      "name": "starship-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/starship-original.webp"
+    },
+    {
+      "name": "stenciljs-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/stenciljs-original.webp"
+    },
+    {
+      "name": "stimulus-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/stimulus-original.webp"
+    },
+    {
+      "name": "storybook-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/storybook-original.webp"
+    },
+    {
+      "name": "streamlit-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/streamlit-original.webp"
+    },
+    {
+      "name": "styledcomponents-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/styledcomponents-original.webp"
+    },
+    {
+      "name": "stylus-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/stylus-original.webp"
+    },
+    {
+      "name": "subversion-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/subversion-original.webp"
+    },
+    {
+      "name": "sulu-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/sulu-original.webp"
+    },
+    {
+      "name": "supabase-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/supabase-original.webp"
+    },
+    {
+      "name": "surrealdb-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/surrealdb-original.webp"
+    },
+    {
+      "name": "svelte-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/svelte-original.webp"
+    },
+    {
+      "name": "svgo-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/svgo-original.webp"
+    },
+    {
+      "name": "swagger-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/swagger-original.webp"
+    },
+    {
+      "name": "swift-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/swift-original.webp"
+    },
+    {
+      "name": "swiper-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/swiper-original.webp"
+    },
+    {
+      "name": "symfony-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/symfony-original.webp"
+    },
+    {
+      "name": "systemverilog-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/systemverilog-original.webp"
+    },
+    {
+      "name": "tailwindcss-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/tailwindcss-original.webp"
+    },
+    {
+      "name": "talos-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/talos-original.webp"
+    },
+    {
+      "name": "tauri-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/tauri-original.webp"
+    },
+    {
+      "name": "teamcity-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/teamcity-original.webp"
+    },
+    {
+      "name": "teleport-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/teleport-original.webp"
+    },
+    {
+      "name": "tensorflow-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/tensorflow-original.webp"
+    },
+    {
+      "name": "tenzir-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/tenzir-original.webp"
+    },
+    {
+      "name": "terraform-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/terraform-original.webp"
+    },
+    {
+      "name": "terramate-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/terramate-original.webp"
+    },
+    {
+      "name": "testrail-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/testrail-original.webp"
+    },
+    {
+      "name": "tex-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/tex-original.webp"
+    },
+    {
+      "name": "thealgorithms-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/thealgorithms-original.webp"
+    },
+    {
+      "name": "threedsmax-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/threedsmax-original.webp"
+    },
+    {
+      "name": "threejs-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/threejs-original.webp"
+    },
+    {
+      "name": "thymeleaf-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/thymeleaf-original.webp"
+    },
+    {
+      "name": "tigerbeetle-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/tigerbeetle-original.webp"
+    },
+    {
+      "name": "tinygo-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/tinygo-original.webp"
+    },
+    {
+      "name": "titaniumsdk-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/titaniumsdk-original.webp"
+    },
+    {
+      "name": "tmux-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/tmux-original.webp"
+    },
+    {
+      "name": "tomcat-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/tomcat-original.webp"
+    },
+    {
+      "name": "toml-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/toml-original.webp"
+    },
+    {
+      "name": "tortoisegit-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/tortoisegit-original.webp"
+    },
+    {
+      "name": "towergit-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/towergit-original.webp"
+    },
+    {
+      "name": "traefikmesh-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/traefikmesh-original.webp"
+    },
+    {
+      "name": "traefikproxy-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/traefikproxy-original.webp"
+    },
+    {
+      "name": "travis-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/travis-original.webp"
+    },
+    {
+      "name": "trello-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/trello-original.webp"
+    },
+    {
+      "name": "trpc-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/trpc-original.webp"
+    },
+    {
+      "name": "turbo-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/turbo-original.webp"
+    },
+    {
+      "name": "twilio-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/twilio-original.webp"
+    },
+    {
+      "name": "twitter-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/twitter-original.webp"
+    },
+    {
+      "name": "typeorm-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/typeorm-original.webp"
+    },
+    {
+      "name": "typer-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/typer-original.webp"
+    },
+    {
+      "name": "typescript-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/typescript-original.webp"
+    },
+    {
+      "name": "typo3-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/typo3-original.webp"
+    },
+    {
+      "name": "ubuntu-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/ubuntu-original.webp"
+    },
+    {
+      "name": "unifiedmodelinglanguage-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/unifiedmodelinglanguage-original.webp"
+    },
+    {
+      "name": "unity-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/unity-original.webp"
+    },
+    {
+      "name": "unix-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/unix-original.webp"
+    },
+    {
+      "name": "unrealengine-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/unrealengine-original.webp"
+    },
+    {
+      "name": "uv-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/uv-original.webp"
+    },
+    {
+      "name": "uwsgi-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/uwsgi-original.webp"
+    },
+    {
+      "name": "v8-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/v8-original.webp"
+    },
+    {
+      "name": "vaadin-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/vaadin-original.webp"
+    },
+    {
+      "name": "vagrant-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/vagrant-original.webp"
+    },
+    {
+      "name": "vala-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/vala-original.webp"
+    },
+    {
+      "name": "vapor-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/vapor-original.webp"
+    },
+    {
+      "name": "vault-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/vault-original.webp"
+    },
+    {
+      "name": "veevalidate-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/veevalidate-original.webp"
+    },
+    {
+      "name": "vercel-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/vercel-original.webp"
+    },
+    {
+      "name": "verilog-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/verilog-original.webp"
+    },
+    {
+      "name": "vertx-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/vertx-original.webp"
+    },
+    {
+      "name": "vim-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/vim-original.webp"
+    },
+    {
+      "name": "visualbasic-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/visualbasic-original.webp"
+    },
+    {
+      "name": "visualstudio-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/visualstudio-original.webp"
+    },
+    {
+      "name": "vite-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/vite-original.webp"
+    },
+    {
+      "name": "vitejs-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/vitejs-original.webp"
+    },
+    {
+      "name": "vitess-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/vitess-original.webp"
+    },
+    {
+      "name": "vitest-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/vitest-original.webp"
+    },
+    {
+      "name": "vlang-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/vlang-original.webp"
+    },
+    {
+      "name": "vscode-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/vscode-original.webp"
+    },
+    {
+      "name": "vscodium-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/vscodium-original.webp"
+    },
+    {
+      "name": "vsphere-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/vsphere-original.webp"
+    },
+    {
+      "name": "vuejs-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/vuejs-original.webp"
+    },
+    {
+      "name": "vuestorefront-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/vuestorefront-original.webp"
+    },
+    {
+      "name": "vuetify-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/vuetify-original.webp"
+    },
+    {
+      "name": "vulkan-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/vulkan-original.webp"
+    },
+    {
+      "name": "vyper-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/vyper-original.webp"
+    },
+    {
+      "name": "waku-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/waku-original.webp"
+    },
+    {
+      "name": "wasm-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/wasm-original.webp"
+    },
+    {
+      "name": "wasp-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/wasp-original.webp"
+    },
+    {
+      "name": "web2py-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/web2py-original.webp"
+    },
+    {
+      "name": "web3js-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/web3js-original.webp"
+    },
+    {
+      "name": "webflow-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/webflow-original.webp"
+    },
+    {
+      "name": "webgl-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/webgl-original.webp"
+    },
+    {
+      "name": "webgpu-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/webgpu-original.webp"
+    },
+    {
+      "name": "weblate-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/weblate-original.webp"
+    },
+    {
+      "name": "webpack-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/webpack-original.webp"
+    },
+    {
+      "name": "webstorm-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/webstorm-original.webp"
+    },
+    {
+      "name": "windows11-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/windows11-original.webp"
+    },
+    {
+      "name": "windows8-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/windows8-original.webp"
+    },
+    {
+      "name": "wireguard-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/wireguard-original.webp"
+    },
+    {
+      "name": "wolfram-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/wolfram-original.webp"
+    },
+    {
+      "name": "woocommerce-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/woocommerce-original.webp"
+    },
+    {
+      "name": "wordpress-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/wordpress-original.webp"
+    },
+    {
+      "name": "xamarin-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/xamarin-original.webp"
+    },
+    {
+      "name": "xcode-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/xcode-original.webp"
+    },
+    {
+      "name": "xd-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/xd-original.webp"
+    },
+    {
+      "name": "xml-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/xml-original.webp"
+    },
+    {
+      "name": "yaml-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/yaml-original.webp"
+    },
+    {
+      "name": "yarn-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/yarn-original.webp"
+    },
+    {
+      "name": "yii-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/yii-original.webp"
+    },
+    {
+      "name": "youtrack-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/youtrack-original.webp"
+    },
+    {
+      "name": "yugabytedb-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/yugabytedb-original.webp"
+    },
+    {
+      "name": "yunohost-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/yunohost-original.webp"
+    },
+    {
+      "name": "zed-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/zed-original.webp"
+    },
+    {
+      "name": "zend-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/zend-original.webp"
+    },
+    {
+      "name": "zig-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/zig-original.webp"
+    },
+    {
+      "name": "zsh-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/zsh-original.webp"
+    },
+    {
+      "name": "zustand-original.webp",
+      "url": "https://figures.de5.net/iconset-Favicon/zustand-original.webp"
+    }
+  ]
+}

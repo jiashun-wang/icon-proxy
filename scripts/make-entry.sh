@@ -17,6 +17,7 @@ CONFIG_OPTION=""
 TARGET_OPTION=""
 SOURCE_OPTION=""
 BUILD_OPTIONS=()
+VERIFY_OPTIONS=()
 REWRITE_CLI=()
 case ${1-} in
     smoke-tests|tests)
@@ -50,7 +51,7 @@ case ${1-} in
 esac
 while [[ $# -gt 0 ]]; do
     case $1 in
-        --config|--target|--source|--render-timeout|--render-attempts|--failure-report)
+        --config|--target|--source|--render-timeout|--render-attempts|--failure-report|--channel)
             [[ $# -gt 1 && -n $2 ]] || die "$action 的 $1 不可为空"
             case $1 in
                 --config) CONFIG_OPTION=$2 ;;
@@ -59,6 +60,10 @@ while [[ $# -gt 0 ]]; do
                 --render-timeout) BUILD_OPTIONS+=(--render-timeout "$2") ;;
                 --render-attempts) BUILD_OPTIONS+=(--render-attempts "$2") ;;
                 --failure-report) BUILD_OPTIONS+=(--failure-report "$2") ;;
+                --channel)
+                    [[ $action == build || $action == verify ]] || die '--channel 仅用于 build 或 verify'
+                    if [[ $action == build ]]; then BUILD_OPTIONS+=(--channel "$2"); else VERIFY_OPTIONS+=(--channel "$2"); fi
+                    ;;
             esac
             shift 2
             ;;
@@ -124,19 +129,28 @@ if [[ $action == verify ]]; then
         if [[ -f $PROJECT_DIR/scripts/config.sh && ! -L $PROJECT_DIR/scripts/config.sh ]]; then CONFIG_OPTION="$PROJECT_DIR/scripts/config.sh"; fi
     fi
     load_config "$CONFIG_OPTION"
-    channel_count=0
-    for channel_candidate in "${!ICON_CHANNEL_BASE_URLS[@]}"; do
-        if [[ -d $PROJECT_DIR/web/$channel_candidate ]]; then channel_count=$((channel_count + 1)); fi
+    selected_channels=()
+    for ((channel_option_index = 0; channel_option_index < ${#VERIFY_OPTIONS[@]}; channel_option_index++)); do
+        if [[ ${VERIFY_OPTIONS[channel_option_index]} == --channel ]]; then
+            selected_channels+=("${VERIFY_OPTIONS[channel_option_index + 1]}")
+        fi
     done
-    if (( channel_count > 0 )); then
-        ICON_VERIFY_CONFIG="$CONFIG_OPTION" ICON_VERIFY_PROJECT="$PROJECT_DIR" PYTHONPATH="$SCRIPT_DIR/lib${PYTHONPATH:+:$PYTHONPATH}" python3 - "$TARGET_OPTION" "${!ICON_CHANNEL_BASE_URLS[@]}" <<'PY'
+    if (( ${#selected_channels[@]} == 0 )) && [[ -n ${JSON_DIR+x} && $JSON_DIR != . ]] && (( ${#ICON_CHANNEL_BASE_URLS[@]} == 0 )); then selected_channels=("$JSON_DIR"); fi
+    if (( ${#selected_channels[@]} > 0 )); then
+        for requested_verify_channel in "${selected_channels[@]}"; do
+            [[ $requested_verify_channel != *[[:cntrl:]]* ]] || die '渠道名不能包含换行或控制字符'
+            known_verify_channel=0
+            for named_verify_channel in ${ICON_CHANNEL_NAMED_BASES-}; do
+                if [[ $named_verify_channel == "$requested_verify_channel" ]]; then known_verify_channel=1; break; fi
+            done
+            (( known_verify_channel == 1 )) || die "未配置渠道：$requested_verify_channel（请核对 web/ 下的实际目录名和配置大小写）"
+        done
+        ICON_VERIFY_CONFIG="$CONFIG_OPTION" ICON_VERIFY_PROJECT="$PROJECT_DIR" PYTHONPATH="$SCRIPT_DIR/lib${PYTHONPATH:+:$PYTHONPATH}" python3 - "$TARGET_OPTION" "${selected_channels[@]}" <<'PY'
 import os, subprocess, sys
 from pathlib import Path
-from conversion_session import work_arguments
 
 project = Path(os.environ["ICON_VERIFY_PROJECT"])
 config = Path(os.environ["ICON_VERIFY_CONFIG"])
-cfg = work_arguments(config)
 result = 0
 for channel in sys.argv[2:]:
     if not (project / "web" / channel).is_dir():
@@ -148,14 +162,14 @@ for channel in sys.argv[2:]:
         os.environ.get("BASH", "bash"), str(project / "scripts/verify.sh"),
         "--config", str(config), "--target", sys.argv[1],
     ]
-    env = dict(os.environ, ICON_BASE_URL=cfg["channel_bases"][channel], JSON_DIR=channel)
-    check = subprocess.run(cmd, env=env)
+    env = {k: v for k, v in os.environ.items() if k not in {'ICON_BASE_URL', 'JSON_DIR'}}
+    check = subprocess.run(cmd + ['--channel', channel], env=env)
     if check.returncode:
         result = check.returncode
 raise SystemExit(result)
 PY
             result=$?
-            if (( ${#ICON_CHANNEL_BASE_URLS[@]} > 0 )) || (( result != 0 )); then exit "$result"; fi
+            exit "$result"
     fi
     # 旧配置没有渠道表时走原来的单目标校验入口；有渠道名但尚未注册目录也直接校验图片目录。
     args=(--target "$TARGET_OPTION")
@@ -164,7 +178,7 @@ PY
 fi
 
 if [[ $action == build ]]; then
-    # 显式 SOURCE 允许自定义源树；没有指定时 build.sh 使用项目 data。
+    # 显式 SOURCE 允许自定义源树；没有指定时 build.sh 使用项目 icon。
     args=(--target "$TARGET_OPTION")
     if [[ -n $SOURCE_OPTION ]]; then args+=(--source "$SOURCE_OPTION"); fi
     if [[ -n $CONFIG_OPTION ]]; then args+=(--config "$CONFIG_OPTION"); fi
@@ -208,7 +222,7 @@ target = Path(raw).resolve()
 # 不对含软链接的父路径作递归删除；也拒绝同一个输出目录本身是软链接。
 if os.path.lexists(raw) and (os.path.islink(raw) or not os.path.isdir(raw)):
     sys.exit(f'TARGET 必须是独立的真实目录：{raw}')
-sources = [project / 'data', project / 'scripts', project]
+sources = [project / 'icon', project / 'scripts', project]
 for item in ('ICON_CONTROL_SOURCE', 'ICON_CONTROL_SOURCE_ROOT'):
     if os.environ.get(item):
         sources.append(Path(os.environ[item]).resolve())
@@ -225,5 +239,5 @@ print(target)
 PY
 ) || die '清理目标不安全；未删除文件'
 # 要删除最终目录的完整解析路径已在 Python 中核对，此处仅处理实目录。
-printf '清除分发目录：%s（data 和其他文件不删除）\n' "$TARGET"
+printf '清除分发目录：%s（icon 和其他文件不删除）\n' "$TARGET"
 rm -rf -- "$TARGET"

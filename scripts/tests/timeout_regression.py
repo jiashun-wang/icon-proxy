@@ -57,8 +57,14 @@ def main():
         assert not list(out.glob('*.json')) and (proj/'web'/'test'/'set.json').is_file()
         published = json.loads((proj/'web'/'test'/'set.json').read_text(encoding='utf-8'))
         assert published == {'name': 'set', 'icons': [{'name': name, 'url': f'https://example.test/set/{name}'} for name in ('fast.webp', 'slow.webp')]}, published
+        assert not (proj/'web'/'mirror'/'set.json').exists(), '未指定 --channel 时不应写出可选渠道'
+        if (root/'failed.tsv').exists():
+            (root/'failed.tsv').unlink()
+        args.append('--channel')
+        args.append('mirror')
+        command(args, env)
         mirrored = json.loads((proj/'web'/'mirror'/'set.json').read_text(encoding='utf-8'))
-        assert mirrored['name'] == 'set' and [(x['name'], x['url']) for x in mirrored['icons']] == [(x['name'], x['url'].replace('https://example.test/', 'https://mirror.test/cdn/')) for x in published['icons']], mirrored
+        assert mirrored['name'] == 'set' and sorted((x['name'], x['url']) for x in mirrored['icons']) == sorted((x['name'], x['url'].replace('https://example.test/', 'https://mirror.test/cdn/')) for x in published['icons']), mirrored
         assert (proj/'web'/'mirror'/'extra'/'keep.txt').read_text() == 'keep' and (proj/'web'/'test'/'set.json').is_file()
         print('超时、失败报告及成功后重试发布：通过')
         return 0

@@ -1,7 +1,7 @@
 # Icon Proxy：在项目根目录执行 `make` 即可全量转换、生成清单并校验。
 # 兼容 macOS 自带 GNU Make 3.81；可通过下面三个命令变量指向项目副本或另一个分发目录。
 PYTHON ?= python3
-SOURCE = data
+SOURCE = icon
 TARGET ?= dist
 CONFIG ?=
 VERIFY_ARGS =
@@ -10,7 +10,7 @@ RENDER_TIMEOUT ?= 30
 RENDER_ATTEMPTS ?= 2
 FAILURE_REPORT ?=
 SHELL := /bin/bash
-# 命令行显式 SOURCE 覆盖；默认 data 留给各入口按配置/发布目录决定。
+# 命令行显式 SOURCE 覆盖；默认 icon 留给各入口按配置/发布目录决定。
 ifneq ($(filter command% environment%,$(origin SOURCE)),)
 SOURCE_OPTION = --source "$(strip $(SOURCE))"
 else
@@ -20,6 +20,10 @@ endif
 .DEFAULT_GOAL := all
 .PHONY: help all build verify rewrite-json test clean
 
+comma := ,
+space := $(subst ,, )
+# 可选；为空只生成 GitHub。可指定 Cloudflare、gitcode 或逗号分隔的组合。
+CHANNEL ?=
 REWRITE_BASE_URL ?=
 REWRITE_ICONSET_DIR ?=
 REWRITE_PREFIX ?=
@@ -36,16 +40,16 @@ help:
 		'  make build        同上；可附加参数，如 BUILD_ARGS="--config my-release.sh"' \
 		'  make rewrite-json 按配置批量改 JSON 的 baseURL、图标集路径和清单文件名；不处理图片' \
 		'  make verify       只读校验目标及清单；加 VERIFY_PIXELS=1 对照源图像素' \
-		'  make test         运行合成数据测试；不转换真实 data 或 dist' \
-		'  make clean        清除项目内的分发目录（默认 dist；不删除 data；勿用于需保留的目录）' \
+		'  make test         运行合成数据测试；不转换真实 icon 或 dist' \
+		'  make clean        清除项目内的分发目录（默认 dist；不删除 icon；勿用于需保留的目录）' \
 		'  make help         显示本说明' \
 		'' \
 		'可设置 RENDER_TIMEOUT（单图渲染秒数，默认 30）、RENDER_ATTEMPTS（默认 2）、FAILURE_REPORT（TSV 路径）。' \
 		'有超时/失败时会跳过该项并写报告；若有未交付图标则保留旧版 dist 且返回非零。' \
 		'可覆盖变量：PYTHON、SOURCE、TARGET、CONFIG；URL 在 scripts/config.sh 修改。' \
-		'JSON_DIR 是 web/ 下的渠道目录名（默认 github）；JSON 不在 dist/。' \
-		'构建生成 config 中 ICON_CHANNEL_<渠道>_BASE_URL 已登记的渠道；默认 github、gitcode。' \
-		'图标集目录从 data/ 自动推导，JSON 保留原名，根图片用 dist.json；无需 ICONSET_DIR。' \
+		'JSON 在 web/ 下；默认只更新 github；make CHANNEL=Cloudflare 或 make CHANNEL=gitcode 才增加对应渠道。' \
+		'CSTCLOUD 的路径已移除。Cloudflare 图片前缀 https://figures.de5.net；123pan 尚未确认。' \
+		'图标集目录从 icon/ 自动推导，JSON 保留原名，根图片用 dist.json；无需 ICONSET_DIR。' \
 		'基础 URL、可选清单前缀、WebP 质量等仍在 scripts/config.sh 或 CONFIG 指定的配置中修改。'
 
 # 统一调用底层入口；单独配置时构建和校验可用同一 CONFIG=路径，TARGET 指向执行目录下的结果。
@@ -56,11 +60,13 @@ build:
 		bash scripts/make-entry.sh build $(if $(strip $(CONFIG)),--config "$(strip $(CONFIG))") \
 		$(SOURCE_OPTION) --render-timeout "$(strip $(RENDER_TIMEOUT))" --render-attempts "$(strip $(RENDER_ATTEMPTS))" \
 		$(if $(strip $(FAILURE_REPORT)),--failure-report "$(strip $(FAILURE_REPORT))") \
+		$(foreach channel,$(subst $(comma),$(space),$(strip $(CHANNEL))),--channel "$(strip $(channel))") \
 		--target "$(strip $(TARGET))" $(BUILD_ARGS)
 
 verify:
 	@bash scripts/make-entry.sh verify $(if $(strip $(CONFIG)),--config "$(strip $(CONFIG))") \
 		$(SOURCE_OPTION) \
+		$(foreach channel,$(subst $(comma),$(space),$(strip $(CHANNEL))),--channel "$(strip $(channel))") \
 		--target "$(strip $(TARGET))" $(VERIFY_ARGS)
 
 # 只改 JSON，绝不重新转换图片。旧 URL 根默认从现有 JSON 的实际文件路径推导；
@@ -77,7 +83,7 @@ rewrite-json:
 		$(if $(filter 1 yes true,$(strip $(REWRITE_RENAME_PREFIX))),--rewrite-prefix --prefix "$(strip $(REWRITE_PREFIX))") \
 		$(if $(filter 0 no false,$(strip $(REWRITE_DRY_RUN))),--apply,--dry-run)
 
-# 独立验收脚本仅创建并处理自己的临时项目；不改变真实 data 或 dist。
+# 独立验收脚本仅创建并处理自己的临时项目；不改变真实 icon 或 dist。
 test:
 	@PYTHON="$(strip $(PYTHON))" bash scripts/make-entry.sh smoke-tests
 

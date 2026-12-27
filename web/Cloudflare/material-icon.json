@@ -1,0 +1,4213 @@
+{
+  "name": "material-icon",
+  "icons": [
+    {
+      "name": "3d.webp",
+      "url": "https://figures.de5.net/material-icon/3d.webp"
+    },
+    {
+      "name": "abap.webp",
+      "url": "https://figures.de5.net/material-icon/abap.webp"
+    },
+    {
+      "name": "abc.webp",
+      "url": "https://figures.de5.net/material-icon/abc.webp"
+    },
+    {
+      "name": "actionscript.webp",
+      "url": "https://figures.de5.net/material-icon/actionscript.webp"
+    },
+    {
+      "name": "ada.webp",
+      "url": "https://figures.de5.net/material-icon/ada.webp"
+    },
+    {
+      "name": "adobe-illustrator.webp",
+      "url": "https://figures.de5.net/material-icon/adobe-illustrator.webp"
+    },
+    {
+      "name": "adobe-illustrator_light.webp",
+      "url": "https://figures.de5.net/material-icon/adobe-illustrator_light.webp"
+    },
+    {
+      "name": "adobe-photoshop.webp",
+      "url": "https://figures.de5.net/material-icon/adobe-photoshop.webp"
+    },
+    {
+      "name": "adobe-photoshop_light.webp",
+      "url": "https://figures.de5.net/material-icon/adobe-photoshop_light.webp"
+    },
+    {
+      "name": "adobe-swc.webp",
+      "url": "https://figures.de5.net/material-icon/adobe-swc.webp"
+    },
+    {
+      "name": "adonis.webp",
+      "url": "https://figures.de5.net/material-icon/adonis.webp"
+    },
+    {
+      "name": "advpl.webp",
+      "url": "https://figures.de5.net/material-icon/advpl.webp"
+    },
+    {
+      "name": "amplify.webp",
+      "url": "https://figures.de5.net/material-icon/amplify.webp"
+    },
+    {
+      "name": "android.webp",
+      "url": "https://figures.de5.net/material-icon/android.webp"
+    },
+    {
+      "name": "angular.webp",
+      "url": "https://figures.de5.net/material-icon/angular.webp"
+    },
+    {
+      "name": "antlr.webp",
+      "url": "https://figures.de5.net/material-icon/antlr.webp"
+    },
+    {
+      "name": "apiblueprint.webp",
+      "url": "https://figures.de5.net/material-icon/apiblueprint.webp"
+    },
+    {
+      "name": "apollo.webp",
+      "url": "https://figures.de5.net/material-icon/apollo.webp"
+    },
+    {
+      "name": "applescript.webp",
+      "url": "https://figures.de5.net/material-icon/applescript.webp"
+    },
+    {
+      "name": "apps-script.webp",
+      "url": "https://figures.de5.net/material-icon/apps-script.webp"
+    },
+    {
+      "name": "appveyor.webp",
+      "url": "https://figures.de5.net/material-icon/appveyor.webp"
+    },
+    {
+      "name": "architecture.webp",
+      "url": "https://figures.de5.net/material-icon/architecture.webp"
+    },
+    {
+      "name": "arduino.webp",
+      "url": "https://figures.de5.net/material-icon/arduino.webp"
+    },
+    {
+      "name": "asciidoc.webp",
+      "url": "https://figures.de5.net/material-icon/asciidoc.webp"
+    },
+    {
+      "name": "assembly.webp",
+      "url": "https://figures.de5.net/material-icon/assembly.webp"
+    },
+    {
+      "name": "astro-config.webp",
+      "url": "https://figures.de5.net/material-icon/astro-config.webp"
+    },
+    {
+      "name": "astro.webp",
+      "url": "https://figures.de5.net/material-icon/astro.webp"
+    },
+    {
+      "name": "astyle.webp",
+      "url": "https://figures.de5.net/material-icon/astyle.webp"
+    },
+    {
+      "name": "audio.webp",
+      "url": "https://figures.de5.net/material-icon/audio.webp"
+    },
+    {
+      "name": "aurelia.webp",
+      "url": "https://figures.de5.net/material-icon/aurelia.webp"
+    },
+    {
+      "name": "authors.webp",
+      "url": "https://figures.de5.net/material-icon/authors.webp"
+    },
+    {
+      "name": "auto.webp",
+      "url": "https://figures.de5.net/material-icon/auto.webp"
+    },
+    {
+      "name": "auto_light.webp",
+      "url": "https://figures.de5.net/material-icon/auto_light.webp"
+    },
+    {
+      "name": "autohotkey.webp",
+      "url": "https://figures.de5.net/material-icon/autohotkey.webp"
+    },
+    {
+      "name": "autoit.webp",
+      "url": "https://figures.de5.net/material-icon/autoit.webp"
+    },
+    {
+      "name": "azure-pipelines.webp",
+      "url": "https://figures.de5.net/material-icon/azure-pipelines.webp"
+    },
+    {
+      "name": "azure.webp",
+      "url": "https://figures.de5.net/material-icon/azure.webp"
+    },
+    {
+      "name": "babel.webp",
+      "url": "https://figures.de5.net/material-icon/babel.webp"
+    },
+    {
+      "name": "ballerina.webp",
+      "url": "https://figures.de5.net/material-icon/ballerina.webp"
+    },
+    {
+      "name": "bazel.webp",
+      "url": "https://figures.de5.net/material-icon/bazel.webp"
+    },
+    {
+      "name": "bbx.webp",
+      "url": "https://figures.de5.net/material-icon/bbx.webp"
+    },
+    {
+      "name": "beancount.webp",
+      "url": "https://figures.de5.net/material-icon/beancount.webp"
+    },
+    {
+      "name": "bench-js.webp",
+      "url": "https://figures.de5.net/material-icon/bench-js.webp"
+    },
+    {
+      "name": "bench-jsx.webp",
+      "url": "https://figures.de5.net/material-icon/bench-jsx.webp"
+    },
+    {
+      "name": "bench-ts.webp",
+      "url": "https://figures.de5.net/material-icon/bench-ts.webp"
+    },
+    {
+      "name": "bibliography.webp",
+      "url": "https://figures.de5.net/material-icon/bibliography.webp"
+    },
+    {
+      "name": "bibtex-style.webp",
+      "url": "https://figures.de5.net/material-icon/bibtex-style.webp"
+    },
+    {
+      "name": "bicep.webp",
+      "url": "https://figures.de5.net/material-icon/bicep.webp"
+    },
+    {
+      "name": "biome.webp",
+      "url": "https://figures.de5.net/material-icon/biome.webp"
+    },
+    {
+      "name": "bitbucket.webp",
+      "url": "https://figures.de5.net/material-icon/bitbucket.webp"
+    },
+    {
+      "name": "bithound.webp",
+      "url": "https://figures.de5.net/material-icon/bithound.webp"
+    },
+    {
+      "name": "blink.webp",
+      "url": "https://figures.de5.net/material-icon/blink.webp"
+    },
+    {
+      "name": "blink_light.webp",
+      "url": "https://figures.de5.net/material-icon/blink_light.webp"
+    },
+    {
+      "name": "blitz.webp",
+      "url": "https://figures.de5.net/material-icon/blitz.webp"
+    },
+    {
+      "name": "bower.webp",
+      "url": "https://figures.de5.net/material-icon/bower.webp"
+    },
+    {
+      "name": "brainfuck.webp",
+      "url": "https://figures.de5.net/material-icon/brainfuck.webp"
+    },
+    {
+      "name": "browserlist.webp",
+      "url": "https://figures.de5.net/material-icon/browserlist.webp"
+    },
+    {
+      "name": "browserlist_light.webp",
+      "url": "https://figures.de5.net/material-icon/browserlist_light.webp"
+    },
+    {
+      "name": "bruno.webp",
+      "url": "https://figures.de5.net/material-icon/bruno.webp"
+    },
+    {
+      "name": "buck.webp",
+      "url": "https://figures.de5.net/material-icon/buck.webp"
+    },
+    {
+      "name": "bucklescript.webp",
+      "url": "https://figures.de5.net/material-icon/bucklescript.webp"
+    },
+    {
+      "name": "buildkite.webp",
+      "url": "https://figures.de5.net/material-icon/buildkite.webp"
+    },
+    {
+      "name": "bun.webp",
+      "url": "https://figures.de5.net/material-icon/bun.webp"
+    },
+    {
+      "name": "bun_light.webp",
+      "url": "https://figures.de5.net/material-icon/bun_light.webp"
+    },
+    {
+      "name": "c.webp",
+      "url": "https://figures.de5.net/material-icon/c.webp"
+    },
+    {
+      "name": "c3.webp",
+      "url": "https://figures.de5.net/material-icon/c3.webp"
+    },
+    {
+      "name": "cabal.webp",
+      "url": "https://figures.de5.net/material-icon/cabal.webp"
+    },
+    {
+      "name": "caddy.webp",
+      "url": "https://figures.de5.net/material-icon/caddy.webp"
+    },
+    {
+      "name": "cadence.webp",
+      "url": "https://figures.de5.net/material-icon/cadence.webp"
+    },
+    {
+      "name": "cairo.webp",
+      "url": "https://figures.de5.net/material-icon/cairo.webp"
+    },
+    {
+      "name": "cake.webp",
+      "url": "https://figures.de5.net/material-icon/cake.webp"
+    },
+    {
+      "name": "capacitor.webp",
+      "url": "https://figures.de5.net/material-icon/capacitor.webp"
+    },
+    {
+      "name": "capnp.webp",
+      "url": "https://figures.de5.net/material-icon/capnp.webp"
+    },
+    {
+      "name": "cbx.webp",
+      "url": "https://figures.de5.net/material-icon/cbx.webp"
+    },
+    {
+      "name": "cds.webp",
+      "url": "https://figures.de5.net/material-icon/cds.webp"
+    },
+    {
+      "name": "certificate.webp",
+      "url": "https://figures.de5.net/material-icon/certificate.webp"
+    },
+    {
+      "name": "changelog.webp",
+      "url": "https://figures.de5.net/material-icon/changelog.webp"
+    },
+    {
+      "name": "chess.webp",
+      "url": "https://figures.de5.net/material-icon/chess.webp"
+    },
+    {
+      "name": "chess_light.webp",
+      "url": "https://figures.de5.net/material-icon/chess_light.webp"
+    },
+    {
+      "name": "chrome.webp",
+      "url": "https://figures.de5.net/material-icon/chrome.webp"
+    },
+    {
+      "name": "circleci.webp",
+      "url": "https://figures.de5.net/material-icon/circleci.webp"
+    },
+    {
+      "name": "circleci_light.webp",
+      "url": "https://figures.de5.net/material-icon/circleci_light.webp"
+    },
+    {
+      "name": "citation.webp",
+      "url": "https://figures.de5.net/material-icon/citation.webp"
+    },
+    {
+      "name": "clangd.webp",
+      "url": "https://figures.de5.net/material-icon/clangd.webp"
+    },
+    {
+      "name": "cline.webp",
+      "url": "https://figures.de5.net/material-icon/cline.webp"
+    },
+    {
+      "name": "clojure.webp",
+      "url": "https://figures.de5.net/material-icon/clojure.webp"
+    },
+    {
+      "name": "cloudfoundry.webp",
+      "url": "https://figures.de5.net/material-icon/cloudfoundry.webp"
+    },
+    {
+      "name": "cmake.webp",
+      "url": "https://figures.de5.net/material-icon/cmake.webp"
+    },
+    {
+      "name": "coala.webp",
+      "url": "https://figures.de5.net/material-icon/coala.webp"
+    },
+    {
+      "name": "cobol.webp",
+      "url": "https://figures.de5.net/material-icon/cobol.webp"
+    },
+    {
+      "name": "coconut.webp",
+      "url": "https://figures.de5.net/material-icon/coconut.webp"
+    },
+    {
+      "name": "code-climate.webp",
+      "url": "https://figures.de5.net/material-icon/code-climate.webp"
+    },
+    {
+      "name": "code-climate_light.webp",
+      "url": "https://figures.de5.net/material-icon/code-climate_light.webp"
+    },
+    {
+      "name": "codecov.webp",
+      "url": "https://figures.de5.net/material-icon/codecov.webp"
+    },
+    {
+      "name": "codeowners.webp",
+      "url": "https://figures.de5.net/material-icon/codeowners.webp"
+    },
+    {
+      "name": "coderabbit-ai.webp",
+      "url": "https://figures.de5.net/material-icon/coderabbit-ai.webp"
+    },
+    {
+      "name": "coffee.webp",
+      "url": "https://figures.de5.net/material-icon/coffee.webp"
+    },
+    {
+      "name": "coldfusion.webp",
+      "url": "https://figures.de5.net/material-icon/coldfusion.webp"
+    },
+    {
+      "name": "command.webp",
+      "url": "https://figures.de5.net/material-icon/command.webp"
+    },
+    {
+      "name": "commitizen.webp",
+      "url": "https://figures.de5.net/material-icon/commitizen.webp"
+    },
+    {
+      "name": "commitlint.webp",
+      "url": "https://figures.de5.net/material-icon/commitlint.webp"
+    },
+    {
+      "name": "concourse.webp",
+      "url": "https://figures.de5.net/material-icon/concourse.webp"
+    },
+    {
+      "name": "conduct.webp",
+      "url": "https://figures.de5.net/material-icon/conduct.webp"
+    },
+    {
+      "name": "console.webp",
+      "url": "https://figures.de5.net/material-icon/console.webp"
+    },
+    {
+      "name": "contentlayer.webp",
+      "url": "https://figures.de5.net/material-icon/contentlayer.webp"
+    },
+    {
+      "name": "contributing.webp",
+      "url": "https://figures.de5.net/material-icon/contributing.webp"
+    },
+    {
+      "name": "controller.webp",
+      "url": "https://figures.de5.net/material-icon/controller.webp"
+    },
+    {
+      "name": "copilot.webp",
+      "url": "https://figures.de5.net/material-icon/copilot.webp"
+    },
+    {
+      "name": "copilot_light.webp",
+      "url": "https://figures.de5.net/material-icon/copilot_light.webp"
+    },
+    {
+      "name": "cpp.webp",
+      "url": "https://figures.de5.net/material-icon/cpp.webp"
+    },
+    {
+      "name": "craco.webp",
+      "url": "https://figures.de5.net/material-icon/craco.webp"
+    },
+    {
+      "name": "credits.webp",
+      "url": "https://figures.de5.net/material-icon/credits.webp"
+    },
+    {
+      "name": "crystal.webp",
+      "url": "https://figures.de5.net/material-icon/crystal.webp"
+    },
+    {
+      "name": "crystal_light.webp",
+      "url": "https://figures.de5.net/material-icon/crystal_light.webp"
+    },
+    {
+      "name": "csharp.webp",
+      "url": "https://figures.de5.net/material-icon/csharp.webp"
+    },
+    {
+      "name": "css-map.webp",
+      "url": "https://figures.de5.net/material-icon/css-map.webp"
+    },
+    {
+      "name": "css.webp",
+      "url": "https://figures.de5.net/material-icon/css.webp"
+    },
+    {
+      "name": "cucumber.webp",
+      "url": "https://figures.de5.net/material-icon/cucumber.webp"
+    },
+    {
+      "name": "cuda.webp",
+      "url": "https://figures.de5.net/material-icon/cuda.webp"
+    },
+    {
+      "name": "cypress.webp",
+      "url": "https://figures.de5.net/material-icon/cypress.webp"
+    },
+    {
+      "name": "d.webp",
+      "url": "https://figures.de5.net/material-icon/d.webp"
+    },
+    {
+      "name": "dart.webp",
+      "url": "https://figures.de5.net/material-icon/dart.webp"
+    },
+    {
+      "name": "dart_generated.webp",
+      "url": "https://figures.de5.net/material-icon/dart_generated.webp"
+    },
+    {
+      "name": "database.webp",
+      "url": "https://figures.de5.net/material-icon/database.webp"
+    },
+    {
+      "name": "deepsource.webp",
+      "url": "https://figures.de5.net/material-icon/deepsource.webp"
+    },
+    {
+      "name": "denizenscript.webp",
+      "url": "https://figures.de5.net/material-icon/denizenscript.webp"
+    },
+    {
+      "name": "deno.webp",
+      "url": "https://figures.de5.net/material-icon/deno.webp"
+    },
+    {
+      "name": "deno_light.webp",
+      "url": "https://figures.de5.net/material-icon/deno_light.webp"
+    },
+    {
+      "name": "dependabot.webp",
+      "url": "https://figures.de5.net/material-icon/dependabot.webp"
+    },
+    {
+      "name": "dependencies-update.webp",
+      "url": "https://figures.de5.net/material-icon/dependencies-update.webp"
+    },
+    {
+      "name": "dhall.webp",
+      "url": "https://figures.de5.net/material-icon/dhall.webp"
+    },
+    {
+      "name": "diff.webp",
+      "url": "https://figures.de5.net/material-icon/diff.webp"
+    },
+    {
+      "name": "dinophp.webp",
+      "url": "https://figures.de5.net/material-icon/dinophp.webp"
+    },
+    {
+      "name": "disc.webp",
+      "url": "https://figures.de5.net/material-icon/disc.webp"
+    },
+    {
+      "name": "django.webp",
+      "url": "https://figures.de5.net/material-icon/django.webp"
+    },
+    {
+      "name": "dll.webp",
+      "url": "https://figures.de5.net/material-icon/dll.webp"
+    },
+    {
+      "name": "docker.webp",
+      "url": "https://figures.de5.net/material-icon/docker.webp"
+    },
+    {
+      "name": "document.webp",
+      "url": "https://figures.de5.net/material-icon/document.webp"
+    },
+    {
+      "name": "dotjs.webp",
+      "url": "https://figures.de5.net/material-icon/dotjs.webp"
+    },
+    {
+      "name": "drawio.webp",
+      "url": "https://figures.de5.net/material-icon/drawio.webp"
+    },
+    {
+      "name": "drizzle.webp",
+      "url": "https://figures.de5.net/material-icon/drizzle.webp"
+    },
+    {
+      "name": "drone.webp",
+      "url": "https://figures.de5.net/material-icon/drone.webp"
+    },
+    {
+      "name": "drone_light.webp",
+      "url": "https://figures.de5.net/material-icon/drone_light.webp"
+    },
+    {
+      "name": "duc.webp",
+      "url": "https://figures.de5.net/material-icon/duc.webp"
+    },
+    {
+      "name": "dune.webp",
+      "url": "https://figures.de5.net/material-icon/dune.webp"
+    },
+    {
+      "name": "edge.webp",
+      "url": "https://figures.de5.net/material-icon/edge.webp"
+    },
+    {
+      "name": "editorconfig.webp",
+      "url": "https://figures.de5.net/material-icon/editorconfig.webp"
+    },
+    {
+      "name": "ejs.webp",
+      "url": "https://figures.de5.net/material-icon/ejs.webp"
+    },
+    {
+      "name": "elixir.webp",
+      "url": "https://figures.de5.net/material-icon/elixir.webp"
+    },
+    {
+      "name": "elm.webp",
+      "url": "https://figures.de5.net/material-icon/elm.webp"
+    },
+    {
+      "name": "email.webp",
+      "url": "https://figures.de5.net/material-icon/email.webp"
+    },
+    {
+      "name": "ember.webp",
+      "url": "https://figures.de5.net/material-icon/ember.webp"
+    },
+    {
+      "name": "epub.webp",
+      "url": "https://figures.de5.net/material-icon/epub.webp"
+    },
+    {
+      "name": "erlang.webp",
+      "url": "https://figures.de5.net/material-icon/erlang.webp"
+    },
+    {
+      "name": "esbuild.webp",
+      "url": "https://figures.de5.net/material-icon/esbuild.webp"
+    },
+    {
+      "name": "eslint.webp",
+      "url": "https://figures.de5.net/material-icon/eslint.webp"
+    },
+    {
+      "name": "excalidraw.webp",
+      "url": "https://figures.de5.net/material-icon/excalidraw.webp"
+    },
+    {
+      "name": "exe.webp",
+      "url": "https://figures.de5.net/material-icon/exe.webp"
+    },
+    {
+      "name": "fastlane.webp",
+      "url": "https://figures.de5.net/material-icon/fastlane.webp"
+    },
+    {
+      "name": "favicon.webp",
+      "url": "https://figures.de5.net/material-icon/favicon.webp"
+    },
+    {
+      "name": "figma.webp",
+      "url": "https://figures.de5.net/material-icon/figma.webp"
+    },
+    {
+      "name": "firebase.webp",
+      "url": "https://figures.de5.net/material-icon/firebase.webp"
+    },
+    {
+      "name": "flash.webp",
+      "url": "https://figures.de5.net/material-icon/flash.webp"
+    },
+    {
+      "name": "flow.webp",
+      "url": "https://figures.de5.net/material-icon/flow.webp"
+    },
+    {
+      "name": "folder-admin-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-admin-open.webp"
+    },
+    {
+      "name": "folder-admin.webp",
+      "url": "https://figures.de5.net/material-icon/folder-admin.webp"
+    },
+    {
+      "name": "folder-android-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-android-open.webp"
+    },
+    {
+      "name": "folder-android.webp",
+      "url": "https://figures.de5.net/material-icon/folder-android.webp"
+    },
+    {
+      "name": "folder-angular-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-angular-open.webp"
+    },
+    {
+      "name": "folder-angular.webp",
+      "url": "https://figures.de5.net/material-icon/folder-angular.webp"
+    },
+    {
+      "name": "folder-animation-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-animation-open.webp"
+    },
+    {
+      "name": "folder-animation.webp",
+      "url": "https://figures.de5.net/material-icon/folder-animation.webp"
+    },
+    {
+      "name": "folder-ansible-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-ansible-open.webp"
+    },
+    {
+      "name": "folder-ansible.webp",
+      "url": "https://figures.de5.net/material-icon/folder-ansible.webp"
+    },
+    {
+      "name": "folder-api-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-api-open.webp"
+    },
+    {
+      "name": "folder-api.webp",
+      "url": "https://figures.de5.net/material-icon/folder-api.webp"
+    },
+    {
+      "name": "folder-apollo-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-apollo-open.webp"
+    },
+    {
+      "name": "folder-apollo.webp",
+      "url": "https://figures.de5.net/material-icon/folder-apollo.webp"
+    },
+    {
+      "name": "folder-app-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-app-open.webp"
+    },
+    {
+      "name": "folder-app.webp",
+      "url": "https://figures.de5.net/material-icon/folder-app.webp"
+    },
+    {
+      "name": "folder-archive-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-archive-open.webp"
+    },
+    {
+      "name": "folder-archive.webp",
+      "url": "https://figures.de5.net/material-icon/folder-archive.webp"
+    },
+    {
+      "name": "folder-astro-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-astro-open.webp"
+    },
+    {
+      "name": "folder-astro.webp",
+      "url": "https://figures.de5.net/material-icon/folder-astro.webp"
+    },
+    {
+      "name": "folder-attachment-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-attachment-open.webp"
+    },
+    {
+      "name": "folder-attachment.webp",
+      "url": "https://figures.de5.net/material-icon/folder-attachment.webp"
+    },
+    {
+      "name": "folder-audio-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-audio-open.webp"
+    },
+    {
+      "name": "folder-audio.webp",
+      "url": "https://figures.de5.net/material-icon/folder-audio.webp"
+    },
+    {
+      "name": "folder-aurelia-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-aurelia-open.webp"
+    },
+    {
+      "name": "folder-aurelia.webp",
+      "url": "https://figures.de5.net/material-icon/folder-aurelia.webp"
+    },
+    {
+      "name": "folder-aws-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-aws-open.webp"
+    },
+    {
+      "name": "folder-aws.webp",
+      "url": "https://figures.de5.net/material-icon/folder-aws.webp"
+    },
+    {
+      "name": "folder-azure-pipelines-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-azure-pipelines-open.webp"
+    },
+    {
+      "name": "folder-azure-pipelines.webp",
+      "url": "https://figures.de5.net/material-icon/folder-azure-pipelines.webp"
+    },
+    {
+      "name": "folder-backup-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-backup-open.webp"
+    },
+    {
+      "name": "folder-backup.webp",
+      "url": "https://figures.de5.net/material-icon/folder-backup.webp"
+    },
+    {
+      "name": "folder-base-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-base-open.webp"
+    },
+    {
+      "name": "folder-base.webp",
+      "url": "https://figures.de5.net/material-icon/folder-base.webp"
+    },
+    {
+      "name": "folder-batch-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-batch-open.webp"
+    },
+    {
+      "name": "folder-batch.webp",
+      "url": "https://figures.de5.net/material-icon/folder-batch.webp"
+    },
+    {
+      "name": "folder-benchmark-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-benchmark-open.webp"
+    },
+    {
+      "name": "folder-benchmark.webp",
+      "url": "https://figures.de5.net/material-icon/folder-benchmark.webp"
+    },
+    {
+      "name": "folder-bibliography-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-bibliography-open.webp"
+    },
+    {
+      "name": "folder-bibliography.webp",
+      "url": "https://figures.de5.net/material-icon/folder-bibliography.webp"
+    },
+    {
+      "name": "folder-bicep-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-bicep-open.webp"
+    },
+    {
+      "name": "folder-bicep.webp",
+      "url": "https://figures.de5.net/material-icon/folder-bicep.webp"
+    },
+    {
+      "name": "folder-bloc-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-bloc-open.webp"
+    },
+    {
+      "name": "folder-bloc.webp",
+      "url": "https://figures.de5.net/material-icon/folder-bloc.webp"
+    },
+    {
+      "name": "folder-bower-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-bower-open.webp"
+    },
+    {
+      "name": "folder-bower.webp",
+      "url": "https://figures.de5.net/material-icon/folder-bower.webp"
+    },
+    {
+      "name": "folder-buildkite-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-buildkite-open.webp"
+    },
+    {
+      "name": "folder-buildkite.webp",
+      "url": "https://figures.de5.net/material-icon/folder-buildkite.webp"
+    },
+    {
+      "name": "folder-cart-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-cart-open.webp"
+    },
+    {
+      "name": "folder-cart.webp",
+      "url": "https://figures.de5.net/material-icon/folder-cart.webp"
+    },
+    {
+      "name": "folder-changesets-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-changesets-open.webp"
+    },
+    {
+      "name": "folder-changesets.webp",
+      "url": "https://figures.de5.net/material-icon/folder-changesets.webp"
+    },
+    {
+      "name": "folder-ci-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-ci-open.webp"
+    },
+    {
+      "name": "folder-ci.webp",
+      "url": "https://figures.de5.net/material-icon/folder-ci.webp"
+    },
+    {
+      "name": "folder-circleci-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-circleci-open.webp"
+    },
+    {
+      "name": "folder-circleci.webp",
+      "url": "https://figures.de5.net/material-icon/folder-circleci.webp"
+    },
+    {
+      "name": "folder-class-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-class-open.webp"
+    },
+    {
+      "name": "folder-class.webp",
+      "url": "https://figures.de5.net/material-icon/folder-class.webp"
+    },
+    {
+      "name": "folder-client-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-client-open.webp"
+    },
+    {
+      "name": "folder-client.webp",
+      "url": "https://figures.de5.net/material-icon/folder-client.webp"
+    },
+    {
+      "name": "folder-cline-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-cline-open.webp"
+    },
+    {
+      "name": "folder-cline.webp",
+      "url": "https://figures.de5.net/material-icon/folder-cline.webp"
+    },
+    {
+      "name": "folder-cloud-functions-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-cloud-functions-open.webp"
+    },
+    {
+      "name": "folder-cloud-functions.webp",
+      "url": "https://figures.de5.net/material-icon/folder-cloud-functions.webp"
+    },
+    {
+      "name": "folder-cloudflare-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-cloudflare-open.webp"
+    },
+    {
+      "name": "folder-cloudflare.webp",
+      "url": "https://figures.de5.net/material-icon/folder-cloudflare.webp"
+    },
+    {
+      "name": "folder-cluster-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-cluster-open.webp"
+    },
+    {
+      "name": "folder-cluster.webp",
+      "url": "https://figures.de5.net/material-icon/folder-cluster.webp"
+    },
+    {
+      "name": "folder-cobol-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-cobol-open.webp"
+    },
+    {
+      "name": "folder-cobol.webp",
+      "url": "https://figures.de5.net/material-icon/folder-cobol.webp"
+    },
+    {
+      "name": "folder-command-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-command-open.webp"
+    },
+    {
+      "name": "folder-command.webp",
+      "url": "https://figures.de5.net/material-icon/folder-command.webp"
+    },
+    {
+      "name": "folder-components-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-components-open.webp"
+    },
+    {
+      "name": "folder-components.webp",
+      "url": "https://figures.de5.net/material-icon/folder-components.webp"
+    },
+    {
+      "name": "folder-config-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-config-open.webp"
+    },
+    {
+      "name": "folder-config.webp",
+      "url": "https://figures.de5.net/material-icon/folder-config.webp"
+    },
+    {
+      "name": "folder-connection-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-connection-open.webp"
+    },
+    {
+      "name": "folder-connection.webp",
+      "url": "https://figures.de5.net/material-icon/folder-connection.webp"
+    },
+    {
+      "name": "folder-console-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-console-open.webp"
+    },
+    {
+      "name": "folder-console.webp",
+      "url": "https://figures.de5.net/material-icon/folder-console.webp"
+    },
+    {
+      "name": "folder-constant-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-constant-open.webp"
+    },
+    {
+      "name": "folder-constant.webp",
+      "url": "https://figures.de5.net/material-icon/folder-constant.webp"
+    },
+    {
+      "name": "folder-container-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-container-open.webp"
+    },
+    {
+      "name": "folder-container.webp",
+      "url": "https://figures.de5.net/material-icon/folder-container.webp"
+    },
+    {
+      "name": "folder-content-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-content-open.webp"
+    },
+    {
+      "name": "folder-content.webp",
+      "url": "https://figures.de5.net/material-icon/folder-content.webp"
+    },
+    {
+      "name": "folder-context-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-context-open.webp"
+    },
+    {
+      "name": "folder-context.webp",
+      "url": "https://figures.de5.net/material-icon/folder-context.webp"
+    },
+    {
+      "name": "folder-contract-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-contract-open.webp"
+    },
+    {
+      "name": "folder-contract.webp",
+      "url": "https://figures.de5.net/material-icon/folder-contract.webp"
+    },
+    {
+      "name": "folder-controller-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-controller-open.webp"
+    },
+    {
+      "name": "folder-controller.webp",
+      "url": "https://figures.de5.net/material-icon/folder-controller.webp"
+    },
+    {
+      "name": "folder-core-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-core-open.webp"
+    },
+    {
+      "name": "folder-core.webp",
+      "url": "https://figures.de5.net/material-icon/folder-core.webp"
+    },
+    {
+      "name": "folder-coverage-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-coverage-open.webp"
+    },
+    {
+      "name": "folder-coverage.webp",
+      "url": "https://figures.de5.net/material-icon/folder-coverage.webp"
+    },
+    {
+      "name": "folder-css-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-css-open.webp"
+    },
+    {
+      "name": "folder-css.webp",
+      "url": "https://figures.de5.net/material-icon/folder-css.webp"
+    },
+    {
+      "name": "folder-custom-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-custom-open.webp"
+    },
+    {
+      "name": "folder-custom.webp",
+      "url": "https://figures.de5.net/material-icon/folder-custom.webp"
+    },
+    {
+      "name": "folder-cypress-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-cypress-open.webp"
+    },
+    {
+      "name": "folder-cypress.webp",
+      "url": "https://figures.de5.net/material-icon/folder-cypress.webp"
+    },
+    {
+      "name": "folder-dart-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-dart-open.webp"
+    },
+    {
+      "name": "folder-dart.webp",
+      "url": "https://figures.de5.net/material-icon/folder-dart.webp"
+    },
+    {
+      "name": "folder-database-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-database-open.webp"
+    },
+    {
+      "name": "folder-database.webp",
+      "url": "https://figures.de5.net/material-icon/folder-database.webp"
+    },
+    {
+      "name": "folder-debug-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-debug-open.webp"
+    },
+    {
+      "name": "folder-debug.webp",
+      "url": "https://figures.de5.net/material-icon/folder-debug.webp"
+    },
+    {
+      "name": "folder-decorators-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-decorators-open.webp"
+    },
+    {
+      "name": "folder-decorators.webp",
+      "url": "https://figures.de5.net/material-icon/folder-decorators.webp"
+    },
+    {
+      "name": "folder-delta-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-delta-open.webp"
+    },
+    {
+      "name": "folder-delta.webp",
+      "url": "https://figures.de5.net/material-icon/folder-delta.webp"
+    },
+    {
+      "name": "folder-desktop-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-desktop-open.webp"
+    },
+    {
+      "name": "folder-desktop.webp",
+      "url": "https://figures.de5.net/material-icon/folder-desktop.webp"
+    },
+    {
+      "name": "folder-directive-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-directive-open.webp"
+    },
+    {
+      "name": "folder-directive.webp",
+      "url": "https://figures.de5.net/material-icon/folder-directive.webp"
+    },
+    {
+      "name": "folder-dist-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-dist-open.webp"
+    },
+    {
+      "name": "folder-dist.webp",
+      "url": "https://figures.de5.net/material-icon/folder-dist.webp"
+    },
+    {
+      "name": "folder-docker-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-docker-open.webp"
+    },
+    {
+      "name": "folder-docker.webp",
+      "url": "https://figures.de5.net/material-icon/folder-docker.webp"
+    },
+    {
+      "name": "folder-docs-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-docs-open.webp"
+    },
+    {
+      "name": "folder-docs.webp",
+      "url": "https://figures.de5.net/material-icon/folder-docs.webp"
+    },
+    {
+      "name": "folder-download-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-download-open.webp"
+    },
+    {
+      "name": "folder-download.webp",
+      "url": "https://figures.de5.net/material-icon/folder-download.webp"
+    },
+    {
+      "name": "folder-drizzle-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-drizzle-open.webp"
+    },
+    {
+      "name": "folder-drizzle.webp",
+      "url": "https://figures.de5.net/material-icon/folder-drizzle.webp"
+    },
+    {
+      "name": "folder-dump-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-dump-open.webp"
+    },
+    {
+      "name": "folder-dump.webp",
+      "url": "https://figures.de5.net/material-icon/folder-dump.webp"
+    },
+    {
+      "name": "folder-element-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-element-open.webp"
+    },
+    {
+      "name": "folder-element.webp",
+      "url": "https://figures.de5.net/material-icon/folder-element.webp"
+    },
+    {
+      "name": "folder-enum-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-enum-open.webp"
+    },
+    {
+      "name": "folder-enum.webp",
+      "url": "https://figures.de5.net/material-icon/folder-enum.webp"
+    },
+    {
+      "name": "folder-environment-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-environment-open.webp"
+    },
+    {
+      "name": "folder-environment.webp",
+      "url": "https://figures.de5.net/material-icon/folder-environment.webp"
+    },
+    {
+      "name": "folder-error-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-error-open.webp"
+    },
+    {
+      "name": "folder-error.webp",
+      "url": "https://figures.de5.net/material-icon/folder-error.webp"
+    },
+    {
+      "name": "folder-event-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-event-open.webp"
+    },
+    {
+      "name": "folder-event.webp",
+      "url": "https://figures.de5.net/material-icon/folder-event.webp"
+    },
+    {
+      "name": "folder-examples-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-examples-open.webp"
+    },
+    {
+      "name": "folder-examples.webp",
+      "url": "https://figures.de5.net/material-icon/folder-examples.webp"
+    },
+    {
+      "name": "folder-expo-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-expo-open.webp"
+    },
+    {
+      "name": "folder-expo.webp",
+      "url": "https://figures.de5.net/material-icon/folder-expo.webp"
+    },
+    {
+      "name": "folder-export-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-export-open.webp"
+    },
+    {
+      "name": "folder-export.webp",
+      "url": "https://figures.de5.net/material-icon/folder-export.webp"
+    },
+    {
+      "name": "folder-fastlane-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-fastlane-open.webp"
+    },
+    {
+      "name": "folder-fastlane.webp",
+      "url": "https://figures.de5.net/material-icon/folder-fastlane.webp"
+    },
+    {
+      "name": "folder-favicon-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-favicon-open.webp"
+    },
+    {
+      "name": "folder-favicon.webp",
+      "url": "https://figures.de5.net/material-icon/folder-favicon.webp"
+    },
+    {
+      "name": "folder-firebase-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-firebase-open.webp"
+    },
+    {
+      "name": "folder-firebase.webp",
+      "url": "https://figures.de5.net/material-icon/folder-firebase.webp"
+    },
+    {
+      "name": "folder-firestore-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-firestore-open.webp"
+    },
+    {
+      "name": "folder-firestore.webp",
+      "url": "https://figures.de5.net/material-icon/folder-firestore.webp"
+    },
+    {
+      "name": "folder-flow-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-flow-open.webp"
+    },
+    {
+      "name": "folder-flow.webp",
+      "url": "https://figures.de5.net/material-icon/folder-flow.webp"
+    },
+    {
+      "name": "folder-flutter-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-flutter-open.webp"
+    },
+    {
+      "name": "folder-flutter.webp",
+      "url": "https://figures.de5.net/material-icon/folder-flutter.webp"
+    },
+    {
+      "name": "folder-font-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-font-open.webp"
+    },
+    {
+      "name": "folder-font.webp",
+      "url": "https://figures.de5.net/material-icon/folder-font.webp"
+    },
+    {
+      "name": "folder-forgejo-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-forgejo-open.webp"
+    },
+    {
+      "name": "folder-forgejo.webp",
+      "url": "https://figures.de5.net/material-icon/folder-forgejo.webp"
+    },
+    {
+      "name": "folder-functions-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-functions-open.webp"
+    },
+    {
+      "name": "folder-functions.webp",
+      "url": "https://figures.de5.net/material-icon/folder-functions.webp"
+    },
+    {
+      "name": "folder-gamemaker-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-gamemaker-open.webp"
+    },
+    {
+      "name": "folder-gamemaker.webp",
+      "url": "https://figures.de5.net/material-icon/folder-gamemaker.webp"
+    },
+    {
+      "name": "folder-generator-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-generator-open.webp"
+    },
+    {
+      "name": "folder-generator.webp",
+      "url": "https://figures.de5.net/material-icon/folder-generator.webp"
+    },
+    {
+      "name": "folder-gh-workflows-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-gh-workflows-open.webp"
+    },
+    {
+      "name": "folder-gh-workflows.webp",
+      "url": "https://figures.de5.net/material-icon/folder-gh-workflows.webp"
+    },
+    {
+      "name": "folder-git-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-git-open.webp"
+    },
+    {
+      "name": "folder-git.webp",
+      "url": "https://figures.de5.net/material-icon/folder-git.webp"
+    },
+    {
+      "name": "folder-gitea-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-gitea-open.webp"
+    },
+    {
+      "name": "folder-gitea.webp",
+      "url": "https://figures.de5.net/material-icon/folder-gitea.webp"
+    },
+    {
+      "name": "folder-github-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-github-open.webp"
+    },
+    {
+      "name": "folder-github.webp",
+      "url": "https://figures.de5.net/material-icon/folder-github.webp"
+    },
+    {
+      "name": "folder-gitlab-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-gitlab-open.webp"
+    },
+    {
+      "name": "folder-gitlab.webp",
+      "url": "https://figures.de5.net/material-icon/folder-gitlab.webp"
+    },
+    {
+      "name": "folder-global-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-global-open.webp"
+    },
+    {
+      "name": "folder-global.webp",
+      "url": "https://figures.de5.net/material-icon/folder-global.webp"
+    },
+    {
+      "name": "folder-godot-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-godot-open.webp"
+    },
+    {
+      "name": "folder-godot.webp",
+      "url": "https://figures.de5.net/material-icon/folder-godot.webp"
+    },
+    {
+      "name": "folder-gradle-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-gradle-open.webp"
+    },
+    {
+      "name": "folder-gradle.webp",
+      "url": "https://figures.de5.net/material-icon/folder-gradle.webp"
+    },
+    {
+      "name": "folder-graphql-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-graphql-open.webp"
+    },
+    {
+      "name": "folder-graphql.webp",
+      "url": "https://figures.de5.net/material-icon/folder-graphql.webp"
+    },
+    {
+      "name": "folder-guard-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-guard-open.webp"
+    },
+    {
+      "name": "folder-guard.webp",
+      "url": "https://figures.de5.net/material-icon/folder-guard.webp"
+    },
+    {
+      "name": "folder-gulp-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-gulp-open.webp"
+    },
+    {
+      "name": "folder-gulp.webp",
+      "url": "https://figures.de5.net/material-icon/folder-gulp.webp"
+    },
+    {
+      "name": "folder-helm-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-helm-open.webp"
+    },
+    {
+      "name": "folder-helm.webp",
+      "url": "https://figures.de5.net/material-icon/folder-helm.webp"
+    },
+    {
+      "name": "folder-helper-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-helper-open.webp"
+    },
+    {
+      "name": "folder-helper.webp",
+      "url": "https://figures.de5.net/material-icon/folder-helper.webp"
+    },
+    {
+      "name": "folder-home-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-home-open.webp"
+    },
+    {
+      "name": "folder-home.webp",
+      "url": "https://figures.de5.net/material-icon/folder-home.webp"
+    },
+    {
+      "name": "folder-hook-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-hook-open.webp"
+    },
+    {
+      "name": "folder-hook.webp",
+      "url": "https://figures.de5.net/material-icon/folder-hook.webp"
+    },
+    {
+      "name": "folder-husky-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-husky-open.webp"
+    },
+    {
+      "name": "folder-husky.webp",
+      "url": "https://figures.de5.net/material-icon/folder-husky.webp"
+    },
+    {
+      "name": "folder-i18n-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-i18n-open.webp"
+    },
+    {
+      "name": "folder-i18n.webp",
+      "url": "https://figures.de5.net/material-icon/folder-i18n.webp"
+    },
+    {
+      "name": "folder-images-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-images-open.webp"
+    },
+    {
+      "name": "folder-images.webp",
+      "url": "https://figures.de5.net/material-icon/folder-images.webp"
+    },
+    {
+      "name": "folder-import-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-import-open.webp"
+    },
+    {
+      "name": "folder-import.webp",
+      "url": "https://figures.de5.net/material-icon/folder-import.webp"
+    },
+    {
+      "name": "folder-include-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-include-open.webp"
+    },
+    {
+      "name": "folder-include.webp",
+      "url": "https://figures.de5.net/material-icon/folder-include.webp"
+    },
+    {
+      "name": "folder-intellij-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-intellij-open.webp"
+    },
+    {
+      "name": "folder-intellij-open_light.webp",
+      "url": "https://figures.de5.net/material-icon/folder-intellij-open_light.webp"
+    },
+    {
+      "name": "folder-intellij.webp",
+      "url": "https://figures.de5.net/material-icon/folder-intellij.webp"
+    },
+    {
+      "name": "folder-intellij_light.webp",
+      "url": "https://figures.de5.net/material-icon/folder-intellij_light.webp"
+    },
+    {
+      "name": "folder-interface-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-interface-open.webp"
+    },
+    {
+      "name": "folder-interface.webp",
+      "url": "https://figures.de5.net/material-icon/folder-interface.webp"
+    },
+    {
+      "name": "folder-ios-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-ios-open.webp"
+    },
+    {
+      "name": "folder-ios.webp",
+      "url": "https://figures.de5.net/material-icon/folder-ios.webp"
+    },
+    {
+      "name": "folder-java-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-java-open.webp"
+    },
+    {
+      "name": "folder-java.webp",
+      "url": "https://figures.de5.net/material-icon/folder-java.webp"
+    },
+    {
+      "name": "folder-javascript-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-javascript-open.webp"
+    },
+    {
+      "name": "folder-javascript.webp",
+      "url": "https://figures.de5.net/material-icon/folder-javascript.webp"
+    },
+    {
+      "name": "folder-jinja-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-jinja-open.webp"
+    },
+    {
+      "name": "folder-jinja-open_light.webp",
+      "url": "https://figures.de5.net/material-icon/folder-jinja-open_light.webp"
+    },
+    {
+      "name": "folder-jinja.webp",
+      "url": "https://figures.de5.net/material-icon/folder-jinja.webp"
+    },
+    {
+      "name": "folder-jinja_light.webp",
+      "url": "https://figures.de5.net/material-icon/folder-jinja_light.webp"
+    },
+    {
+      "name": "folder-job-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-job-open.webp"
+    },
+    {
+      "name": "folder-job.webp",
+      "url": "https://figures.de5.net/material-icon/folder-job.webp"
+    },
+    {
+      "name": "folder-json-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-json-open.webp"
+    },
+    {
+      "name": "folder-json.webp",
+      "url": "https://figures.de5.net/material-icon/folder-json.webp"
+    },
+    {
+      "name": "folder-jupyter-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-jupyter-open.webp"
+    },
+    {
+      "name": "folder-jupyter.webp",
+      "url": "https://figures.de5.net/material-icon/folder-jupyter.webp"
+    },
+    {
+      "name": "folder-keys-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-keys-open.webp"
+    },
+    {
+      "name": "folder-keys.webp",
+      "url": "https://figures.de5.net/material-icon/folder-keys.webp"
+    },
+    {
+      "name": "folder-kubernetes-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-kubernetes-open.webp"
+    },
+    {
+      "name": "folder-kubernetes.webp",
+      "url": "https://figures.de5.net/material-icon/folder-kubernetes.webp"
+    },
+    {
+      "name": "folder-kusto-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-kusto-open.webp"
+    },
+    {
+      "name": "folder-kusto.webp",
+      "url": "https://figures.de5.net/material-icon/folder-kusto.webp"
+    },
+    {
+      "name": "folder-layout-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-layout-open.webp"
+    },
+    {
+      "name": "folder-layout.webp",
+      "url": "https://figures.de5.net/material-icon/folder-layout.webp"
+    },
+    {
+      "name": "folder-lefthook-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-lefthook-open.webp"
+    },
+    {
+      "name": "folder-lefthook.webp",
+      "url": "https://figures.de5.net/material-icon/folder-lefthook.webp"
+    },
+    {
+      "name": "folder-less-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-less-open.webp"
+    },
+    {
+      "name": "folder-less.webp",
+      "url": "https://figures.de5.net/material-icon/folder-less.webp"
+    },
+    {
+      "name": "folder-lib-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-lib-open.webp"
+    },
+    {
+      "name": "folder-lib.webp",
+      "url": "https://figures.de5.net/material-icon/folder-lib.webp"
+    },
+    {
+      "name": "folder-link-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-link-open.webp"
+    },
+    {
+      "name": "folder-link.webp",
+      "url": "https://figures.de5.net/material-icon/folder-link.webp"
+    },
+    {
+      "name": "folder-linux-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-linux-open.webp"
+    },
+    {
+      "name": "folder-linux.webp",
+      "url": "https://figures.de5.net/material-icon/folder-linux.webp"
+    },
+    {
+      "name": "folder-liquibase-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-liquibase-open.webp"
+    },
+    {
+      "name": "folder-liquibase.webp",
+      "url": "https://figures.de5.net/material-icon/folder-liquibase.webp"
+    },
+    {
+      "name": "folder-log-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-log-open.webp"
+    },
+    {
+      "name": "folder-log.webp",
+      "url": "https://figures.de5.net/material-icon/folder-log.webp"
+    },
+    {
+      "name": "folder-lottie-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-lottie-open.webp"
+    },
+    {
+      "name": "folder-lottie.webp",
+      "url": "https://figures.de5.net/material-icon/folder-lottie.webp"
+    },
+    {
+      "name": "folder-lua-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-lua-open.webp"
+    },
+    {
+      "name": "folder-lua.webp",
+      "url": "https://figures.de5.net/material-icon/folder-lua.webp"
+    },
+    {
+      "name": "folder-luau-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-luau-open.webp"
+    },
+    {
+      "name": "folder-luau.webp",
+      "url": "https://figures.de5.net/material-icon/folder-luau.webp"
+    },
+    {
+      "name": "folder-macos-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-macos-open.webp"
+    },
+    {
+      "name": "folder-macos.webp",
+      "url": "https://figures.de5.net/material-icon/folder-macos.webp"
+    },
+    {
+      "name": "folder-mail-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-mail-open.webp"
+    },
+    {
+      "name": "folder-mail.webp",
+      "url": "https://figures.de5.net/material-icon/folder-mail.webp"
+    },
+    {
+      "name": "folder-mappings-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-mappings-open.webp"
+    },
+    {
+      "name": "folder-mappings.webp",
+      "url": "https://figures.de5.net/material-icon/folder-mappings.webp"
+    },
+    {
+      "name": "folder-markdown-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-markdown-open.webp"
+    },
+    {
+      "name": "folder-markdown.webp",
+      "url": "https://figures.de5.net/material-icon/folder-markdown.webp"
+    },
+    {
+      "name": "folder-mercurial-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-mercurial-open.webp"
+    },
+    {
+      "name": "folder-mercurial.webp",
+      "url": "https://figures.de5.net/material-icon/folder-mercurial.webp"
+    },
+    {
+      "name": "folder-messages-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-messages-open.webp"
+    },
+    {
+      "name": "folder-messages.webp",
+      "url": "https://figures.de5.net/material-icon/folder-messages.webp"
+    },
+    {
+      "name": "folder-meta-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-meta-open.webp"
+    },
+    {
+      "name": "folder-meta.webp",
+      "url": "https://figures.de5.net/material-icon/folder-meta.webp"
+    },
+    {
+      "name": "folder-middleware-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-middleware-open.webp"
+    },
+    {
+      "name": "folder-middleware.webp",
+      "url": "https://figures.de5.net/material-icon/folder-middleware.webp"
+    },
+    {
+      "name": "folder-mjml-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-mjml-open.webp"
+    },
+    {
+      "name": "folder-mjml.webp",
+      "url": "https://figures.de5.net/material-icon/folder-mjml.webp"
+    },
+    {
+      "name": "folder-mobile-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-mobile-open.webp"
+    },
+    {
+      "name": "folder-mobile.webp",
+      "url": "https://figures.de5.net/material-icon/folder-mobile.webp"
+    },
+    {
+      "name": "folder-mock-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-mock-open.webp"
+    },
+    {
+      "name": "folder-mock.webp",
+      "url": "https://figures.de5.net/material-icon/folder-mock.webp"
+    },
+    {
+      "name": "folder-mojo-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-mojo-open.webp"
+    },
+    {
+      "name": "folder-mojo.webp",
+      "url": "https://figures.de5.net/material-icon/folder-mojo.webp"
+    },
+    {
+      "name": "folder-moon-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-moon-open.webp"
+    },
+    {
+      "name": "folder-moon.webp",
+      "url": "https://figures.de5.net/material-icon/folder-moon.webp"
+    },
+    {
+      "name": "folder-netlify-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-netlify-open.webp"
+    },
+    {
+      "name": "folder-netlify.webp",
+      "url": "https://figures.de5.net/material-icon/folder-netlify.webp"
+    },
+    {
+      "name": "folder-next-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-next-open.webp"
+    },
+    {
+      "name": "folder-next.webp",
+      "url": "https://figures.de5.net/material-icon/folder-next.webp"
+    },
+    {
+      "name": "folder-ngrx-store-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-ngrx-store-open.webp"
+    },
+    {
+      "name": "folder-ngrx-store.webp",
+      "url": "https://figures.de5.net/material-icon/folder-ngrx-store.webp"
+    },
+    {
+      "name": "folder-node-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-node-open.webp"
+    },
+    {
+      "name": "folder-node.webp",
+      "url": "https://figures.de5.net/material-icon/folder-node.webp"
+    },
+    {
+      "name": "folder-nuxt-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-nuxt-open.webp"
+    },
+    {
+      "name": "folder-nuxt.webp",
+      "url": "https://figures.de5.net/material-icon/folder-nuxt.webp"
+    },
+    {
+      "name": "folder-obsidian-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-obsidian-open.webp"
+    },
+    {
+      "name": "folder-obsidian.webp",
+      "url": "https://figures.de5.net/material-icon/folder-obsidian.webp"
+    },
+    {
+      "name": "folder-other-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-other-open.webp"
+    },
+    {
+      "name": "folder-other.webp",
+      "url": "https://figures.de5.net/material-icon/folder-other.webp"
+    },
+    {
+      "name": "folder-packages-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-packages-open.webp"
+    },
+    {
+      "name": "folder-packages.webp",
+      "url": "https://figures.de5.net/material-icon/folder-packages.webp"
+    },
+    {
+      "name": "folder-pdf-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-pdf-open.webp"
+    },
+    {
+      "name": "folder-pdf.webp",
+      "url": "https://figures.de5.net/material-icon/folder-pdf.webp"
+    },
+    {
+      "name": "folder-pdm-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-pdm-open.webp"
+    },
+    {
+      "name": "folder-pdm.webp",
+      "url": "https://figures.de5.net/material-icon/folder-pdm.webp"
+    },
+    {
+      "name": "folder-php-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-php-open.webp"
+    },
+    {
+      "name": "folder-php.webp",
+      "url": "https://figures.de5.net/material-icon/folder-php.webp"
+    },
+    {
+      "name": "folder-phpmailer-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-phpmailer-open.webp"
+    },
+    {
+      "name": "folder-phpmailer.webp",
+      "url": "https://figures.de5.net/material-icon/folder-phpmailer.webp"
+    },
+    {
+      "name": "folder-pipe-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-pipe-open.webp"
+    },
+    {
+      "name": "folder-pipe.webp",
+      "url": "https://figures.de5.net/material-icon/folder-pipe.webp"
+    },
+    {
+      "name": "folder-plastic-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-plastic-open.webp"
+    },
+    {
+      "name": "folder-plastic.webp",
+      "url": "https://figures.de5.net/material-icon/folder-plastic.webp"
+    },
+    {
+      "name": "folder-plugin-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-plugin-open.webp"
+    },
+    {
+      "name": "folder-plugin.webp",
+      "url": "https://figures.de5.net/material-icon/folder-plugin.webp"
+    },
+    {
+      "name": "folder-policy-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-policy-open.webp"
+    },
+    {
+      "name": "folder-policy.webp",
+      "url": "https://figures.de5.net/material-icon/folder-policy.webp"
+    },
+    {
+      "name": "folder-powershell-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-powershell-open.webp"
+    },
+    {
+      "name": "folder-powershell.webp",
+      "url": "https://figures.de5.net/material-icon/folder-powershell.webp"
+    },
+    {
+      "name": "folder-prisma-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-prisma-open.webp"
+    },
+    {
+      "name": "folder-prisma.webp",
+      "url": "https://figures.de5.net/material-icon/folder-prisma.webp"
+    },
+    {
+      "name": "folder-private-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-private-open.webp"
+    },
+    {
+      "name": "folder-private.webp",
+      "url": "https://figures.de5.net/material-icon/folder-private.webp"
+    },
+    {
+      "name": "folder-project-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-project-open.webp"
+    },
+    {
+      "name": "folder-project.webp",
+      "url": "https://figures.de5.net/material-icon/folder-project.webp"
+    },
+    {
+      "name": "folder-proto-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-proto-open.webp"
+    },
+    {
+      "name": "folder-proto.webp",
+      "url": "https://figures.de5.net/material-icon/folder-proto.webp"
+    },
+    {
+      "name": "folder-public-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-public-open.webp"
+    },
+    {
+      "name": "folder-public.webp",
+      "url": "https://figures.de5.net/material-icon/folder-public.webp"
+    },
+    {
+      "name": "folder-python-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-python-open.webp"
+    },
+    {
+      "name": "folder-python.webp",
+      "url": "https://figures.de5.net/material-icon/folder-python.webp"
+    },
+    {
+      "name": "folder-quasar-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-quasar-open.webp"
+    },
+    {
+      "name": "folder-quasar.webp",
+      "url": "https://figures.de5.net/material-icon/folder-quasar.webp"
+    },
+    {
+      "name": "folder-queue-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-queue-open.webp"
+    },
+    {
+      "name": "folder-queue.webp",
+      "url": "https://figures.de5.net/material-icon/folder-queue.webp"
+    },
+    {
+      "name": "folder-react-components-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-react-components-open.webp"
+    },
+    {
+      "name": "folder-react-components.webp",
+      "url": "https://figures.de5.net/material-icon/folder-react-components.webp"
+    },
+    {
+      "name": "folder-redux-reducer-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-redux-reducer-open.webp"
+    },
+    {
+      "name": "folder-redux-reducer.webp",
+      "url": "https://figures.de5.net/material-icon/folder-redux-reducer.webp"
+    },
+    {
+      "name": "folder-repository-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-repository-open.webp"
+    },
+    {
+      "name": "folder-repository.webp",
+      "url": "https://figures.de5.net/material-icon/folder-repository.webp"
+    },
+    {
+      "name": "folder-resolver-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-resolver-open.webp"
+    },
+    {
+      "name": "folder-resolver.webp",
+      "url": "https://figures.de5.net/material-icon/folder-resolver.webp"
+    },
+    {
+      "name": "folder-resource-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-resource-open.webp"
+    },
+    {
+      "name": "folder-resource.webp",
+      "url": "https://figures.de5.net/material-icon/folder-resource.webp"
+    },
+    {
+      "name": "folder-review-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-review-open.webp"
+    },
+    {
+      "name": "folder-review.webp",
+      "url": "https://figures.de5.net/material-icon/folder-review.webp"
+    },
+    {
+      "name": "folder-robot-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-robot-open.webp"
+    },
+    {
+      "name": "folder-robot.webp",
+      "url": "https://figures.de5.net/material-icon/folder-robot.webp"
+    },
+    {
+      "name": "folder-routes-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-routes-open.webp"
+    },
+    {
+      "name": "folder-routes.webp",
+      "url": "https://figures.de5.net/material-icon/folder-routes.webp"
+    },
+    {
+      "name": "folder-rules-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-rules-open.webp"
+    },
+    {
+      "name": "folder-rules.webp",
+      "url": "https://figures.de5.net/material-icon/folder-rules.webp"
+    },
+    {
+      "name": "folder-rust-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-rust-open.webp"
+    },
+    {
+      "name": "folder-rust.webp",
+      "url": "https://figures.de5.net/material-icon/folder-rust.webp"
+    },
+    {
+      "name": "folder-sandbox-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-sandbox-open.webp"
+    },
+    {
+      "name": "folder-sandbox.webp",
+      "url": "https://figures.de5.net/material-icon/folder-sandbox.webp"
+    },
+    {
+      "name": "folder-sass-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-sass-open.webp"
+    },
+    {
+      "name": "folder-sass.webp",
+      "url": "https://figures.de5.net/material-icon/folder-sass.webp"
+    },
+    {
+      "name": "folder-scala-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-scala-open.webp"
+    },
+    {
+      "name": "folder-scala.webp",
+      "url": "https://figures.de5.net/material-icon/folder-scala.webp"
+    },
+    {
+      "name": "folder-scons-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-scons-open.webp"
+    },
+    {
+      "name": "folder-scons.webp",
+      "url": "https://figures.de5.net/material-icon/folder-scons.webp"
+    },
+    {
+      "name": "folder-scripts-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-scripts-open.webp"
+    },
+    {
+      "name": "folder-scripts.webp",
+      "url": "https://figures.de5.net/material-icon/folder-scripts.webp"
+    },
+    {
+      "name": "folder-secure-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-secure-open.webp"
+    },
+    {
+      "name": "folder-secure.webp",
+      "url": "https://figures.de5.net/material-icon/folder-secure.webp"
+    },
+    {
+      "name": "folder-seeders-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-seeders-open.webp"
+    },
+    {
+      "name": "folder-seeders.webp",
+      "url": "https://figures.de5.net/material-icon/folder-seeders.webp"
+    },
+    {
+      "name": "folder-server-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-server-open.webp"
+    },
+    {
+      "name": "folder-server.webp",
+      "url": "https://figures.de5.net/material-icon/folder-server.webp"
+    },
+    {
+      "name": "folder-serverless-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-serverless-open.webp"
+    },
+    {
+      "name": "folder-serverless.webp",
+      "url": "https://figures.de5.net/material-icon/folder-serverless.webp"
+    },
+    {
+      "name": "folder-shader-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-shader-open.webp"
+    },
+    {
+      "name": "folder-shader.webp",
+      "url": "https://figures.de5.net/material-icon/folder-shader.webp"
+    },
+    {
+      "name": "folder-shared-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-shared-open.webp"
+    },
+    {
+      "name": "folder-shared.webp",
+      "url": "https://figures.de5.net/material-icon/folder-shared.webp"
+    },
+    {
+      "name": "folder-snapcraft-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-snapcraft-open.webp"
+    },
+    {
+      "name": "folder-snapcraft.webp",
+      "url": "https://figures.de5.net/material-icon/folder-snapcraft.webp"
+    },
+    {
+      "name": "folder-snippet-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-snippet-open.webp"
+    },
+    {
+      "name": "folder-snippet.webp",
+      "url": "https://figures.de5.net/material-icon/folder-snippet.webp"
+    },
+    {
+      "name": "folder-src-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-src-open.webp"
+    },
+    {
+      "name": "folder-src-tauri-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-src-tauri-open.webp"
+    },
+    {
+      "name": "folder-src-tauri.webp",
+      "url": "https://figures.de5.net/material-icon/folder-src-tauri.webp"
+    },
+    {
+      "name": "folder-src.webp",
+      "url": "https://figures.de5.net/material-icon/folder-src.webp"
+    },
+    {
+      "name": "folder-stack-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-stack-open.webp"
+    },
+    {
+      "name": "folder-stack.webp",
+      "url": "https://figures.de5.net/material-icon/folder-stack.webp"
+    },
+    {
+      "name": "folder-stencil-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-stencil-open.webp"
+    },
+    {
+      "name": "folder-stencil.webp",
+      "url": "https://figures.de5.net/material-icon/folder-stencil.webp"
+    },
+    {
+      "name": "folder-store-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-store-open.webp"
+    },
+    {
+      "name": "folder-store.webp",
+      "url": "https://figures.de5.net/material-icon/folder-store.webp"
+    },
+    {
+      "name": "folder-storybook-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-storybook-open.webp"
+    },
+    {
+      "name": "folder-storybook.webp",
+      "url": "https://figures.de5.net/material-icon/folder-storybook.webp"
+    },
+    {
+      "name": "folder-stylus-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-stylus-open.webp"
+    },
+    {
+      "name": "folder-stylus.webp",
+      "url": "https://figures.de5.net/material-icon/folder-stylus.webp"
+    },
+    {
+      "name": "folder-sublime-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-sublime-open.webp"
+    },
+    {
+      "name": "folder-sublime.webp",
+      "url": "https://figures.de5.net/material-icon/folder-sublime.webp"
+    },
+    {
+      "name": "folder-supabase-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-supabase-open.webp"
+    },
+    {
+      "name": "folder-supabase.webp",
+      "url": "https://figures.de5.net/material-icon/folder-supabase.webp"
+    },
+    {
+      "name": "folder-svelte-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-svelte-open.webp"
+    },
+    {
+      "name": "folder-svelte.webp",
+      "url": "https://figures.de5.net/material-icon/folder-svelte.webp"
+    },
+    {
+      "name": "folder-svg-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-svg-open.webp"
+    },
+    {
+      "name": "folder-svg.webp",
+      "url": "https://figures.de5.net/material-icon/folder-svg.webp"
+    },
+    {
+      "name": "folder-syntax-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-syntax-open.webp"
+    },
+    {
+      "name": "folder-syntax.webp",
+      "url": "https://figures.de5.net/material-icon/folder-syntax.webp"
+    },
+    {
+      "name": "folder-target-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-target-open.webp"
+    },
+    {
+      "name": "folder-target.webp",
+      "url": "https://figures.de5.net/material-icon/folder-target.webp"
+    },
+    {
+      "name": "folder-taskfile-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-taskfile-open.webp"
+    },
+    {
+      "name": "folder-taskfile.webp",
+      "url": "https://figures.de5.net/material-icon/folder-taskfile.webp"
+    },
+    {
+      "name": "folder-tasks-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-tasks-open.webp"
+    },
+    {
+      "name": "folder-tasks.webp",
+      "url": "https://figures.de5.net/material-icon/folder-tasks.webp"
+    },
+    {
+      "name": "folder-television-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-television-open.webp"
+    },
+    {
+      "name": "folder-television.webp",
+      "url": "https://figures.de5.net/material-icon/folder-television.webp"
+    },
+    {
+      "name": "folder-temp-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-temp-open.webp"
+    },
+    {
+      "name": "folder-temp.webp",
+      "url": "https://figures.de5.net/material-icon/folder-temp.webp"
+    },
+    {
+      "name": "folder-template-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-template-open.webp"
+    },
+    {
+      "name": "folder-template.webp",
+      "url": "https://figures.de5.net/material-icon/folder-template.webp"
+    },
+    {
+      "name": "folder-terraform-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-terraform-open.webp"
+    },
+    {
+      "name": "folder-terraform.webp",
+      "url": "https://figures.de5.net/material-icon/folder-terraform.webp"
+    },
+    {
+      "name": "folder-test-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-test-open.webp"
+    },
+    {
+      "name": "folder-test.webp",
+      "url": "https://figures.de5.net/material-icon/folder-test.webp"
+    },
+    {
+      "name": "folder-theme-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-theme-open.webp"
+    },
+    {
+      "name": "folder-theme.webp",
+      "url": "https://figures.de5.net/material-icon/folder-theme.webp"
+    },
+    {
+      "name": "folder-tools-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-tools-open.webp"
+    },
+    {
+      "name": "folder-tools.webp",
+      "url": "https://figures.de5.net/material-icon/folder-tools.webp"
+    },
+    {
+      "name": "folder-trash-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-trash-open.webp"
+    },
+    {
+      "name": "folder-trash.webp",
+      "url": "https://figures.de5.net/material-icon/folder-trash.webp"
+    },
+    {
+      "name": "folder-trigger-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-trigger-open.webp"
+    },
+    {
+      "name": "folder-trigger.webp",
+      "url": "https://figures.de5.net/material-icon/folder-trigger.webp"
+    },
+    {
+      "name": "folder-turborepo-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-turborepo-open.webp"
+    },
+    {
+      "name": "folder-turborepo.webp",
+      "url": "https://figures.de5.net/material-icon/folder-turborepo.webp"
+    },
+    {
+      "name": "folder-typescript-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-typescript-open.webp"
+    },
+    {
+      "name": "folder-typescript.webp",
+      "url": "https://figures.de5.net/material-icon/folder-typescript.webp"
+    },
+    {
+      "name": "folder-ui-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-ui-open.webp"
+    },
+    {
+      "name": "folder-ui.webp",
+      "url": "https://figures.de5.net/material-icon/folder-ui.webp"
+    },
+    {
+      "name": "folder-unity-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-unity-open.webp"
+    },
+    {
+      "name": "folder-unity.webp",
+      "url": "https://figures.de5.net/material-icon/folder-unity.webp"
+    },
+    {
+      "name": "folder-update-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-update-open.webp"
+    },
+    {
+      "name": "folder-update.webp",
+      "url": "https://figures.de5.net/material-icon/folder-update.webp"
+    },
+    {
+      "name": "folder-upload-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-upload-open.webp"
+    },
+    {
+      "name": "folder-upload.webp",
+      "url": "https://figures.de5.net/material-icon/folder-upload.webp"
+    },
+    {
+      "name": "folder-utils-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-utils-open.webp"
+    },
+    {
+      "name": "folder-utils.webp",
+      "url": "https://figures.de5.net/material-icon/folder-utils.webp"
+    },
+    {
+      "name": "folder-vercel-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-vercel-open.webp"
+    },
+    {
+      "name": "folder-vercel.webp",
+      "url": "https://figures.de5.net/material-icon/folder-vercel.webp"
+    },
+    {
+      "name": "folder-verdaccio-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-verdaccio-open.webp"
+    },
+    {
+      "name": "folder-verdaccio.webp",
+      "url": "https://figures.de5.net/material-icon/folder-verdaccio.webp"
+    },
+    {
+      "name": "folder-video-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-video-open.webp"
+    },
+    {
+      "name": "folder-video.webp",
+      "url": "https://figures.de5.net/material-icon/folder-video.webp"
+    },
+    {
+      "name": "folder-views-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-views-open.webp"
+    },
+    {
+      "name": "folder-views.webp",
+      "url": "https://figures.de5.net/material-icon/folder-views.webp"
+    },
+    {
+      "name": "folder-vm-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-vm-open.webp"
+    },
+    {
+      "name": "folder-vm.webp",
+      "url": "https://figures.de5.net/material-icon/folder-vm.webp"
+    },
+    {
+      "name": "folder-vscode-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-vscode-open.webp"
+    },
+    {
+      "name": "folder-vscode.webp",
+      "url": "https://figures.de5.net/material-icon/folder-vscode.webp"
+    },
+    {
+      "name": "folder-vue-directives-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-vue-directives-open.webp"
+    },
+    {
+      "name": "folder-vue-directives.webp",
+      "url": "https://figures.de5.net/material-icon/folder-vue-directives.webp"
+    },
+    {
+      "name": "folder-vue-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-vue-open.webp"
+    },
+    {
+      "name": "folder-vue.webp",
+      "url": "https://figures.de5.net/material-icon/folder-vue.webp"
+    },
+    {
+      "name": "folder-vuepress-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-vuepress-open.webp"
+    },
+    {
+      "name": "folder-vuepress.webp",
+      "url": "https://figures.de5.net/material-icon/folder-vuepress.webp"
+    },
+    {
+      "name": "folder-vuex-store-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-vuex-store-open.webp"
+    },
+    {
+      "name": "folder-vuex-store.webp",
+      "url": "https://figures.de5.net/material-icon/folder-vuex-store.webp"
+    },
+    {
+      "name": "folder-wakatime-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-wakatime-open.webp"
+    },
+    {
+      "name": "folder-wakatime.webp",
+      "url": "https://figures.de5.net/material-icon/folder-wakatime.webp"
+    },
+    {
+      "name": "folder-webpack-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-webpack-open.webp"
+    },
+    {
+      "name": "folder-webpack.webp",
+      "url": "https://figures.de5.net/material-icon/folder-webpack.webp"
+    },
+    {
+      "name": "folder-windows-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-windows-open.webp"
+    },
+    {
+      "name": "folder-windows.webp",
+      "url": "https://figures.de5.net/material-icon/folder-windows.webp"
+    },
+    {
+      "name": "folder-wordpress-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-wordpress-open.webp"
+    },
+    {
+      "name": "folder-wordpress.webp",
+      "url": "https://figures.de5.net/material-icon/folder-wordpress.webp"
+    },
+    {
+      "name": "folder-yarn-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-yarn-open.webp"
+    },
+    {
+      "name": "folder-yarn.webp",
+      "url": "https://figures.de5.net/material-icon/folder-yarn.webp"
+    },
+    {
+      "name": "folder-zeabur-open.webp",
+      "url": "https://figures.de5.net/material-icon/folder-zeabur-open.webp"
+    },
+    {
+      "name": "folder-zeabur.webp",
+      "url": "https://figures.de5.net/material-icon/folder-zeabur.webp"
+    },
+    {
+      "name": "font.webp",
+      "url": "https://figures.de5.net/material-icon/font.webp"
+    },
+    {
+      "name": "forth.webp",
+      "url": "https://figures.de5.net/material-icon/forth.webp"
+    },
+    {
+      "name": "fortran.webp",
+      "url": "https://figures.de5.net/material-icon/fortran.webp"
+    },
+    {
+      "name": "foxpro.webp",
+      "url": "https://figures.de5.net/material-icon/foxpro.webp"
+    },
+    {
+      "name": "freemarker.webp",
+      "url": "https://figures.de5.net/material-icon/freemarker.webp"
+    },
+    {
+      "name": "fsharp.webp",
+      "url": "https://figures.de5.net/material-icon/fsharp.webp"
+    },
+    {
+      "name": "fusebox.webp",
+      "url": "https://figures.de5.net/material-icon/fusebox.webp"
+    },
+    {
+      "name": "gamemaker.webp",
+      "url": "https://figures.de5.net/material-icon/gamemaker.webp"
+    },
+    {
+      "name": "garden.webp",
+      "url": "https://figures.de5.net/material-icon/garden.webp"
+    },
+    {
+      "name": "gatsby.webp",
+      "url": "https://figures.de5.net/material-icon/gatsby.webp"
+    },
+    {
+      "name": "gcp.webp",
+      "url": "https://figures.de5.net/material-icon/gcp.webp"
+    },
+    {
+      "name": "gemfile.webp",
+      "url": "https://figures.de5.net/material-icon/gemfile.webp"
+    },
+    {
+      "name": "gemini-ai.webp",
+      "url": "https://figures.de5.net/material-icon/gemini-ai.webp"
+    },
+    {
+      "name": "gemini.webp",
+      "url": "https://figures.de5.net/material-icon/gemini.webp"
+    },
+    {
+      "name": "git.webp",
+      "url": "https://figures.de5.net/material-icon/git.webp"
+    },
+    {
+      "name": "github-actions-workflow.webp",
+      "url": "https://figures.de5.net/material-icon/github-actions-workflow.webp"
+    },
+    {
+      "name": "github-sponsors.webp",
+      "url": "https://figures.de5.net/material-icon/github-sponsors.webp"
+    },
+    {
+      "name": "gitlab.webp",
+      "url": "https://figures.de5.net/material-icon/gitlab.webp"
+    },
+    {
+      "name": "gitpod.webp",
+      "url": "https://figures.de5.net/material-icon/gitpod.webp"
+    },
+    {
+      "name": "gleam.webp",
+      "url": "https://figures.de5.net/material-icon/gleam.webp"
+    },
+    {
+      "name": "gnuplot.webp",
+      "url": "https://figures.de5.net/material-icon/gnuplot.webp"
+    },
+    {
+      "name": "go-mod.webp",
+      "url": "https://figures.de5.net/material-icon/go-mod.webp"
+    },
+    {
+      "name": "go.webp",
+      "url": "https://figures.de5.net/material-icon/go.webp"
+    },
+    {
+      "name": "go_gopher.webp",
+      "url": "https://figures.de5.net/material-icon/go_gopher.webp"
+    },
+    {
+      "name": "godot-assets.webp",
+      "url": "https://figures.de5.net/material-icon/godot-assets.webp"
+    },
+    {
+      "name": "godot.webp",
+      "url": "https://figures.de5.net/material-icon/godot.webp"
+    },
+    {
+      "name": "gradle.webp",
+      "url": "https://figures.de5.net/material-icon/gradle.webp"
+    },
+    {
+      "name": "grafana-alloy.webp",
+      "url": "https://figures.de5.net/material-icon/grafana-alloy.webp"
+    },
+    {
+      "name": "grain.webp",
+      "url": "https://figures.de5.net/material-icon/grain.webp"
+    },
+    {
+      "name": "graphcool.webp",
+      "url": "https://figures.de5.net/material-icon/graphcool.webp"
+    },
+    {
+      "name": "graphql.webp",
+      "url": "https://figures.de5.net/material-icon/graphql.webp"
+    },
+    {
+      "name": "gridsome.webp",
+      "url": "https://figures.de5.net/material-icon/gridsome.webp"
+    },
+    {
+      "name": "groovy.webp",
+      "url": "https://figures.de5.net/material-icon/groovy.webp"
+    },
+    {
+      "name": "grunt.webp",
+      "url": "https://figures.de5.net/material-icon/grunt.webp"
+    },
+    {
+      "name": "gulp.webp",
+      "url": "https://figures.de5.net/material-icon/gulp.webp"
+    },
+    {
+      "name": "h.webp",
+      "url": "https://figures.de5.net/material-icon/h.webp"
+    },
+    {
+      "name": "hack.webp",
+      "url": "https://figures.de5.net/material-icon/hack.webp"
+    },
+    {
+      "name": "hadolint.webp",
+      "url": "https://figures.de5.net/material-icon/hadolint.webp"
+    },
+    {
+      "name": "haml.webp",
+      "url": "https://figures.de5.net/material-icon/haml.webp"
+    },
+    {
+      "name": "handlebars.webp",
+      "url": "https://figures.de5.net/material-icon/handlebars.webp"
+    },
+    {
+      "name": "hardhat.webp",
+      "url": "https://figures.de5.net/material-icon/hardhat.webp"
+    },
+    {
+      "name": "harmonix.webp",
+      "url": "https://figures.de5.net/material-icon/harmonix.webp"
+    },
+    {
+      "name": "haskell.webp",
+      "url": "https://figures.de5.net/material-icon/haskell.webp"
+    },
+    {
+      "name": "haxe.webp",
+      "url": "https://figures.de5.net/material-icon/haxe.webp"
+    },
+    {
+      "name": "hcl.webp",
+      "url": "https://figures.de5.net/material-icon/hcl.webp"
+    },
+    {
+      "name": "hcl_light.webp",
+      "url": "https://figures.de5.net/material-icon/hcl_light.webp"
+    },
+    {
+      "name": "helm.webp",
+      "url": "https://figures.de5.net/material-icon/helm.webp"
+    },
+    {
+      "name": "heroku.webp",
+      "url": "https://figures.de5.net/material-icon/heroku.webp"
+    },
+    {
+      "name": "hex.webp",
+      "url": "https://figures.de5.net/material-icon/hex.webp"
+    },
+    {
+      "name": "histoire.webp",
+      "url": "https://figures.de5.net/material-icon/histoire.webp"
+    },
+    {
+      "name": "hjson.webp",
+      "url": "https://figures.de5.net/material-icon/hjson.webp"
+    },
+    {
+      "name": "horusec.webp",
+      "url": "https://figures.de5.net/material-icon/horusec.webp"
+    },
+    {
+      "name": "hosts.webp",
+      "url": "https://figures.de5.net/material-icon/hosts.webp"
+    },
+    {
+      "name": "hosts_light.webp",
+      "url": "https://figures.de5.net/material-icon/hosts_light.webp"
+    },
+    {
+      "name": "hpp.webp",
+      "url": "https://figures.de5.net/material-icon/hpp.webp"
+    },
+    {
+      "name": "html.webp",
+      "url": "https://figures.de5.net/material-icon/html.webp"
+    },
+    {
+      "name": "http.webp",
+      "url": "https://figures.de5.net/material-icon/http.webp"
+    },
+    {
+      "name": "huff.webp",
+      "url": "https://figures.de5.net/material-icon/huff.webp"
+    },
+    {
+      "name": "huff_light.webp",
+      "url": "https://figures.de5.net/material-icon/huff_light.webp"
+    },
+    {
+      "name": "hurl.webp",
+      "url": "https://figures.de5.net/material-icon/hurl.webp"
+    },
+    {
+      "name": "husky.webp",
+      "url": "https://figures.de5.net/material-icon/husky.webp"
+    },
+    {
+      "name": "i18n.webp",
+      "url": "https://figures.de5.net/material-icon/i18n.webp"
+    },
+    {
+      "name": "idris.webp",
+      "url": "https://figures.de5.net/material-icon/idris.webp"
+    },
+    {
+      "name": "ifanr-cloud.webp",
+      "url": "https://figures.de5.net/material-icon/ifanr-cloud.webp"
+    },
+    {
+      "name": "image.webp",
+      "url": "https://figures.de5.net/material-icon/image.webp"
+    },
+    {
+      "name": "imba.webp",
+      "url": "https://figures.de5.net/material-icon/imba.webp"
+    },
+    {
+      "name": "installation.webp",
+      "url": "https://figures.de5.net/material-icon/installation.webp"
+    },
+    {
+      "name": "ionic.webp",
+      "url": "https://figures.de5.net/material-icon/ionic.webp"
+    },
+    {
+      "name": "istanbul.webp",
+      "url": "https://figures.de5.net/material-icon/istanbul.webp"
+    },
+    {
+      "name": "jar.webp",
+      "url": "https://figures.de5.net/material-icon/jar.webp"
+    },
+    {
+      "name": "java.webp",
+      "url": "https://figures.de5.net/material-icon/java.webp"
+    },
+    {
+      "name": "javaclass.webp",
+      "url": "https://figures.de5.net/material-icon/javaclass.webp"
+    },
+    {
+      "name": "javascript-map.webp",
+      "url": "https://figures.de5.net/material-icon/javascript-map.webp"
+    },
+    {
+      "name": "javascript.webp",
+      "url": "https://figures.de5.net/material-icon/javascript.webp"
+    },
+    {
+      "name": "jenkins.webp",
+      "url": "https://figures.de5.net/material-icon/jenkins.webp"
+    },
+    {
+      "name": "jest.webp",
+      "url": "https://figures.de5.net/material-icon/jest.webp"
+    },
+    {
+      "name": "jinja.webp",
+      "url": "https://figures.de5.net/material-icon/jinja.webp"
+    },
+    {
+      "name": "jinja_light.webp",
+      "url": "https://figures.de5.net/material-icon/jinja_light.webp"
+    },
+    {
+      "name": "jsconfig.webp",
+      "url": "https://figures.de5.net/material-icon/jsconfig.webp"
+    },
+    {
+      "name": "json.webp",
+      "url": "https://figures.de5.net/material-icon/json.webp"
+    },
+    {
+      "name": "jsr.webp",
+      "url": "https://figures.de5.net/material-icon/jsr.webp"
+    },
+    {
+      "name": "jsr_light.webp",
+      "url": "https://figures.de5.net/material-icon/jsr_light.webp"
+    },
+    {
+      "name": "julia.webp",
+      "url": "https://figures.de5.net/material-icon/julia.webp"
+    },
+    {
+      "name": "jupyter.webp",
+      "url": "https://figures.de5.net/material-icon/jupyter.webp"
+    },
+    {
+      "name": "just.webp",
+      "url": "https://figures.de5.net/material-icon/just.webp"
+    },
+    {
+      "name": "karma.webp",
+      "url": "https://figures.de5.net/material-icon/karma.webp"
+    },
+    {
+      "name": "kcl.webp",
+      "url": "https://figures.de5.net/material-icon/kcl.webp"
+    },
+    {
+      "name": "key.webp",
+      "url": "https://figures.de5.net/material-icon/key.webp"
+    },
+    {
+      "name": "keystatic.webp",
+      "url": "https://figures.de5.net/material-icon/keystatic.webp"
+    },
+    {
+      "name": "kivy.webp",
+      "url": "https://figures.de5.net/material-icon/kivy.webp"
+    },
+    {
+      "name": "kl.webp",
+      "url": "https://figures.de5.net/material-icon/kl.webp"
+    },
+    {
+      "name": "knip.webp",
+      "url": "https://figures.de5.net/material-icon/knip.webp"
+    },
+    {
+      "name": "kotlin.webp",
+      "url": "https://figures.de5.net/material-icon/kotlin.webp"
+    },
+    {
+      "name": "kubernetes.webp",
+      "url": "https://figures.de5.net/material-icon/kubernetes.webp"
+    },
+    {
+      "name": "kusto.webp",
+      "url": "https://figures.de5.net/material-icon/kusto.webp"
+    },
+    {
+      "name": "label.webp",
+      "url": "https://figures.de5.net/material-icon/label.webp"
+    },
+    {
+      "name": "laravel.webp",
+      "url": "https://figures.de5.net/material-icon/laravel.webp"
+    },
+    {
+      "name": "latexmk.webp",
+      "url": "https://figures.de5.net/material-icon/latexmk.webp"
+    },
+    {
+      "name": "lbx.webp",
+      "url": "https://figures.de5.net/material-icon/lbx.webp"
+    },
+    {
+      "name": "lefthook.webp",
+      "url": "https://figures.de5.net/material-icon/lefthook.webp"
+    },
+    {
+      "name": "lerna.webp",
+      "url": "https://figures.de5.net/material-icon/lerna.webp"
+    },
+    {
+      "name": "less.webp",
+      "url": "https://figures.de5.net/material-icon/less.webp"
+    },
+    {
+      "name": "liara.webp",
+      "url": "https://figures.de5.net/material-icon/liara.webp"
+    },
+    {
+      "name": "lib.webp",
+      "url": "https://figures.de5.net/material-icon/lib.webp"
+    },
+    {
+      "name": "lighthouse.webp",
+      "url": "https://figures.de5.net/material-icon/lighthouse.webp"
+    },
+    {
+      "name": "lilypond.webp",
+      "url": "https://figures.de5.net/material-icon/lilypond.webp"
+    },
+    {
+      "name": "liquid.webp",
+      "url": "https://figures.de5.net/material-icon/liquid.webp"
+    },
+    {
+      "name": "lisp.webp",
+      "url": "https://figures.de5.net/material-icon/lisp.webp"
+    },
+    {
+      "name": "livescript.webp",
+      "url": "https://figures.de5.net/material-icon/livescript.webp"
+    },
+    {
+      "name": "lock.webp",
+      "url": "https://figures.de5.net/material-icon/lock.webp"
+    },
+    {
+      "name": "log.webp",
+      "url": "https://figures.de5.net/material-icon/log.webp"
+    },
+    {
+      "name": "lolcode.webp",
+      "url": "https://figures.de5.net/material-icon/lolcode.webp"
+    },
+    {
+      "name": "lottie.webp",
+      "url": "https://figures.de5.net/material-icon/lottie.webp"
+    },
+    {
+      "name": "lua.webp",
+      "url": "https://figures.de5.net/material-icon/lua.webp"
+    },
+    {
+      "name": "luau.webp",
+      "url": "https://figures.de5.net/material-icon/luau.webp"
+    },
+    {
+      "name": "lyric.webp",
+      "url": "https://figures.de5.net/material-icon/lyric.webp"
+    },
+    {
+      "name": "makefile.webp",
+      "url": "https://figures.de5.net/material-icon/makefile.webp"
+    },
+    {
+      "name": "markdoc-config.webp",
+      "url": "https://figures.de5.net/material-icon/markdoc-config.webp"
+    },
+    {
+      "name": "markdoc.webp",
+      "url": "https://figures.de5.net/material-icon/markdoc.webp"
+    },
+    {
+      "name": "markdown.webp",
+      "url": "https://figures.de5.net/material-icon/markdown.webp"
+    },
+    {
+      "name": "markdownlint.webp",
+      "url": "https://figures.de5.net/material-icon/markdownlint.webp"
+    },
+    {
+      "name": "markojs.webp",
+      "url": "https://figures.de5.net/material-icon/markojs.webp"
+    },
+    {
+      "name": "mathematica.webp",
+      "url": "https://figures.de5.net/material-icon/mathematica.webp"
+    },
+    {
+      "name": "matlab.webp",
+      "url": "https://figures.de5.net/material-icon/matlab.webp"
+    },
+    {
+      "name": "maven.webp",
+      "url": "https://figures.de5.net/material-icon/maven.webp"
+    },
+    {
+      "name": "mdsvex.webp",
+      "url": "https://figures.de5.net/material-icon/mdsvex.webp"
+    },
+    {
+      "name": "mdx.webp",
+      "url": "https://figures.de5.net/material-icon/mdx.webp"
+    },
+    {
+      "name": "mercurial.webp",
+      "url": "https://figures.de5.net/material-icon/mercurial.webp"
+    },
+    {
+      "name": "merlin.webp",
+      "url": "https://figures.de5.net/material-icon/merlin.webp"
+    },
+    {
+      "name": "mermaid.webp",
+      "url": "https://figures.de5.net/material-icon/mermaid.webp"
+    },
+    {
+      "name": "meson.webp",
+      "url": "https://figures.de5.net/material-icon/meson.webp"
+    },
+    {
+      "name": "minecraft-fabric.webp",
+      "url": "https://figures.de5.net/material-icon/minecraft-fabric.webp"
+    },
+    {
+      "name": "minecraft.webp",
+      "url": "https://figures.de5.net/material-icon/minecraft.webp"
+    },
+    {
+      "name": "mint.webp",
+      "url": "https://figures.de5.net/material-icon/mint.webp"
+    },
+    {
+      "name": "mjml.webp",
+      "url": "https://figures.de5.net/material-icon/mjml.webp"
+    },
+    {
+      "name": "mocha.webp",
+      "url": "https://figures.de5.net/material-icon/mocha.webp"
+    },
+    {
+      "name": "modernizr.webp",
+      "url": "https://figures.de5.net/material-icon/modernizr.webp"
+    },
+    {
+      "name": "mojo.webp",
+      "url": "https://figures.de5.net/material-icon/mojo.webp"
+    },
+    {
+      "name": "moon.webp",
+      "url": "https://figures.de5.net/material-icon/moon.webp"
+    },
+    {
+      "name": "moonscript.webp",
+      "url": "https://figures.de5.net/material-icon/moonscript.webp"
+    },
+    {
+      "name": "mxml.webp",
+      "url": "https://figures.de5.net/material-icon/mxml.webp"
+    },
+    {
+      "name": "nano-staged.webp",
+      "url": "https://figures.de5.net/material-icon/nano-staged.webp"
+    },
+    {
+      "name": "nano-staged_light.webp",
+      "url": "https://figures.de5.net/material-icon/nano-staged_light.webp"
+    },
+    {
+      "name": "ndst.webp",
+      "url": "https://figures.de5.net/material-icon/ndst.webp"
+    },
+    {
+      "name": "nest.webp",
+      "url": "https://figures.de5.net/material-icon/nest.webp"
+    },
+    {
+      "name": "netlify.webp",
+      "url": "https://figures.de5.net/material-icon/netlify.webp"
+    },
+    {
+      "name": "netlify_light.webp",
+      "url": "https://figures.de5.net/material-icon/netlify_light.webp"
+    },
+    {
+      "name": "next.webp",
+      "url": "https://figures.de5.net/material-icon/next.webp"
+    },
+    {
+      "name": "next_light.webp",
+      "url": "https://figures.de5.net/material-icon/next_light.webp"
+    },
+    {
+      "name": "nginx.webp",
+      "url": "https://figures.de5.net/material-icon/nginx.webp"
+    },
+    {
+      "name": "ngrx-actions.webp",
+      "url": "https://figures.de5.net/material-icon/ngrx-actions.webp"
+    },
+    {
+      "name": "ngrx-effects.webp",
+      "url": "https://figures.de5.net/material-icon/ngrx-effects.webp"
+    },
+    {
+      "name": "ngrx-entity.webp",
+      "url": "https://figures.de5.net/material-icon/ngrx-entity.webp"
+    },
+    {
+      "name": "ngrx-reducer.webp",
+      "url": "https://figures.de5.net/material-icon/ngrx-reducer.webp"
+    },
+    {
+      "name": "ngrx-selectors.webp",
+      "url": "https://figures.de5.net/material-icon/ngrx-selectors.webp"
+    },
+    {
+      "name": "ngrx-state.webp",
+      "url": "https://figures.de5.net/material-icon/ngrx-state.webp"
+    },
+    {
+      "name": "nim.webp",
+      "url": "https://figures.de5.net/material-icon/nim.webp"
+    },
+    {
+      "name": "nix.webp",
+      "url": "https://figures.de5.net/material-icon/nix.webp"
+    },
+    {
+      "name": "nodejs.webp",
+      "url": "https://figures.de5.net/material-icon/nodejs.webp"
+    },
+    {
+      "name": "nodejs_alt.webp",
+      "url": "https://figures.de5.net/material-icon/nodejs_alt.webp"
+    },
+    {
+      "name": "nodemon.webp",
+      "url": "https://figures.de5.net/material-icon/nodemon.webp"
+    },
+    {
+      "name": "npm.webp",
+      "url": "https://figures.de5.net/material-icon/npm.webp"
+    },
+    {
+      "name": "nuget.webp",
+      "url": "https://figures.de5.net/material-icon/nuget.webp"
+    },
+    {
+      "name": "nunjucks.webp",
+      "url": "https://figures.de5.net/material-icon/nunjucks.webp"
+    },
+    {
+      "name": "nuxt.webp",
+      "url": "https://figures.de5.net/material-icon/nuxt.webp"
+    },
+    {
+      "name": "nx.webp",
+      "url": "https://figures.de5.net/material-icon/nx.webp"
+    },
+    {
+      "name": "objective-c.webp",
+      "url": "https://figures.de5.net/material-icon/objective-c.webp"
+    },
+    {
+      "name": "objective-cpp.webp",
+      "url": "https://figures.de5.net/material-icon/objective-cpp.webp"
+    },
+    {
+      "name": "ocaml.webp",
+      "url": "https://figures.de5.net/material-icon/ocaml.webp"
+    },
+    {
+      "name": "odin.webp",
+      "url": "https://figures.de5.net/material-icon/odin.webp"
+    },
+    {
+      "name": "opa.webp",
+      "url": "https://figures.de5.net/material-icon/opa.webp"
+    },
+    {
+      "name": "opam.webp",
+      "url": "https://figures.de5.net/material-icon/opam.webp"
+    },
+    {
+      "name": "openapi.webp",
+      "url": "https://figures.de5.net/material-icon/openapi.webp"
+    },
+    {
+      "name": "openapi_light.webp",
+      "url": "https://figures.de5.net/material-icon/openapi_light.webp"
+    },
+    {
+      "name": "otne.webp",
+      "url": "https://figures.de5.net/material-icon/otne.webp"
+    },
+    {
+      "name": "packship.webp",
+      "url": "https://figures.de5.net/material-icon/packship.webp"
+    },
+    {
+      "name": "palette.webp",
+      "url": "https://figures.de5.net/material-icon/palette.webp"
+    },
+    {
+      "name": "panda.webp",
+      "url": "https://figures.de5.net/material-icon/panda.webp"
+    },
+    {
+      "name": "parcel.webp",
+      "url": "https://figures.de5.net/material-icon/parcel.webp"
+    },
+    {
+      "name": "pascal.webp",
+      "url": "https://figures.de5.net/material-icon/pascal.webp"
+    },
+    {
+      "name": "pawn.webp",
+      "url": "https://figures.de5.net/material-icon/pawn.webp"
+    },
+    {
+      "name": "payload.webp",
+      "url": "https://figures.de5.net/material-icon/payload.webp"
+    },
+    {
+      "name": "payload_light.webp",
+      "url": "https://figures.de5.net/material-icon/payload_light.webp"
+    },
+    {
+      "name": "pdf.webp",
+      "url": "https://figures.de5.net/material-icon/pdf.webp"
+    },
+    {
+      "name": "pdm.webp",
+      "url": "https://figures.de5.net/material-icon/pdm.webp"
+    },
+    {
+      "name": "percy.webp",
+      "url": "https://figures.de5.net/material-icon/percy.webp"
+    },
+    {
+      "name": "perl.webp",
+      "url": "https://figures.de5.net/material-icon/perl.webp"
+    },
+    {
+      "name": "php-cs-fixer.webp",
+      "url": "https://figures.de5.net/material-icon/php-cs-fixer.webp"
+    },
+    {
+      "name": "php.webp",
+      "url": "https://figures.de5.net/material-icon/php.webp"
+    },
+    {
+      "name": "php_elephant.webp",
+      "url": "https://figures.de5.net/material-icon/php_elephant.webp"
+    },
+    {
+      "name": "php_elephant_pink.webp",
+      "url": "https://figures.de5.net/material-icon/php_elephant_pink.webp"
+    },
+    {
+      "name": "phpstan.webp",
+      "url": "https://figures.de5.net/material-icon/phpstan.webp"
+    },
+    {
+      "name": "phpunit.webp",
+      "url": "https://figures.de5.net/material-icon/phpunit.webp"
+    },
+    {
+      "name": "pinejs.webp",
+      "url": "https://figures.de5.net/material-icon/pinejs.webp"
+    },
+    {
+      "name": "pipeline.webp",
+      "url": "https://figures.de5.net/material-icon/pipeline.webp"
+    },
+    {
+      "name": "pkl.webp",
+      "url": "https://figures.de5.net/material-icon/pkl.webp"
+    },
+    {
+      "name": "plastic.webp",
+      "url": "https://figures.de5.net/material-icon/plastic.webp"
+    },
+    {
+      "name": "playwright.webp",
+      "url": "https://figures.de5.net/material-icon/playwright.webp"
+    },
+    {
+      "name": "plop.webp",
+      "url": "https://figures.de5.net/material-icon/plop.webp"
+    },
+    {
+      "name": "pm2-ecosystem.webp",
+      "url": "https://figures.de5.net/material-icon/pm2-ecosystem.webp"
+    },
+    {
+      "name": "pnpm.webp",
+      "url": "https://figures.de5.net/material-icon/pnpm.webp"
+    },
+    {
+      "name": "pnpm_light.webp",
+      "url": "https://figures.de5.net/material-icon/pnpm_light.webp"
+    },
+    {
+      "name": "poetry.webp",
+      "url": "https://figures.de5.net/material-icon/poetry.webp"
+    },
+    {
+      "name": "postcss.webp",
+      "url": "https://figures.de5.net/material-icon/postcss.webp"
+    },
+    {
+      "name": "posthtml.webp",
+      "url": "https://figures.de5.net/material-icon/posthtml.webp"
+    },
+    {
+      "name": "powerpoint.webp",
+      "url": "https://figures.de5.net/material-icon/powerpoint.webp"
+    },
+    {
+      "name": "powershell.webp",
+      "url": "https://figures.de5.net/material-icon/powershell.webp"
+    },
+    {
+      "name": "pre-commit.webp",
+      "url": "https://figures.de5.net/material-icon/pre-commit.webp"
+    },
+    {
+      "name": "prettier.webp",
+      "url": "https://figures.de5.net/material-icon/prettier.webp"
+    },
+    {
+      "name": "prisma.webp",
+      "url": "https://figures.de5.net/material-icon/prisma.webp"
+    },
+    {
+      "name": "processing.webp",
+      "url": "https://figures.de5.net/material-icon/processing.webp"
+    },
+    {
+      "name": "prolog.webp",
+      "url": "https://figures.de5.net/material-icon/prolog.webp"
+    },
+    {
+      "name": "proto.webp",
+      "url": "https://figures.de5.net/material-icon/proto.webp"
+    },
+    {
+      "name": "protractor.webp",
+      "url": "https://figures.de5.net/material-icon/protractor.webp"
+    },
+    {
+      "name": "pug.webp",
+      "url": "https://figures.de5.net/material-icon/pug.webp"
+    },
+    {
+      "name": "puppet.webp",
+      "url": "https://figures.de5.net/material-icon/puppet.webp"
+    },
+    {
+      "name": "puppeteer.webp",
+      "url": "https://figures.de5.net/material-icon/puppeteer.webp"
+    },
+    {
+      "name": "purescript.webp",
+      "url": "https://figures.de5.net/material-icon/purescript.webp"
+    },
+    {
+      "name": "python-misc.webp",
+      "url": "https://figures.de5.net/material-icon/python-misc.webp"
+    },
+    {
+      "name": "python.webp",
+      "url": "https://figures.de5.net/material-icon/python.webp"
+    },
+    {
+      "name": "qsharp.webp",
+      "url": "https://figures.de5.net/material-icon/qsharp.webp"
+    },
+    {
+      "name": "quasar.webp",
+      "url": "https://figures.de5.net/material-icon/quasar.webp"
+    },
+    {
+      "name": "quokka.webp",
+      "url": "https://figures.de5.net/material-icon/quokka.webp"
+    },
+    {
+      "name": "qwik.webp",
+      "url": "https://figures.de5.net/material-icon/qwik.webp"
+    },
+    {
+      "name": "r.webp",
+      "url": "https://figures.de5.net/material-icon/r.webp"
+    },
+    {
+      "name": "racket.webp",
+      "url": "https://figures.de5.net/material-icon/racket.webp"
+    },
+    {
+      "name": "raml.webp",
+      "url": "https://figures.de5.net/material-icon/raml.webp"
+    },
+    {
+      "name": "razor.webp",
+      "url": "https://figures.de5.net/material-icon/razor.webp"
+    },
+    {
+      "name": "rbxmk.webp",
+      "url": "https://figures.de5.net/material-icon/rbxmk.webp"
+    },
+    {
+      "name": "rc.webp",
+      "url": "https://figures.de5.net/material-icon/rc.webp"
+    },
+    {
+      "name": "react.webp",
+      "url": "https://figures.de5.net/material-icon/react.webp"
+    },
+    {
+      "name": "react_ts.webp",
+      "url": "https://figures.de5.net/material-icon/react_ts.webp"
+    },
+    {
+      "name": "readme.webp",
+      "url": "https://figures.de5.net/material-icon/readme.webp"
+    },
+    {
+      "name": "reason.webp",
+      "url": "https://figures.de5.net/material-icon/reason.webp"
+    },
+    {
+      "name": "red.webp",
+      "url": "https://figures.de5.net/material-icon/red.webp"
+    },
+    {
+      "name": "redux-action.webp",
+      "url": "https://figures.de5.net/material-icon/redux-action.webp"
+    },
+    {
+      "name": "redux-reducer.webp",
+      "url": "https://figures.de5.net/material-icon/redux-reducer.webp"
+    },
+    {
+      "name": "redux-selector.webp",
+      "url": "https://figures.de5.net/material-icon/redux-selector.webp"
+    },
+    {
+      "name": "redux-store.webp",
+      "url": "https://figures.de5.net/material-icon/redux-store.webp"
+    },
+    {
+      "name": "regedit.webp",
+      "url": "https://figures.de5.net/material-icon/regedit.webp"
+    },
+    {
+      "name": "remark.webp",
+      "url": "https://figures.de5.net/material-icon/remark.webp"
+    },
+    {
+      "name": "remix.webp",
+      "url": "https://figures.de5.net/material-icon/remix.webp"
+    },
+    {
+      "name": "remix_light.webp",
+      "url": "https://figures.de5.net/material-icon/remix_light.webp"
+    },
+    {
+      "name": "renovate.webp",
+      "url": "https://figures.de5.net/material-icon/renovate.webp"
+    },
+    {
+      "name": "replit.webp",
+      "url": "https://figures.de5.net/material-icon/replit.webp"
+    },
+    {
+      "name": "rescript-interface.webp",
+      "url": "https://figures.de5.net/material-icon/rescript-interface.webp"
+    },
+    {
+      "name": "rescript.webp",
+      "url": "https://figures.de5.net/material-icon/rescript.webp"
+    },
+    {
+      "name": "restql.webp",
+      "url": "https://figures.de5.net/material-icon/restql.webp"
+    },
+    {
+      "name": "riot.webp",
+      "url": "https://figures.de5.net/material-icon/riot.webp"
+    },
+    {
+      "name": "roadmap.webp",
+      "url": "https://figures.de5.net/material-icon/roadmap.webp"
+    },
+    {
+      "name": "roblox.webp",
+      "url": "https://figures.de5.net/material-icon/roblox.webp"
+    },
+    {
+      "name": "robot.webp",
+      "url": "https://figures.de5.net/material-icon/robot.webp"
+    },
+    {
+      "name": "robots.webp",
+      "url": "https://figures.de5.net/material-icon/robots.webp"
+    },
+    {
+      "name": "rocket.webp",
+      "url": "https://figures.de5.net/material-icon/rocket.webp"
+    },
+    {
+      "name": "rojo.webp",
+      "url": "https://figures.de5.net/material-icon/rojo.webp"
+    },
+    {
+      "name": "rollup.webp",
+      "url": "https://figures.de5.net/material-icon/rollup.webp"
+    },
+    {
+      "name": "rome.webp",
+      "url": "https://figures.de5.net/material-icon/rome.webp"
+    },
+    {
+      "name": "routing.webp",
+      "url": "https://figures.de5.net/material-icon/routing.webp"
+    },
+    {
+      "name": "rspec.webp",
+      "url": "https://figures.de5.net/material-icon/rspec.webp"
+    },
+    {
+      "name": "rubocop.webp",
+      "url": "https://figures.de5.net/material-icon/rubocop.webp"
+    },
+    {
+      "name": "rubocop_light.webp",
+      "url": "https://figures.de5.net/material-icon/rubocop_light.webp"
+    },
+    {
+      "name": "ruby.webp",
+      "url": "https://figures.de5.net/material-icon/ruby.webp"
+    },
+    {
+      "name": "ruff.webp",
+      "url": "https://figures.de5.net/material-icon/ruff.webp"
+    },
+    {
+      "name": "rust.webp",
+      "url": "https://figures.de5.net/material-icon/rust.webp"
+    },
+    {
+      "name": "salesforce.webp",
+      "url": "https://figures.de5.net/material-icon/salesforce.webp"
+    },
+    {
+      "name": "san.webp",
+      "url": "https://figures.de5.net/material-icon/san.webp"
+    },
+    {
+      "name": "sas.webp",
+      "url": "https://figures.de5.net/material-icon/sas.webp"
+    },
+    {
+      "name": "sass.webp",
+      "url": "https://figures.de5.net/material-icon/sass.webp"
+    },
+    {
+      "name": "sbt.webp",
+      "url": "https://figures.de5.net/material-icon/sbt.webp"
+    },
+    {
+      "name": "scala.webp",
+      "url": "https://figures.de5.net/material-icon/scala.webp"
+    },
+    {
+      "name": "scheme.webp",
+      "url": "https://figures.de5.net/material-icon/scheme.webp"
+    },
+    {
+      "name": "scons.webp",
+      "url": "https://figures.de5.net/material-icon/scons.webp"
+    },
+    {
+      "name": "scons_light.webp",
+      "url": "https://figures.de5.net/material-icon/scons_light.webp"
+    },
+    {
+      "name": "screwdriver.webp",
+      "url": "https://figures.de5.net/material-icon/screwdriver.webp"
+    },
+    {
+      "name": "search.webp",
+      "url": "https://figures.de5.net/material-icon/search.webp"
+    },
+    {
+      "name": "semantic-release.webp",
+      "url": "https://figures.de5.net/material-icon/semantic-release.webp"
+    },
+    {
+      "name": "semantic-release_light.webp",
+      "url": "https://figures.de5.net/material-icon/semantic-release_light.webp"
+    },
+    {
+      "name": "semgrep.webp",
+      "url": "https://figures.de5.net/material-icon/semgrep.webp"
+    },
+    {
+      "name": "sentry.webp",
+      "url": "https://figures.de5.net/material-icon/sentry.webp"
+    },
+    {
+      "name": "sequelize.webp",
+      "url": "https://figures.de5.net/material-icon/sequelize.webp"
+    },
+    {
+      "name": "serverless.webp",
+      "url": "https://figures.de5.net/material-icon/serverless.webp"
+    },
+    {
+      "name": "settings.webp",
+      "url": "https://figures.de5.net/material-icon/settings.webp"
+    },
+    {
+      "name": "shader.webp",
+      "url": "https://figures.de5.net/material-icon/shader.webp"
+    },
+    {
+      "name": "silverstripe.webp",
+      "url": "https://figures.de5.net/material-icon/silverstripe.webp"
+    },
+    {
+      "name": "simulink.webp",
+      "url": "https://figures.de5.net/material-icon/simulink.webp"
+    },
+    {
+      "name": "siyuan.webp",
+      "url": "https://figures.de5.net/material-icon/siyuan.webp"
+    },
+    {
+      "name": "sketch.webp",
+      "url": "https://figures.de5.net/material-icon/sketch.webp"
+    },
+    {
+      "name": "slim.webp",
+      "url": "https://figures.de5.net/material-icon/slim.webp"
+    },
+    {
+      "name": "slint.webp",
+      "url": "https://figures.de5.net/material-icon/slint.webp"
+    },
+    {
+      "name": "slug.webp",
+      "url": "https://figures.de5.net/material-icon/slug.webp"
+    },
+    {
+      "name": "smarty.webp",
+      "url": "https://figures.de5.net/material-icon/smarty.webp"
+    },
+    {
+      "name": "sml.webp",
+      "url": "https://figures.de5.net/material-icon/sml.webp"
+    },
+    {
+      "name": "snakemake.webp",
+      "url": "https://figures.de5.net/material-icon/snakemake.webp"
+    },
+    {
+      "name": "snapcraft.webp",
+      "url": "https://figures.de5.net/material-icon/snapcraft.webp"
+    },
+    {
+      "name": "snowpack.webp",
+      "url": "https://figures.de5.net/material-icon/snowpack.webp"
+    },
+    {
+      "name": "snowpack_light.webp",
+      "url": "https://figures.de5.net/material-icon/snowpack_light.webp"
+    },
+    {
+      "name": "snyk.webp",
+      "url": "https://figures.de5.net/material-icon/snyk.webp"
+    },
+    {
+      "name": "solidity.webp",
+      "url": "https://figures.de5.net/material-icon/solidity.webp"
+    },
+    {
+      "name": "sonarcloud.webp",
+      "url": "https://figures.de5.net/material-icon/sonarcloud.webp"
+    },
+    {
+      "name": "spwn.webp",
+      "url": "https://figures.de5.net/material-icon/spwn.webp"
+    },
+    {
+      "name": "stackblitz.webp",
+      "url": "https://figures.de5.net/material-icon/stackblitz.webp"
+    },
+    {
+      "name": "stan.webp",
+      "url": "https://figures.de5.net/material-icon/stan.webp"
+    },
+    {
+      "name": "steadybit.webp",
+      "url": "https://figures.de5.net/material-icon/steadybit.webp"
+    },
+    {
+      "name": "stencil.webp",
+      "url": "https://figures.de5.net/material-icon/stencil.webp"
+    },
+    {
+      "name": "stitches.webp",
+      "url": "https://figures.de5.net/material-icon/stitches.webp"
+    },
+    {
+      "name": "stitches_light.webp",
+      "url": "https://figures.de5.net/material-icon/stitches_light.webp"
+    },
+    {
+      "name": "storybook.webp",
+      "url": "https://figures.de5.net/material-icon/storybook.webp"
+    },
+    {
+      "name": "stryker.webp",
+      "url": "https://figures.de5.net/material-icon/stryker.webp"
+    },
+    {
+      "name": "stylable.webp",
+      "url": "https://figures.de5.net/material-icon/stylable.webp"
+    },
+    {
+      "name": "stylelint.webp",
+      "url": "https://figures.de5.net/material-icon/stylelint.webp"
+    },
+    {
+      "name": "stylelint_light.webp",
+      "url": "https://figures.de5.net/material-icon/stylelint_light.webp"
+    },
+    {
+      "name": "stylus.webp",
+      "url": "https://figures.de5.net/material-icon/stylus.webp"
+    },
+    {
+      "name": "sublime.webp",
+      "url": "https://figures.de5.net/material-icon/sublime.webp"
+    },
+    {
+      "name": "subtitles.webp",
+      "url": "https://figures.de5.net/material-icon/subtitles.webp"
+    },
+    {
+      "name": "supabase.webp",
+      "url": "https://figures.de5.net/material-icon/supabase.webp"
+    },
+    {
+      "name": "svelte.webp",
+      "url": "https://figures.de5.net/material-icon/svelte.webp"
+    },
+    {
+      "name": "svg.webp",
+      "url": "https://figures.de5.net/material-icon/svg.webp"
+    },
+    {
+      "name": "svgo.webp",
+      "url": "https://figures.de5.net/material-icon/svgo.webp"
+    },
+    {
+      "name": "svgr.webp",
+      "url": "https://figures.de5.net/material-icon/svgr.webp"
+    },
+    {
+      "name": "swagger.webp",
+      "url": "https://figures.de5.net/material-icon/swagger.webp"
+    },
+    {
+      "name": "sway.webp",
+      "url": "https://figures.de5.net/material-icon/sway.webp"
+    },
+    {
+      "name": "swc.webp",
+      "url": "https://figures.de5.net/material-icon/swc.webp"
+    },
+    {
+      "name": "swift.webp",
+      "url": "https://figures.de5.net/material-icon/swift.webp"
+    },
+    {
+      "name": "syncpack.webp",
+      "url": "https://figures.de5.net/material-icon/syncpack.webp"
+    },
+    {
+      "name": "systemd.webp",
+      "url": "https://figures.de5.net/material-icon/systemd.webp"
+    },
+    {
+      "name": "systemd_light.webp",
+      "url": "https://figures.de5.net/material-icon/systemd_light.webp"
+    },
+    {
+      "name": "table.webp",
+      "url": "https://figures.de5.net/material-icon/table.webp"
+    },
+    {
+      "name": "tailwindcss.webp",
+      "url": "https://figures.de5.net/material-icon/tailwindcss.webp"
+    },
+    {
+      "name": "taskfile.webp",
+      "url": "https://figures.de5.net/material-icon/taskfile.webp"
+    },
+    {
+      "name": "tauri.webp",
+      "url": "https://figures.de5.net/material-icon/tauri.webp"
+    },
+    {
+      "name": "taze.webp",
+      "url": "https://figures.de5.net/material-icon/taze.webp"
+    },
+    {
+      "name": "tcl.webp",
+      "url": "https://figures.de5.net/material-icon/tcl.webp"
+    },
+    {
+      "name": "teal.webp",
+      "url": "https://figures.de5.net/material-icon/teal.webp"
+    },
+    {
+      "name": "templ.webp",
+      "url": "https://figures.de5.net/material-icon/templ.webp"
+    },
+    {
+      "name": "template.webp",
+      "url": "https://figures.de5.net/material-icon/template.webp"
+    },
+    {
+      "name": "terraform.webp",
+      "url": "https://figures.de5.net/material-icon/terraform.webp"
+    },
+    {
+      "name": "test-js.webp",
+      "url": "https://figures.de5.net/material-icon/test-js.webp"
+    },
+    {
+      "name": "test-jsx.webp",
+      "url": "https://figures.de5.net/material-icon/test-jsx.webp"
+    },
+    {
+      "name": "test-ts.webp",
+      "url": "https://figures.de5.net/material-icon/test-ts.webp"
+    },
+    {
+      "name": "tex.webp",
+      "url": "https://figures.de5.net/material-icon/tex.webp"
+    },
+    {
+      "name": "textlint.webp",
+      "url": "https://figures.de5.net/material-icon/textlint.webp"
+    },
+    {
+      "name": "tilt.webp",
+      "url": "https://figures.de5.net/material-icon/tilt.webp"
+    },
+    {
+      "name": "tldraw.webp",
+      "url": "https://figures.de5.net/material-icon/tldraw.webp"
+    },
+    {
+      "name": "tldraw_light.webp",
+      "url": "https://figures.de5.net/material-icon/tldraw_light.webp"
+    },
+    {
+      "name": "tobi.webp",
+      "url": "https://figures.de5.net/material-icon/tobi.webp"
+    },
+    {
+      "name": "tobimake.webp",
+      "url": "https://figures.de5.net/material-icon/tobimake.webp"
+    },
+    {
+      "name": "todo.webp",
+      "url": "https://figures.de5.net/material-icon/todo.webp"
+    },
+    {
+      "name": "toml.webp",
+      "url": "https://figures.de5.net/material-icon/toml.webp"
+    },
+    {
+      "name": "toml_light.webp",
+      "url": "https://figures.de5.net/material-icon/toml_light.webp"
+    },
+    {
+      "name": "travis.webp",
+      "url": "https://figures.de5.net/material-icon/travis.webp"
+    },
+    {
+      "name": "tree.webp",
+      "url": "https://figures.de5.net/material-icon/tree.webp"
+    },
+    {
+      "name": "trigger.webp",
+      "url": "https://figures.de5.net/material-icon/trigger.webp"
+    },
+    {
+      "name": "tsconfig.webp",
+      "url": "https://figures.de5.net/material-icon/tsconfig.webp"
+    },
+    {
+      "name": "tsil.webp",
+      "url": "https://figures.de5.net/material-icon/tsil.webp"
+    },
+    {
+      "name": "tune.webp",
+      "url": "https://figures.de5.net/material-icon/tune.webp"
+    },
+    {
+      "name": "turborepo.webp",
+      "url": "https://figures.de5.net/material-icon/turborepo.webp"
+    },
+    {
+      "name": "turborepo_light.webp",
+      "url": "https://figures.de5.net/material-icon/turborepo_light.webp"
+    },
+    {
+      "name": "twig.webp",
+      "url": "https://figures.de5.net/material-icon/twig.webp"
+    },
+    {
+      "name": "twine.webp",
+      "url": "https://figures.de5.net/material-icon/twine.webp"
+    },
+    {
+      "name": "typescript-def.webp",
+      "url": "https://figures.de5.net/material-icon/typescript-def.webp"
+    },
+    {
+      "name": "typescript.webp",
+      "url": "https://figures.de5.net/material-icon/typescript.webp"
+    },
+    {
+      "name": "typst.webp",
+      "url": "https://figures.de5.net/material-icon/typst.webp"
+    },
+    {
+      "name": "umi.webp",
+      "url": "https://figures.de5.net/material-icon/umi.webp"
+    },
+    {
+      "name": "uml.webp",
+      "url": "https://figures.de5.net/material-icon/uml.webp"
+    },
+    {
+      "name": "uml_light.webp",
+      "url": "https://figures.de5.net/material-icon/uml_light.webp"
+    },
+    {
+      "name": "unity.webp",
+      "url": "https://figures.de5.net/material-icon/unity.webp"
+    },
+    {
+      "name": "unocss.webp",
+      "url": "https://figures.de5.net/material-icon/unocss.webp"
+    },
+    {
+      "name": "url.webp",
+      "url": "https://figures.de5.net/material-icon/url.webp"
+    },
+    {
+      "name": "uv.webp",
+      "url": "https://figures.de5.net/material-icon/uv.webp"
+    },
+    {
+      "name": "vagrant.webp",
+      "url": "https://figures.de5.net/material-icon/vagrant.webp"
+    },
+    {
+      "name": "vala.webp",
+      "url": "https://figures.de5.net/material-icon/vala.webp"
+    },
+    {
+      "name": "vedic.webp",
+      "url": "https://figures.de5.net/material-icon/vedic.webp"
+    },
+    {
+      "name": "velite.webp",
+      "url": "https://figures.de5.net/material-icon/velite.webp"
+    },
+    {
+      "name": "velocity.webp",
+      "url": "https://figures.de5.net/material-icon/velocity.webp"
+    },
+    {
+      "name": "vercel.webp",
+      "url": "https://figures.de5.net/material-icon/vercel.webp"
+    },
+    {
+      "name": "vercel_light.webp",
+      "url": "https://figures.de5.net/material-icon/vercel_light.webp"
+    },
+    {
+      "name": "verdaccio.webp",
+      "url": "https://figures.de5.net/material-icon/verdaccio.webp"
+    },
+    {
+      "name": "verified.webp",
+      "url": "https://figures.de5.net/material-icon/verified.webp"
+    },
+    {
+      "name": "verilog.webp",
+      "url": "https://figures.de5.net/material-icon/verilog.webp"
+    },
+    {
+      "name": "vfl.webp",
+      "url": "https://figures.de5.net/material-icon/vfl.webp"
+    },
+    {
+      "name": "video.webp",
+      "url": "https://figures.de5.net/material-icon/video.webp"
+    },
+    {
+      "name": "vim.webp",
+      "url": "https://figures.de5.net/material-icon/vim.webp"
+    },
+    {
+      "name": "virtual.webp",
+      "url": "https://figures.de5.net/material-icon/virtual.webp"
+    },
+    {
+      "name": "visualstudio.webp",
+      "url": "https://figures.de5.net/material-icon/visualstudio.webp"
+    },
+    {
+      "name": "vite.webp",
+      "url": "https://figures.de5.net/material-icon/vite.webp"
+    },
+    {
+      "name": "vitest.webp",
+      "url": "https://figures.de5.net/material-icon/vitest.webp"
+    },
+    {
+      "name": "vlang.webp",
+      "url": "https://figures.de5.net/material-icon/vlang.webp"
+    },
+    {
+      "name": "vscode.webp",
+      "url": "https://figures.de5.net/material-icon/vscode.webp"
+    },
+    {
+      "name": "vue-config.webp",
+      "url": "https://figures.de5.net/material-icon/vue-config.webp"
+    },
+    {
+      "name": "vue.webp",
+      "url": "https://figures.de5.net/material-icon/vue.webp"
+    },
+    {
+      "name": "vuex-store.webp",
+      "url": "https://figures.de5.net/material-icon/vuex-store.webp"
+    },
+    {
+      "name": "wakatime.webp",
+      "url": "https://figures.de5.net/material-icon/wakatime.webp"
+    },
+    {
+      "name": "wakatime_light.webp",
+      "url": "https://figures.de5.net/material-icon/wakatime_light.webp"
+    },
+    {
+      "name": "wallaby.webp",
+      "url": "https://figures.de5.net/material-icon/wallaby.webp"
+    },
+    {
+      "name": "wally.webp",
+      "url": "https://figures.de5.net/material-icon/wally.webp"
+    },
+    {
+      "name": "watchman.webp",
+      "url": "https://figures.de5.net/material-icon/watchman.webp"
+    },
+    {
+      "name": "webassembly.webp",
+      "url": "https://figures.de5.net/material-icon/webassembly.webp"
+    },
+    {
+      "name": "webhint.webp",
+      "url": "https://figures.de5.net/material-icon/webhint.webp"
+    },
+    {
+      "name": "webpack.webp",
+      "url": "https://figures.de5.net/material-icon/webpack.webp"
+    },
+    {
+      "name": "wepy.webp",
+      "url": "https://figures.de5.net/material-icon/wepy.webp"
+    },
+    {
+      "name": "werf.webp",
+      "url": "https://figures.de5.net/material-icon/werf.webp"
+    },
+    {
+      "name": "windicss.webp",
+      "url": "https://figures.de5.net/material-icon/windicss.webp"
+    },
+    {
+      "name": "wolframlanguage.webp",
+      "url": "https://figures.de5.net/material-icon/wolframlanguage.webp"
+    },
+    {
+      "name": "word.webp",
+      "url": "https://figures.de5.net/material-icon/word.webp"
+    },
+    {
+      "name": "wrangler.webp",
+      "url": "https://figures.de5.net/material-icon/wrangler.webp"
+    },
+    {
+      "name": "wxt.webp",
+      "url": "https://figures.de5.net/material-icon/wxt.webp"
+    },
+    {
+      "name": "xaml.webp",
+      "url": "https://figures.de5.net/material-icon/xaml.webp"
+    },
+    {
+      "name": "xmake.webp",
+      "url": "https://figures.de5.net/material-icon/xmake.webp"
+    },
+    {
+      "name": "xml.webp",
+      "url": "https://figures.de5.net/material-icon/xml.webp"
+    },
+    {
+      "name": "yaml.webp",
+      "url": "https://figures.de5.net/material-icon/yaml.webp"
+    },
+    {
+      "name": "yang.webp",
+      "url": "https://figures.de5.net/material-icon/yang.webp"
+    },
+    {
+      "name": "yarn.webp",
+      "url": "https://figures.de5.net/material-icon/yarn.webp"
+    },
+    {
+      "name": "zeabur.webp",
+      "url": "https://figures.de5.net/material-icon/zeabur.webp"
+    },
+    {
+      "name": "zeabur_light.webp",
+      "url": "https://figures.de5.net/material-icon/zeabur_light.webp"
+    },
+    {
+      "name": "zig.webp",
+      "url": "https://figures.de5.net/material-icon/zig.webp"
+    },
+    {
+      "name": "zip.webp",
+      "url": "https://figures.de5.net/material-icon/zip.webp"
+    }
+  ]
+}

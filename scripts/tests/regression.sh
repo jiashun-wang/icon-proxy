@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# 用合成数据在系统临时目录测试；不接触项目 data/dist。
+# 用合成数据在系统临时目录测试；不接触项目 icon/dist。
 set -Eeuo pipefail
 ROOT=$(CDPATH= cd -P -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd -P)
 # Bash 3.2 无法运行本构建；仅在版本足够时执行会构建完整流程的测试。

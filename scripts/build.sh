@@ -14,8 +14,9 @@ usage() {
 用法：bash scripts/build.sh [选项]
 
   --config FILE       覆盖默认配置（scripts/config.sh）
-  --source DIR        覆盖 WebP 转换的源目录（默认 <项目>/data）
+  --source DIR        覆盖 WebP 转换的源目录（默认 <项目>/icon）
   --target DIR        覆盖图片分发目录（默认 <项目>/dist，不包含渠道 JSON）
+  --channel NAME      追加生成本渠道的 JSON（如 Cloudflare、gitcode）；默认只生成 github
   --skip-existing     已是 WebP 时复制原字节（默认也保留），仍会解码校验
   --render-timeout SEC 栅格解码和单个 SVG 渲染时限（默认 30，1..3600）
   --allow-static-ico  仅导出多尺寸 ICO 的静态最大一帧为 WebP（默认拒绝）
@@ -29,7 +30,7 @@ EOF
 }
 
 CONFIG="$PROJECT_DIR/scripts/config.sh"
-SOURCE="$PROJECT_DIR/data"
+SOURCE="$PROJECT_DIR/icon"
 BUILD_PROJECT_DIR=$PROJECT_DIR
 TARGET=""
 CALLER_PWD=$PWD
@@ -40,6 +41,7 @@ SKIP_WEBP=0
 OPTIONS_RENDER_TIMEOUT=30
 OPTIONS_RENDER_ATTEMPTS=2
 OPTIONS_FAILURE_REPORT=""
+CHANNEL_OPTIONS=()
 while [[ $# -gt 0 ]]; do
     case $1 in
         --config) [[ $# -ge 2 && -n $2 ]] || die '--config 需要文件名'; OPT_CONFIG=$2; shift 2 ;;
@@ -47,6 +49,7 @@ while [[ $# -gt 0 ]]; do
         --target) [[ $# -ge 2 && -n $2 ]] || die '--target 需要目录名'; OPT_TARGET=$2; shift 2 ;;
         --skip-existing) SKIP_WEBP=1; shift ;;
         --allow-static-ico) ICON_PROXY_ALLOW_STATIC_ICO=1; shift ;;
+        --channel) [[ $# -ge 2 && -n $2 ]] || die '--channel 需要渠道名'; CHANNEL_OPTIONS+=("$2"); shift 2 ;;
         --render-timeout) [[ $# -ge 2 ]] || die '--render-timeout 需要 1..3600 秒数'; OPTIONS_RENDER_TIMEOUT=$2; shift 2 ;;
         --render-attempts) [[ $# -ge 2 ]] || die '--render-attempts 需要 1..10 次数'; OPTIONS_RENDER_ATTEMPTS=$2; shift 2 ;;
         --failure-report) [[ $# -ge 2 && -n $2 ]] || die '--failure-report 需要文件路径'; OPTIONS_FAILURE_REPORT=$2; shift 2 ;;
@@ -74,16 +77,21 @@ if [[ -n $OPT_CONFIG ]]; then CONFIG=$(resolve_config "$OPT_CONFIG" "$CALLER_PWD
 require_config "$CONFIG"
 # 命令行路径先保留为字面绝对路径；真正加载时统一填充默认值。
 load_config "$CONFIG"
-# 渠道映射在每次构建时读取；如果 config 错误映射到未注册的 web 通道，必须提前拒绝，不继续替换图片。
-for configured_channel in "${!ICON_CHANNEL_BASE_URLS[@]}"; do
-    channel_url=${ICON_CHANNEL_BASE_URLS[$configured_channel]}
-    [[ $configured_channel =~ ^[a-z0-9][a-z0-9_-]*$ ]] || die "无效渠道名：$configured_channel"
-    [[ $channel_url == https://* && $channel_url != */ && $channel_url != *[[:cntrl:]#?%\\]* ]] || die "无效的渠道图片 URL（应是不含查询或 # 的 https:// 前缀）：$configured_channel"
-    [[ -d $PROJECT_DIR/web/$configured_channel && ! -L $PROJECT_DIR/web/$configured_channel ]] || die "请先创建渠道实目录 web/$configured_channel"
-    channel_url_host=${channel_url#https://}
-    channel_url_host=${channel_url_host%%/*}
-    [[ -n $channel_url_host && ! $channel_url_host =~ ^[^/@:]+:[^/:]+ ]] || die "渠道地址缺少主机或包含不安全端口：$configured_channel"
+# 默认只发 GitHub；有 --channel 才增加所选渠道。未选渠道仅保留配置映射，不改它们的输出。
+selected_channel_names=""
+for requested_channel in "${CHANNEL_OPTIONS[@]}"; do
+    [[ $requested_channel != *[[:cntrl:]]* ]] || die '--channel 不能包含换行或其他控制字符'
+    matched_channel=0
+    for configured_channel in ${ICON_CHANNEL_NAMED_BASES-}; do
+        if [[ $configured_channel == "$requested_channel" ]]; then matched_channel=1; break; fi
+    done
+    (( matched_channel == 1 )) || die "未配置渠道：$requested_channel（请核对 web/ 下的实际目录名与配置大小写）"
+    if [[ $selected_channel_names != *$'\n'$requested_channel$'\n'* ]]; then selected_channel_names+="$requested_channel"$'\n'; fi
 done
+if [[ -n $selected_channel_names ]]; then
+    [[ -n ${JSON_DIR-} && $JSON_DIR != . ]] || die '按渠道构建需要设置默认 JSON_DIR（例如 github）'
+    export ICON_PROXY_CHANNEL_CONFIG="$CONFIG" ICON_PROXY_CHANNEL_NAMES="$selected_channel_names" ICON_PROXY_CHANNEL_SELECTOR=1
+fi
 if [[ -n $OPT_TARGET ]]; then TARGET=$OPT_TARGET; fi
 if [[ -n $OPT_SOURCE ]]; then SOURCE=$OPT_SOURCE; fi
 if [[ -z $TARGET ]]; then
@@ -98,9 +106,9 @@ if [[ -n ${JSON_DIR+x} ]]; then
     json_path_canonical=$(resolve_output "$JSON_TARGET")
     source_canonical=$(resolve_output "$SOURCE")
     target_canonical=$(resolve_output "$TARGET")
-    data_canonical=$(resolve_output "$PROJECT_DIR/data")
+    icon_canonical=$(resolve_output "$PROJECT_DIR/icon")
     [[ $json_path_canonical == "$json_parent/$JSON_DIR" ]] || die 'JSON_DIR 的渠道根 web 必须是独立目录，不能通过软链接指向其他位置'
-    [[ $json_path_canonical != "$source_canonical" && $source_canonical != "$json_parent/$JSON_DIR"/* && $json_path_canonical != "$data_canonical" && $json_path_canonical != "$data_canonical"/* ]] || die 'JSON_DIR 不能指向维护用的 data 目录或其内部'
+    [[ $json_path_canonical != "$source_canonical" && $source_canonical != "$json_parent/$JSON_DIR"/* && $json_path_canonical != "$icon_canonical" && $json_path_canonical != "$icon_canonical"/* ]] || die 'JSON_DIR 不能指向上游 icon 目录或其内部'
     [[ $json_path_canonical != "$target_canonical" ]] || die 'JSON_DIR 必须和 TARGET（图片目录）分开'
     [[ ! -L $JSON_TARGET && ( ! -e $JSON_TARGET || -d $JSON_TARGET ) ]] || die 'JSON 分发目录必须是独立目录，不能是软链接或文件'
     image_root_path=$(resolve_output "$PROJECT_DIR/dist")
@@ -150,7 +158,7 @@ validate_paths "$SOURCE" "$TARGET"
 WORK="$PROJECT_REAL/.icon-proxy-build"
 if [[ ${ICON_PROXY_USE_RESUMABLE:-1} == 1 ]]; then
     case "$TARGET/" in
-        "$PROJECT_REAL/scripts/"*|"$PROJECT_REAL/data/"*|"$WORK/"*) die 'TARGET 不能指向源数据、脚本或构建工作区' ;;
+        "$PROJECT_REAL/scripts/"*|"$PROJECT_REAL/icon/"*|"$WORK/"*) die 'TARGET 不能指向源数据、脚本或构建工作区' ;;
     esac
 fi
 [[ ! -L $WORK && ( ! -e $WORK || -d $WORK ) ]] || die "构建工作区不是独立目录：$WORK"

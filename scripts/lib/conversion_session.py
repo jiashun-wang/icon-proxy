@@ -61,8 +61,9 @@ rem=fields[len(keys):]
 if rem and rem[-1] == b"": rem.pop()
 if len(rem)%2: raise ValueError("invalid ICON_CHANNEL_<channel>_BASE_URL entry")
 heads["channel_bases"]=dict(zip((rem[i].decode() for i in range(0,len(rem),2)),(rem[i+1].decode() for i in range(0,len(rem),2))))
+heads["channel_names"]=list(dict.fromkeys(os.environ.get("ICON_SESSION_CHANNELS", "").splitlines())) if os.environ.get("ICON_PROXY_CHANNEL_SELECTOR") == "1" else None
 print(json.dumps(heads))'''
-    process = subprocess.run([sys.executable,'-c',script],env={**os.environ,'SESSION_CONFIG':str(config)},capture_output=True,text=True)
+    process = subprocess.run([sys.executable,'-c',script],env={**os.environ,'SESSION_CONFIG':str(config),'ICON_SESSION_CHANNELS':os.environ.get('ICON_PROXY_CHANNEL_NAMES','')},capture_output=True,text=True)
     if process.returncode:
         raise RuntimeError(process.stderr.strip() or '无法读取渠道配置')
     return json.loads(process.stdout)

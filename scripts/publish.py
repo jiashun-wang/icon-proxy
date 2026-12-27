@@ -70,10 +70,23 @@ def main():
     manifests = target if json_root == '.' else ROOT.parent / 'web' / json_root
     if manifests != target and (manifests.is_relative_to(target) or target.is_relative_to(manifests)):
         raise ValueError('图片目录与 JSON 目录不能互相包含')
-    # 把选中的渠道和图片配置为同一批实际资源；没有配置其他渠道时只发当前 JSON_DIR。
-    channel_bases = cfg['channel_bases'] or {json_root: cfg['base']}
-    if json_root != '.' and json_root not in channel_bases:
-        channel_bases[json_root] = cfg['base']
+    # 环境参数只选出本次发布的渠道；配置里登记的其它渠道只提供 URL 映射。
+    configured_bases = cfg['channel_bases'] or {json_root: cfg['base']}
+    selected_names = cfg.get("channel_names")
+    selected = list(dict.fromkeys(x for x in selected_names if x)) if selected_names is not None else []
+    if json_root == '.' and selected_names is None:
+        channel_bases = {'.': cfg['base']}
+    else:
+        if selected_names is None:
+            selected = [json_root] if json_root != '.' else []
+        if not selected:
+            raise ValueError('未选择生成渠道；请设置 JSON_DIR 或指定 --channel')
+        channel_bases = {}
+        for channel in selected:
+            base_url = configured_bases.get(channel, cfg['base'] if channel == json_root else None)
+            if base_url is None:
+                raise ValueError(f'选择的渠道 {channel} 未在 ICON_CHANNEL_<渠道>_BASE_URL 中配置图片地址')
+            channel_bases[channel] = base_url
     generated = []
     for channel, base_url in sorted(channel_bases.items()):
         if channel == '.':
@@ -129,6 +142,8 @@ def main():
                 if preserved.name not in {p.name for p in staging_manifests.iterdir()}:
                     if preserved.is_symlink():
                         (public_stage / preserved.name).symlink_to(fixed_symlinks[channel][preserved.name])
+                    elif preserved.is_file():
+                        shutil.copy2(preserved, public_stage / preserved.name)
                     else:
                         shutil.copytree(preserved, public_stage / preserved.name, symlinks=True)
             if backup_manifests.exists() or backup_manifests.is_symlink():
@@ -172,7 +187,7 @@ def main():
         if backup_manifests.exists():
             shutil.rmtree(backup_manifests)
     if backup.exists():
-        # 只清理独立输出图片目录的旧版；源图片根在 data/ 或用户路径时绝不动它。
+        # 只清理独立输出图片目录的旧版；源图片根在 icon/ 或用户路径时绝不动它。
         source_resolved = source.resolve()
         target_resolved = target.resolve()
         if target_resolved != source_resolved and target_resolved not in source_resolved.parents and source_resolved not in target_resolved.parents:

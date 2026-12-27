@@ -1,6 +1,6 @@
 # Icon Proxy · WebP 可分发图标集
 
-上游 `data/` 保持原样。脚本读取其中的图标，在隔离的暂存目录生成与上游同名的 `dist/` 图标集目录，以及单独的渠道 JSON 清单；校验通过后，图片换入 `dist/`、清单换入对应渠道目录。默认同时生成 `web/github/` 和 `web/gitcode/` 两个渠道，各 22 份 JSON，共用 `dist/` 的图片。源文件、扩展名之外的图片名称、图标集的相对路径均保留；已是 WebP 的图片逐字节复用。
+上游 `icon/` 保持原样。脚本读取其中的图标，在隔离的暂存目录生成与上游同名的 `dist/` 图标集目录，以及单独的渠道 JSON 清单；校验通过后，图片换入 `dist/`、清单换入对应渠道目录。默认只生成 `web/github/` 的 22 份 JSON；仅在显式指定 `CHANNEL=Cloudflare`、`CHANNEL=gitcode` 等参数时追加对应渠道。各渠道共用 `dist/` 的图片。源文件、扩展名之外的图片名称、图标集的相对路径均保留；已是 WebP 的图片逐字节复用。
 
 ## 一条命令全量构建
 
@@ -14,17 +14,17 @@ make
 
 ```sh
 make verify                       # 只读检查已有分发文件、清单和 URL
-make verify VERIFY_PIXELS=1       # 额外逐张对照 `data` 的原图检查像素
+make verify VERIFY_PIXELS=1       # 额外逐张对照 `icon` 的原图检查像素
 make verify CONFIG=my-release.sh  # 校验另一套配置，TARGET 可指定输出目录
 make rewrite-json                 # 按配置批量改 JSON 中的 baseURL 和图标集路径（先预览）
-make test                         # 在隔离临时项目运行测试，不动 data/dist
+make test                         # 在隔离临时项目运行测试，不动 icon/dist
 make help                         # 目标与变量速查
 make clean                        # 可选：删除本项目的分发目录（默认 dist）
 ```
 
 ### 批量修改 JSON 的 baseURL 和目录
 
-改 [scripts/config.sh](/Users/wjs/Desktop/个人技术开发项目/icon-proxy/scripts/config.sh) 里的 `ICON_BASE_URL`，**不重编码 WebP**。渠道目录启用后，离线改写请用一份 JSON 目录的副本，并通过 `TARGET` 明确指向副本（不在 `data` 或 `dist` 内），例如旧式自包含分发副本；以下命令仅用于这种目录。若要在已迁到渠道的清单上改 URL，先复制清单目录到独立位置，再指向该副本。
+改 [scripts/config.sh](/Users/wjs/Desktop/个人技术开发项目/icon-proxy/scripts/config.sh) 里的 `ICON_BASE_URL`，**不重编码 WebP**。渠道目录启用后，离线改写请用一份 JSON 目录的副本，并通过 `TARGET` 明确指向副本（不在 `icon` 或 `dist` 内），例如旧式自包含分发副本；以下命令仅用于这种目录。若要在已迁到渠道的清单上改 URL，先复制清单目录到独立位置，再指向该副本。
 
 ```sh
 make rewrite-json TARGET="$PWD/other/old-publish"                         # 预览
@@ -43,9 +43,9 @@ make rewrite-json TARGET="$PWD/other/old-publish" \
   REWRITE_BASE_URL="https://new.example.com" REWRITE_ICONSET_DIR="CDN/Pack"
 ```
 
-`REWRITE_OLD_BASE_URL` 省略时由现有 JSON 推导。提供旧 URL 但省略 `REWRITE_OLD_ICONSET_DIR` 时，路径前的公共目录直接写在旧 URL 中（等效 `.`）。`REWRITE_OLD_*` 只用于核对旧清单 URL，不会把旧值写回配置。`make rewrite-json` 不改 `data/`、不改图片、不运行转换器。**改完 URL 后不要直接再次运行 `make`**，它会重建分发图及清单；用新配置运行 `make verify` 检查。
+`REWRITE_OLD_BASE_URL` 省略时由现有 JSON 推导。提供旧 URL 但省略 `REWRITE_OLD_ICONSET_DIR` 时，路径前的公共目录直接写在旧 URL 中（等效 `.`）。`REWRITE_OLD_*` 只用于核对旧清单 URL，不会把旧值写回配置。`make rewrite-json` 不改 `icon/`、不改图片、不运行转换器。**改完 URL 后不要直接再次运行 `make`**，它会重建分发图及清单；用新配置运行 `make verify` 检查。
 
-默认图片目录 `dist/` **不含 JSON**。`ICON_CHANNEL_github_BASE_URL`、`ICON_CHANNEL_gitcode_BASE_URL` 分别是两个渠道的图片根 URL，构建为每个已配置渠道生成渠道根目录下的同名 JSON。Cloudflare、ESA、123pan 等尚未登记 URL 规则的目录不改动。`JSON_DIR` 指定默认渠道目录（`github`），`ICON_BASE_URL` 仍决定该默认渠道在未登记渠道 URL 时的图片根。同一批构建共享图片和转换缓存，按渠道的图片 URL 独立生成与校验。不设置渠道变量及 `JSON_DIR` 的旧配置仍可生成单目录、自包含清单，适合独立分发。
+默认图片目录 `dist/` **不含 JSON**，且只发布 `web/github/`。运行 `make CHANNEL=Cloudflare` 或 `make CHANNEL=gitcode` 才为该次构建增加对应渠道清单；用 `make CHANNEL=Cloudflare,gitcode` 可一次选择多个。未指定 `CHANNEL` 时不会刷新或删除已有的可选渠道清单。全部选择的渠道共用图片和转换缓存，但按各自的图片根 URL 独立生成、校验；不改不相关渠道。`ICON_CHANNEL_<渠道>_BASE_URL` 登记可选图片前缀，`JSON_DIR` 指定默认渠道目录（`github`）。不设置 `JSON_DIR` 及渠道变量的旧配置仍可生成自包含清单，适合独立分发。
 
 每次构建只将校验通过的 WebP 纳入候选产物；已确认输出和源指纹保留在项目的 `.icon-proxy-build/`，不要手工修改。正常重跑也校验源指纹和逐张输出校验码，只转换未完成项；修改源图后拒绝混用旧缓存，也不能以一次成功构建的同目录缓存代替后续另一组源图。转换耗时与图片数量不同，不能单凭终端停一行判断卡死；确认旧构建已退出后再运行，避免同时运行两个转换进程。失败项不会阻断其他图片的转换，处理后清理报告再复用同一命令。
 
@@ -53,7 +53,7 @@ make rewrite-json TARGET="$PWD/other/old-publish" \
 
 未开启 `ALLOW_ICO=1` 时，保留对多尺寸 ICO 的拒绝，并把该项写进失败列表，其他图仍转换；如果确实接受仅保留 ICO 最大尺寸的一张静态 WebP，可在自己配置里设 `ALLOW_ICO=1` 或 `make BUILD_ARGS="--allow-static-ico"`。源中不同格式撞同名目标时，保留每张源图的独立 WebP：第一个保留原名，后续用 `.variant-2.webp` 等名称，并写入 JSON；不会用后处理的文件覆盖前一个。路径里中文的 URL 编码、嵌套集归入同一顶层 JSON 与原来一致。`make verify VERIFY_PIXELS=1` 可逐张校验最终发布内容。
 
-`SOURCE`、`TARGET` 和 `CONFIG` 分别可覆盖源图目录、分发目录和配置文件。**使用自定义 `CONFIG` 时，构建、验收和清理都要指定同一配置**，否则 URL 或目录可能不一致。`make` 不负责修改或上传仓库，也不会修改 `ICON_BASE_URL`；仍按下一节修改配置。`make clean` 只删除实目录，拒绝 `data`、`scripts`、项目根及其上级；如需保留 `dist` 中的额外分发文件，先确认输出目录用途再用此目标。`make test` 在临时项目里转换合成图片并验证公开类型、映射与损坏文件检查，不接触真实 `data` 或 `dist`。完整转换回归可运行 `bash scripts/tests/regression.sh`；需要 Bash 4.3+，macOS 可用 Homebrew 安装该版本。
+`SOURCE`、`TARGET` 和 `CONFIG` 分别可覆盖源图目录（默认 `icon`）、分发目录和配置文件。**使用自定义 `CONFIG` 时，构建、验收和清理都要指定同一配置**，否则 URL 或目录可能不一致。`make` 不负责修改或上传仓库，也不会修改 `ICON_BASE_URL`；仍按下一节修改配置。`make clean` 只删除实目录，拒绝 `icon`、`scripts`、项目根及其上级；如需保留 `dist` 中的额外分发文件，先确认输出目录用途再用此目标。`make test` 在临时项目里转换合成图片并验证公开类型、映射与损坏文件检查，不接触真实 `icon` 或 `dist`。完整转换回归可运行 `bash scripts/tests/regression.sh`；需要 Bash 4.3+，macOS 可用 Homebrew 安装该版本。
 
 也可直接调用同一套底层脚本：
 
@@ -83,8 +83,9 @@ bash scripts/build.sh
 DIST_DIR="dist"
 JSON_DIR="github"
 
-# 各渠道的图片 URL 根；JSON 在渠道根的 <图标集>.json，图片共用 dist。
+# 各渠道的图片 URL 根，JSON 放在渠道根目录的 <图标集>.json，图片共用 dist。
 ICON_CHANNEL_github_BASE_URL="https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist"
+ICON_CHANNEL_Cloudflare_BASE_URL="https://figures.de5.net"
 ICON_CHANNEL_gitcode_BASE_URL="https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist"
 
 # 默认图片根，兼容自带单目录清单、且不登记渠道映射的旧配置。
@@ -94,7 +95,9 @@ ICON_BASE_URL="https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/di
 PATH_SEGMENT_PREFIX=""
 ```
 
-`ICON_CHANNEL_<渠道>_BASE_URL` 的 `<渠道>` 是 `web/` 下已存在的小写实目录名（仅字母、数字、`_` 或 `-`）；可登记多个渠道，JSON 都是渠道根下 `<图标集>.json`。各渠道图片前缀各自生成、各自校验；前缀须是不以 `/` 结尾的 https URL，不带查询串或片段，不带嵌入用户信息。没登记的渠道不动。例如将 gitcode 的图片前缀写错，会使本轮构建的该渠道校验失败，不会把该错误 URL 发布到任何渠道。`JSON_DIR` 必须是 `web/` 下直接子目录名且与 `dist` 分隔；未提供渠道表时默认用 `ICON_BASE_URL` 生成自包含清单。目录与 URL 的规则是：`<该渠道的图片根>/<图标集文件夹>/<文件夹内相对路径>/<原文件名>.webp`；`data/` 根目录的图片为 `<该渠道的图片根>/<原文件名>.webp`。JSON 所在的渠道目录不属于 URL 规则的一部分。前缀可含端口或路径，不进行 URL 解码、路径规范化或额外的目录创建。
+`ICON_CHANNEL_<渠道>_BASE_URL` 的 `<渠道>` 是 `web/` 下已存在的实目录原名（例如 `Cloudflare`、`gitcode`）；可登记多个图片前缀，但它们只提供映射，**不自动发布**。用 `make build CHANNEL=Cloudflare`（亦可只写 `make CHANNEL=Cloudflare`）增加 Cloudflare 渠道，用 `make CHANNEL=gitcode` 选择 GitCode；逗号分隔可同时选择多个，重复选择同一渠道只生成一次。也支持 `make verify CHANNEL=Cloudflare` 或 `make verify CHANNEL=Cloudflare,gitcode`。渠道名区分大小写；未登记或拼写错误的选项会报错，不猜测或创建 `web/` 渠道实目录。
+
+Cloudflare 根 URL 是 `https://figures.de5.net`，所以根目录图片为 `<根>/<原文件名>.webp`，嵌套图片仍为 `<根>/<图标集>/<子目录>/<原文件名>.webp`，**URL 中没有 `dist/`**；不采用带 `dist/` 的仓库 raw 链接布局。生成文件仍是 `web/Cloudflare/<图标集>.json`，图片仍是仓库 `dist/` 下的同一批 WebP。各渠道分别校验自己的图片前缀，网址不得带查询片段或凭据；例如将 gitcode 的图片前缀写错，会使本轮构建因该渠道校验失败而不发布。`JSON_DIR` 必须是 `web/` 下直接子目录名且与 `dist` 分隔，须指向已配置的渠道以按它构建；未提供渠道变量时仍按 `ICON_BASE_URL` 处理独立旧配置。常规渠道的 URL 规则是：`<该渠道图片根>/<图标集文件夹>/<文件夹内相对路径>/<原文件名>.webp`；`icon/` 根目录的图片为 `<该渠道图片根>/<原文件名>.webp`。JSON 所在位置不属于图片 URL 路径，前缀不额外解码或规范化。
 
 需要保留多套分发配置时，复制配置，只写不同的字段，然后通过 `--config` 传入；不必修改默认配置：
 
@@ -111,7 +114,7 @@ bash scripts/build.sh --config my-release.sh
 bash scripts/verify.sh --config my-release.sh
 ```
 
-上例没有设置 `JSON_DIR` 或渠道 URL 表，是 `releases/color/` 内的自包含分发，不会更新项目的 GitHub 或 GitCode 清单。`--target DIR` 始终指向图片目录；`--source DIR` 可指定另一份同结构的源数据。默认配置下，`make verify` 会逐个校验配置的 GitHub、GitCode 渠道及其共享图片目录；直接对某渠道使用 `bash scripts/verify.sh --target DIR` 时，可用 `JSON_DIR`、`ICON_BASE_URL` 指定要校对的渠道与图片根。自定义配置按 shell 语法加载，应由自己维护；JSON 的 `name` 和 URL 来自配置及实际产物，不保留参考文件里 Qure 的名称或 URL 前缀。
+上例没有设置 `JSON_DIR` 或渠道 URL 表，是 `releases/color/` 内的自包含分发，不会更新项目的 GitHub 等其他渠道清单。`--target DIR` 始终指向图片目录；`--source DIR` 可指定另一份同结构的源数据。默认 `make verify` 只校验 GitHub 及其共享图片目录；加 `CHANNEL=Cloudflare` 或 `CHANNEL=gitcode` 才额外校验相应清单。直接使用 `bash scripts/verify.sh --target DIR --channel Cloudflare` 指向该渠道；也可用 `JSON_DIR`、`ICON_BASE_URL` 指定要核对的渠道与图片根。自定义配置按 shell 语法加载，应由自己维护；JSON 的 `name` 和 URL 来自配置及实际产物，不保留参考文件里 Qure 的名称或 URL 前缀。
 
 ## 格式与画质
 
@@ -130,15 +133,15 @@ bash scripts/verify.sh --config my-release.sh
 | [scripts/verify.sh](scripts/verify.sh) | 只读检查现有 `dist`，不需要重做转换。                                                                 |
 | [scripts/config.sh](scripts/config.sh) | 唯一的默认配置入口；共享规则在 [scripts/lib/common.sh](scripts/lib/common.sh)。                          |
 
-每次为全量暂存，不向旧 `dist` 增量混入历史图片或 JSON；校验或转换失败时旧 `dist` 保留，临时文件清理不涉及 `data/`。成功的发布目录不保留源格式、脚本、缓存或手写附加文件；若要加入自定义分发文件，请使用独立的分发配置/目录或后续发布步骤。暂存目录与被替换的旧版本都在同一目标父目录，最后在文件系统内换入；**替换切换不是读者/Web 服务器的锁或事务，不应直接在正在被访问的发布根上、无协调地更新**。CI 和静态托管建议生成到独立目录，再通过平台部署项目录；同时避免两个流程写同一个目标。
+每次为全量暂存，不向旧 `dist` 增量混入历史图片或 JSON；校验或转换失败时旧 `dist` 保留，临时文件清理不涉及 `icon/`。成功的发布目录不保留源格式、脚本、缓存或手写附加文件；若要加入自定义分发文件，请使用独立的分发配置/目录或后续发布步骤。暂存目录与被替换的旧版本都在同一目标父目录，最后在文件系统内换入；**替换切换不是读者/Web 服务器的锁或事务，不应直接在正在被访问的发布根上、无协调地更新**。CI 和静态托管建议生成到独立目录，再通过平台部署项目录；同时避免两个流程写同一个目标。
 
 默认校验 RIFF 大小、WebP 结构及 JSON/URL 一致性。需要额外做像素回归时：
 
 ```sh
-VERIFY_SOURCE=data VERIFY_PIXELS=1 bash scripts/verify.sh
+VERIFY_SOURCE=icon VERIFY_PIXELS=1 bash scripts/verify.sh
 ```
 
-这会逐张解析/解码，比较 PNG/JPEG/WebP 栅格图的透明通道及预乘 RGB，在默认模式下核对原尺寸；无损 WebP 模式下颜色及 alpha 的容差严格收紧，有损模式下 PNG/JPEG 的 RGB 允许更高编码误差，透明通道仍不随 RGB 容差放宽。SVG 另走无损对照核对渲染尺寸和像素，因此受 librsvg/ImageMagick 版本和本地字体影响；可设 `VERIFY_ALLOW_SVG_DIFF=1` 跳过此渲染对照。ICO 多尺寸等不代表单张栅格图的情况不在逐像素比较范围内，仍校验格式与可解码性。验证源图可用 `VERIFY_SOURCE=DIR` 指向原始数据；单独做文件/URL 检查时不需指定源图，但在没有项目 `data/` 的独立发布目录上不可做像素回归，请提供原图目录。`--skip-existing` 是显式兼容性选项，当前行为与默认相同。
+这会逐张解析/解码，比较 PNG/JPEG/WebP 栅格图的透明通道及预乘 RGB，在默认模式下核对原尺寸；无损 WebP 模式下颜色及 alpha 的容差严格收紧，有损模式下 PNG/JPEG 的 RGB 允许更高编码误差，透明通道仍不随 RGB 容差放宽。SVG 另走无损对照核对渲染尺寸和像素，因此受 librsvg/ImageMagick 版本和本地字体影响；可设 `VERIFY_ALLOW_SVG_DIFF=1` 跳过此渲染对照。ICO 多尺寸等不代表单张栅格图的情况不在逐像素比较范围内，仍校验格式与可解码性。验证源图可用 `VERIFY_SOURCE=DIR` 指向原始数据；单独做文件/URL 检查时不需指定源图，但在没有项目 `icon/` 的独立发布目录上不可做像素回归，请提供原图目录。`--skip-existing` 是显式兼容性选项，当前行为与默认相同。
 
 在项目根目录运行合成数据的完整回归（不会转换或改动真实上游）：
 

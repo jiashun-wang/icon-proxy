@@ -2,8 +2,8 @@
 # 唯一需要编辑的构建配置。需要修改映射时，复制本文件后用 --config 指定。
 # 配置按 shell 语法加载，仅由同一用户维护；不要从不可信内容生成此文件。
 
-# 图标集输出目录由 data/ 的顶层文件夹自动推导，每个文件夹生成原名的 .json；
-# 放在 data/ 根目录的图片进入 dist.json。ICONSET_DIR 已废弃，不再需要设置。
+# 图标集输出目录由 icon/ 的顶层文件夹自动推导，每个文件夹生成原名的 .json；
+# 放在 icon/ 根目录的图片进入 dist.json。ICONSET_DIR 已废弃，不再需要设置。
 
 # 图片的 URL 前缀，不含图标集目录及文件名；末尾无需写斜杠。
 # 例如：https://raw.githubusercontent.com/Koolson/Qure/master
@@ -14,11 +14,11 @@ ICON_BASE_URL="https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/di
 # 例如 PATH_SEGMENT_PREFIX=icon- 生成 icon-<图标集目录名>.json。
 PATH_SEGMENT_PREFIX=""
 
-# 图片位于 dist/；各渠道的 JSON 独立发布在 web/<渠道>/，按图标集文件夹原名生成。
-# （渠道名 => 该渠道 JSON 内图片 URL 的前缀，不含图标集或文件名。）
-# 图片地址已确认的渠道默认同时生成。新增渠道时在这里登记；123pan 尚未确认链接规则。
-# 渠道小写，变量名为 ICON_CHANNEL_<通道>_BASE_URL；每项对应已有 web/<通道>/。
+# 默认只在 web/github/ 生成 JSON。可选渠道通过 make CHANNEL=... 显式指定。
+# JSON 都在各渠道根目录，按图标集文件夹原名命名；图片共用 dist/。
+# 依赖 Cloudflare 托管前缀 https://figures.de5.net，下面只记录链接映射、不改变发布布局。
 ICON_CHANNEL_github_BASE_URL="https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist"
+ICON_CHANNEL_Cloudflare_BASE_URL="https://figures.de5.net"
 ICON_CHANNEL_gitcode_BASE_URL="https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist"
 JSON_DIR="github"
 DIST_DIR="dist"

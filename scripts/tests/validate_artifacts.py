@@ -38,6 +38,7 @@ def main():
         mirror.mkdir(parents=True)
         (proj / 'web' / 'other-channel').mkdir(parents=True)
         (proj / 'web' / 'other-channel' / 'send-elsewhere.json').write_text('{"keep":true}\n')
+        (mirror / 'notes.txt').write_text('keep\n')
         (origin / '标签 集').mkdir(parents=True)
         (origin / '独立' / 'nested').mkdir(parents=True)
         (origin / '标签 集' / 'nested').mkdir(parents=True)
@@ -50,8 +51,11 @@ def main():
             return run('bash', str(proj / 'scripts' / 'build.sh'), '--source', str(origin), '--target', str(target), *(extra or []), env=environment, ok=not controlled_failure)
         def verify(extra=None, target=dist, environment=None, ok=True):
             return run('bash', str(proj / 'scripts' / 'verify.sh'), '--target', str(target), *(extra or []), env=environment, ok=ok)
-        old_mirror = snapshot(mirror)
+        old_mirror = snapshot(mirror / 'extra')
+        old_notes = (mirror / 'notes.txt').read_bytes()
         build()
+        assert not list(mirror.glob('*.json')), '默认不应创建配置中未选的可选渠道'
+        build(extra=['--channel', 'second_channel'])
         assert snapshot(origin) == before
         assert sorted(p.relative_to(dist).as_posix() for p in dist.rglob('*.webp')) == sorted(['根图标.webp', '独立/sample.webp', '标签 集/nested/图标+ A.webp', '标签 集/图标+ A.webp']), sorted(p.relative_to(dist).as_posix() for p in dist.rglob('*.webp'))
         assert not list(dist.rglob('*.json')) and len(list(dist.rglob('*.webp'))) == 4
@@ -69,7 +73,9 @@ def main():
         assert snapshot(mirror / 'extra') == old_mirror, (snapshot(mirror / 'extra'), old_mirror)
         extra = json.loads((mirror / '标签 集.json').read_text())
         assert extra['name'] == parent_json['name'] and [e['name'] for e in extra['icons']] == [e['name'] for e in parent_json['icons']]
-        assert [e['url'].replace('https://mirror.example.com/static/', 'https://example.com/base/', 1) for e in extra['icons']] == [e['url'] for e in parent_json['icons']]
+        assert extra['icons'] == [{'name': e['name'], 'url': e['url'].replace('https://example.com/base/', 'https://mirror.example.com/static/', 1)} for e in parent_json['icons']]
+        assert all(e['url'].startswith('https://mirror.example.com/static/') for e in extra['icons'])
+        assert (mirror / 'notes.txt').read_bytes() == old_notes
         assert (proj / 'web' / 'other-channel' / 'send-elsewhere.json').read_bytes() == b'{"keep":true}\n'
         verify(environment={**os.environ, 'VERIFY_SOURCE': str(origin), 'VERIFY_PIXELS': '1'})
         # 无源图也可以校验文件与 URL 映射。
@@ -107,22 +113,27 @@ def main():
         # JSON 目录不能与图片目录重叠，也不能用软链接把渠道指向图片数据。
         denied = root / 'denied.conf'
         original_conf = (proj / 'scripts' / 'config.sh').read_bytes()
-        for line in ('JSON_DIR="dist"', 'JSON_DIR="."', 'JSON_DIR="../data"', 'JSON_DIR="../web/../dist"', 'JSON_DIR=""', 'JSON_DIR="skip/missing"'):
+        (proj / 'icon').mkdir()
+        (proj / 'icon' / 'keep.txt').write_text('keep')
+        old_keep = snapshot(proj / 'icon')
+        for line in ('JSON_DIR="dist"', 'JSON_DIR="."', 'JSON_DIR="../icon"', 'JSON_DIR="../web/../dist"', 'JSON_DIR=""', 'JSON_DIR="skip/missing"'):
             denied.write_text(original_conf.decode() + line + '\n')
             result = build(extra=['--config', str(denied)], environment={**os.environ, 'SOURCE': str(origin)}, controlled_failure=True)
             assert result.returncode != 0, (line, result.returncode)
             assert snapshot(origin) == before and snapshot(dist) == old and snapshot(channel) == old_manifest and snapshot(mirror / 'extra') == old_mirror, line
+            assert snapshot(proj / 'icon') == old_keep, line
             assert (proj / 'web/other-channel/send-elsewhere.json').read_text() == '{"keep":true}\n'
         # 渠道前缀更改时，镜像清单应随之变更；手工内容仍在，URL 仍指向同一共享图片。
         other_conf = root / 'other-prefix.conf'
         other_conf.write_text(original_conf.decode() + 'ICON_CHANNEL_second_channel_BASE_URL="https://mirror.example.com/changed"\n')
-        build(extra=['--config', str(other_conf)])
+        build(extra=['--config', str(other_conf), '--channel', 'second_channel'])
         changed = json.loads((mirror / '标签 集.json').read_text())
         assert all(x['url'].startswith('https://mirror.example.com/changed/') for x in changed['icons'])
         assert [x['name'] for x in changed['icons']] == [x['name'] for x in extra['icons']]
         assert snapshot(mirror / 'extra') == old_mirror
         build()
-        assert json.loads((mirror / '标签 集.json').read_text()) == extra and snapshot(mirror / 'extra') == old_mirror
+        assert json.loads((mirror / '标签 集.json').read_text()) == changed and snapshot(mirror / 'extra') == old_mirror
+        assert json.loads((channel / '标签 集.json').read_text()) == parent_json
         # 已有一个分发目录时可完整换入，替换后旧版占位也清理。
         verify(environment={**os.environ, 'VERIFY_SOURCE': str(origin), 'VERIFY_PIXELS': '1'})
     print('独立产物验收通过：中文/空格、JSON 渠道目录与图片目录分开、同名清单、其他渠道不受影响、无额外 URL 目录、清单空值和损坏文件拒绝、重复构建、回滚清理。')

@@ -129,7 +129,7 @@ def verify():
     source = Path(os.environ["ICON_PROXY_VERIFIED_SOURCE"]).resolve(strict=True)
     # 磁盘目录是实际图标集相对路径；ICON_BASE_URL 仅拼接网络地址。
     base = os.environ["ICON_BASE_URL"].rstrip("/")
-    if base in {'http:', 'https:', 'http:/', 'https:/'}:
+    if base == 'https:':
         base += '/'
     prefix_name = os.environ["PATH_SEGMENT_PREFIX"]
     max_side = int(os.environ["WEBP_MAX_SIDE"])
@@ -214,6 +214,7 @@ def verify():
                 fail(f"清单目录存在非 JSON 文件：{p.relative_to(manifests)}")
             if p.is_dir() and p.relative_to(manifests).parts[0].startswith("."):
                 fail(f"清单目录存在隐藏临时目录：{p.relative_to(manifests)}")
+    root_only = separated and os.path.normpath(base) == 'https:'
     for m in sorted(manifests.glob("*.json")):
         try:
             doc = json.loads(m.read_text(encoding="utf-8"))
@@ -250,12 +251,21 @@ def verify():
             name, url = e["name"], e["url"]
             if "/" in name or "\\" in name or name in {"", ".webp", "..webp"} or not name.endswith(".webp") or any(ord(c) < 32 for c in name):
                 fail(f"不安全的图标名称：{m.name}：{name!r}")
-            # URL 路径指向图片根；JSON 可以单独放在分发渠道目录，不改变链接前缀。
-            candidates = []
-            for folder, entries in expected.items():
-                for full in entries:
-                    if full.rsplit("/", 1)[-1] == name and url == url_for(folder, full):
-                        candidates.append((folder, full))
+            # 根级 CDN 的 URL 没有图标集目录；按清单归属验证名称，仍禁止跨集或把文件夹重复编进 URL。
+            owner = manifest_folder[m.name]
+            if root_only:
+                candidates = []
+                for folder in expected:
+                    if folder == owner or folder.startswith(owner + "/"):
+                        for full in expected[folder]:
+                            if full.rsplit("/", 1)[-1] == name and url == url_for(folder, full):
+                                candidates.append((folder, full))
+            else:
+                candidates = []
+                for folder, entries in expected.items():
+                    for full in entries:
+                        if full.rsplit("/", 1)[-1] == name and url == url_for(folder, full):
+                            candidates.append((folder, full))
             if len(candidates) != 1:
                 fail(f"清单 URL 与文件不匹配或无法确定所属目录：{m.name}：{name!r}，{url!r}；候选 {candidates!r}")
             folder, full = candidates[0]
@@ -268,7 +278,6 @@ def verify():
             if (folder, full) in seen:
                 fail(f"同一清单重复指向同一文件：{m.name}：{folder}/{full}")
             seen.add((folder, full))
-            owner = manifest_folder[m.name]
             if folder != owner and not folder.startswith(owner + "/"):
                 fail(f"条目不属于对应图标集的目录或子目录：{m.name}：{folder}")
     # 清单按输出目录识别；目录名中的任何大写均作为字面名称编码，不能忽略大小写或重建名称。

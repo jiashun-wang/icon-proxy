@@ -67,28 +67,35 @@ load_config() {
     local channel_old
     for channel_old in ${!ICON_CHANNEL_@}; do unset "$channel_old"; done
     declare -gA ICON_CHANNEL_BASE_URLS=()
-    unset ICONSET_DIR ICON_BASE_URL PATH_SEGMENT_PREFIX DIST_DIR JSON_DIR WEBP_LOSSLESS WEBP_QUALITY WEBP_METHOD WEBP_MAX_SIDE ALLOW_ICO
+    unset ICONSET_DIR ICON_BASE_URL PATH_SEGMENT_PREFIX DIST_DIR JSON_DIR ICON_CHANNEL_NAMED_BASES WEBP_LOSSLESS WEBP_QUALITY WEBP_METHOD WEBP_MAX_SIDE ALLOW_ICO
     local active_config
     if [[ -n ${1-} ]]; then active_config=$1; else active_config=$CONFIG; fi
     # shellcheck disable=SC1090
     # 在这个 Bash 中，source 会为 -A 数组保留外层变量名；不要把它包进命令替换，否则会得到空数组。
     source "$active_config"
     # 每个渠道由 ICON_CHANNEL_<渠道>_BASE_URL 单独配置，不要在 Bash 函数里用 declare -A 赋值。
-    local channel_variable channel_key channel_value
+    local channel_variable channel_key channel_value channel_url_path
+    local channel_names=()
     for channel_variable in ${!ICON_CHANNEL_@}; do
         [[ $channel_variable == ICON_CHANNEL_*_BASE_URL ]] || continue
         channel_key=${channel_variable#ICON_CHANNEL_}
         channel_key=${channel_key%_BASE_URL}
         channel_value=${!channel_variable}
-        [[ $channel_key =~ ^[a-z0-9][a-z0-9_-]*$ ]] || die "无效的渠道名：$channel_key"
-        [[ $channel_key != . && $channel_key != .. ]] || die "无效的渠道名：$channel_key"
-        [[ $channel_value == https://* && $channel_value != */ && $channel_value != *[[:cntrl:]#?%\\]* ]] || die "$channel_variable 应为没有查询片段或转义符的 https:// 图片 URL 前缀"
-        local channel_url_path=${channel_value#https://}
+        [[ -n $channel_key && $channel_key != *[[:cntrl:]]* ]] || die "无效的渠道名：$channel_key"
+        channel_url_path=${channel_value#https://}
         channel_url_path=${channel_url_path%%/*}
-        [[ -n $channel_url_path && ! $channel_url_path =~ ^[^/@:]+:[^/:]+ ]] || die "$channel_variable 缺少 URL 主机或包含不安全端口"
-        if [[ -n ${PROJECT_DIR-} && ( ! -d $PROJECT_DIR/web/$channel_key || -L $PROJECT_DIR/web/$channel_key ) ]]; then die "$channel_variable 对应的 web/$channel_key 须为已存在的独立文件夹"; fi
+        [[ $channel_value == https://* && $channel_value != */ && $channel_value != *[[:cntrl:]#?%\\]* && -n $channel_url_path && ! $channel_url_path =~ ^[^/@:]+:[^/:]+ ]] || die "$channel_variable 应为没有查询片段或转义符的 https:// 图片 URL 前缀"
         ICON_CHANNEL_BASE_URLS[$channel_key]=$channel_value
+        channel_names+=("$channel_key")
     done
+    if (( ${#channel_names[@]} > 0 )); then
+        local joined_channels
+        joined_channels=$(printf '%s\n' "${channel_names[@]}" | LC_ALL=C sort)
+        for channel_key in $joined_channels; do
+            if [[ -n ${PROJECT_DIR-} && ( ! -d $PROJECT_DIR/web/$channel_key || -L $PROJECT_DIR/web/$channel_key ) ]]; then die "渠道 $channel_key 须为 web/ 下已存在的独立文件夹，且变量名与该文件夹实际大小写一致"; fi
+        done
+        ICON_CHANNEL_NAMED_BASES=$joined_channels
+    fi
     # 未指定 ICONSET_DIR（新默认）时，以 "." 表示相对于 ICON_BASE_URL 没有额外路径段。
     ICON_BASE_URL=${ICON_BASE_URL-https://raw.githubusercontent.com/Koolson/Qure/master}
     PATH_SEGMENT_PREFIX=${PATH_SEGMENT_PREFIX-}
