@@ -22,7 +22,7 @@ endif
 
 comma := ,
 space := $(subst ,, )
-# 可选；为空只生成 GitHub。可指定 Cloudflare、gitcode 或逗号分隔的组合。
+# 可选；为空只生成 GitHub。可指定 Cloudflare、jsDelivr 或逗号分隔的组合。
 CHANNEL ?=
 REWRITE_BASE_URL ?=
 REWRITE_ICONSET_DIR ?=
@@ -47,7 +47,7 @@ help:
 		'可设置 RENDER_TIMEOUT（单图渲染秒数，默认 30）、RENDER_ATTEMPTS（默认 2）、FAILURE_REPORT（TSV 路径）。' \
 		'有超时/失败时会跳过该项并写报告；若有未交付图标则保留旧版 dist 且返回非零。' \
 		'可覆盖变量：PYTHON、SOURCE、TARGET、CONFIG；URL 在 scripts/config.sh 修改。' \
-		'JSON 在 web/ 下；默认只更新 github；make CHANNEL=Cloudflare 或 make CHANNEL=gitcode 才增加对应渠道。' \
+		'JSON 在 web/ 下；默认只更新 github；make CHANNEL=Cloudflare 或 make CHANNEL=jsDelivr 才增加对应渠道。' \
 		'Cloudflare 图片前缀 https://figures.de5.net；123pan 分享链接请单独运行 python3 scripts/build-123pan.py。' \
 		'图标集目录从 icon/ 自动推导，JSON 保留原名，根图片用 dist.json；无需 ICONSET_DIR。' \
 		'基础 URL、可选清单前缀、WebP 质量等仍在 scripts/config.sh 或 CONFIG 指定的配置中修改。'

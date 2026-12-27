@@ -1,0 +1,501 @@
+{
+  "name": "场景-流媒体场景",
+  "icons": [
+    {
+      "name": "5iTV.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/5iTV.webp"
+    },
+    {
+      "name": "AbemaTV.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/AbemaTV.webp"
+    },
+    {
+      "name": "AfreecaTV.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/AfreecaTV.webp"
+    },
+    {
+      "name": "Apple_Music.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Apple_Music.webp"
+    },
+    {
+      "name": "Apple_TV.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Apple_TV.webp"
+    },
+    {
+      "name": "Apple_TV_Plus.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Apple_TV_Plus.webp"
+    },
+    {
+      "name": "AppleMusic.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/AppleMusic.webp"
+    },
+    {
+      "name": "applepodcasts.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/applepodcasts.webp"
+    },
+    {
+      "name": "Bahamut.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Bahamut.webp"
+    },
+    {
+      "name": "BBC_iPlayer.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/BBC_iPlayer.webp"
+    },
+    {
+      "name": "BBC_iPlayer_1.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/BBC_iPlayer_1.webp"
+    },
+    {
+      "name": "BBC_iPlayer_2.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/BBC_iPlayer_2.webp"
+    },
+    {
+      "name": "bilibili-1.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/bilibili-1.webp"
+    },
+    {
+      "name": "Bilibili-2.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Bilibili-2.webp"
+    },
+    {
+      "name": "bilibili-3.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/bilibili-3.webp"
+    },
+    {
+      "name": "bilibili-color.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/bilibili-color.webp"
+    },
+    {
+      "name": "bilibili_1.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/bilibili_1.webp"
+    },
+    {
+      "name": "bilibili_2.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/bilibili_2.webp"
+    },
+    {
+      "name": "bilibili_3.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/bilibili_3.webp"
+    },
+    {
+      "name": "bilibili_4.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/bilibili_4.webp"
+    },
+    {
+      "name": "bilibilitv.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/bilibilitv.webp"
+    },
+    {
+      "name": "deezer.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/deezer.webp"
+    },
+    {
+      "name": "deezer_1.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/deezer_1.webp"
+    },
+    {
+      "name": "deezer_2.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/deezer_2.webp"
+    },
+    {
+      "name": "discovery+.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/discovery+.webp"
+    },
+    {
+      "name": "Disney+-1.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Disney+-1.webp"
+    },
+    {
+      "name": "Disney+-2.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Disney+-2.webp"
+    },
+    {
+      "name": "Disney+_1.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Disney+_1.webp"
+    },
+    {
+      "name": "Disney+_2.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Disney+_2.webp"
+    },
+    {
+      "name": "Disney-1.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Disney-1.webp"
+    },
+    {
+      "name": "Disney-2.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Disney-2.webp"
+    },
+    {
+      "name": "disneyplus.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/disneyplus.webp"
+    },
+    {
+      "name": "Emby.png.by-case-456d6279-1.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Emby.png.by-case-456d6279-1.webp"
+    },
+    {
+      "name": "emby.svg.by-case-656d6279-1.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/emby.svg.by-case-656d6279-1.webp"
+    },
+    {
+      "name": "FOX.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/FOX.webp"
+    },
+    {
+      "name": "fuboTV.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/fuboTV.webp"
+    },
+    {
+      "name": "HBO-1.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/HBO-1.webp"
+    },
+    {
+      "name": "HBO-2.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/HBO-2.webp"
+    },
+    {
+      "name": "HBO_1.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/HBO_1.webp"
+    },
+    {
+      "name": "HBO_2.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/HBO_2.webp"
+    },
+    {
+      "name": "HBO_GO.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/HBO_GO.webp"
+    },
+    {
+      "name": "HBO_GO_1.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/HBO_GO_1.webp"
+    },
+    {
+      "name": "HBO_GO_2.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/HBO_GO_2.webp"
+    },
+    {
+      "name": "HBO_Max.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/HBO_Max.webp"
+    },
+    {
+      "name": "HKMTMedia.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/HKMTMedia.webp"
+    },
+    {
+      "name": "hulu-1.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/hulu-1.webp"
+    },
+    {
+      "name": "Hulu-2.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Hulu-2.webp"
+    },
+    {
+      "name": "Hulu_1-1.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Hulu_1-1.webp"
+    },
+    {
+      "name": "Hulu_1-2.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Hulu_1-2.webp"
+    },
+    {
+      "name": "icons8-pornhub-logo.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/icons8-pornhub-logo.webp"
+    },
+    {
+      "name": "icons8-qobuz-logo.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/icons8-qobuz-logo.webp"
+    },
+    {
+      "name": "Infuse.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Infuse.webp"
+    },
+    {
+      "name": "Infuse_7.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Infuse_7.webp"
+    },
+    {
+      "name": "Instagram.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Instagram.webp"
+    },
+    {
+      "name": "iQIYI&bilibili.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/iQIYI&bilibili.webp"
+    },
+    {
+      "name": "iQIYI.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/iQIYI.webp"
+    },
+    {
+      "name": "iQIYI_1-1.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/iQIYI_1-1.webp"
+    },
+    {
+      "name": "iQIYI_1-2.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/iQIYI_1-2.webp"
+    },
+    {
+      "name": "ITV-1.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/ITV-1.webp"
+    },
+    {
+      "name": "ITV-2.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/ITV-2.webp"
+    },
+    {
+      "name": "ITV_1.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/ITV_1.webp"
+    },
+    {
+      "name": "ITV_2.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/ITV_2.webp"
+    },
+    {
+      "name": "JOOX.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/JOOX.webp"
+    },
+    {
+      "name": "KKTV.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/KKTV.webp"
+    },
+    {
+      "name": "LineTV.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/LineTV.webp"
+    },
+    {
+      "name": "LiTV.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/LiTV.webp"
+    },
+    {
+      "name": "logo_apple_music.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/logo_apple_music.webp"
+    },
+    {
+      "name": "logo_netease_music_logo.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/logo_netease_music_logo.webp"
+    },
+    {
+      "name": "logo_tencent_qq_music_logo.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/logo_tencent_qq_music_logo.webp"
+    },
+    {
+      "name": "logo_youtube_play_video_icon.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/logo_youtube_play_video_icon.webp"
+    },
+    {
+      "name": "logo_youtube_social_icon.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/logo_youtube_social_icon.webp"
+    },
+    {
+      "name": "logos_netflix-icon.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/logos_netflix-icon.webp"
+    },
+    {
+      "name": "logos_spotify-icon.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/logos_spotify-icon.webp"
+    },
+    {
+      "name": "logos_twitch.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/logos_twitch.webp"
+    },
+    {
+      "name": "myTV_SUPER.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/myTV_SUPER.webp"
+    },
+    {
+      "name": "NBA.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/NBA.webp"
+    },
+    {
+      "name": "NBC.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/NBC.webp"
+    },
+    {
+      "name": "Netease_Music.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Netease_Music.webp"
+    },
+    {
+      "name": "Netease_Music_Unlock.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Netease_Music_Unlock.webp"
+    },
+    {
+      "name": "netflix-1.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/netflix-1.webp"
+    },
+    {
+      "name": "Netflix-2.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Netflix-2.webp"
+    },
+    {
+      "name": "Netflix-3.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Netflix-3.webp"
+    },
+    {
+      "name": "Netflix_Letter.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Netflix_Letter.webp"
+    },
+    {
+      "name": "niconico.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/niconico.webp"
+    },
+    {
+      "name": "niconico_1.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/niconico_1.webp"
+    },
+    {
+      "name": "niconico_2.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/niconico_2.webp"
+    },
+    {
+      "name": "nowe.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/nowe.webp"
+    },
+    {
+      "name": "Pandora.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Pandora.webp"
+    },
+    {
+      "name": "Paramount.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Paramount.webp"
+    },
+    {
+      "name": "PBS.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/PBS.webp"
+    },
+    {
+      "name": "Peacock.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Peacock.webp"
+    },
+    {
+      "name": "Peacock_1.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Peacock_1.webp"
+    },
+    {
+      "name": "Peacock_2.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Peacock_2.webp"
+    },
+    {
+      "name": "Pornhub.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Pornhub.webp"
+    },
+    {
+      "name": "Pornhub_1.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Pornhub_1.webp"
+    },
+    {
+      "name": "Pornhub_2.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Pornhub_2.webp"
+    },
+    {
+      "name": "Prime_Video.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Prime_Video.webp"
+    },
+    {
+      "name": "Prime_Video_1.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Prime_Video_1.webp"
+    },
+    {
+      "name": "Prime_Video_2.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Prime_Video_2.webp"
+    },
+    {
+      "name": "primevideo.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/primevideo.webp"
+    },
+    {
+      "name": "Sling_TV.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Sling_TV.webp"
+    },
+    {
+      "name": "spotify-1.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/spotify-1.webp"
+    },
+    {
+      "name": "Spotify-2.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Spotify-2.webp"
+    },
+    {
+      "name": "Spotify-3.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Spotify-3.webp"
+    },
+    {
+      "name": "TIDAL.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/TIDAL.webp"
+    },
+    {
+      "name": "TIDAL_1.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/TIDAL_1.webp"
+    },
+    {
+      "name": "TIDAL_2.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/TIDAL_2.webp"
+    },
+    {
+      "name": "TikTok.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/TikTok.webp"
+    },
+    {
+      "name": "Tubi.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Tubi.webp"
+    },
+    {
+      "name": "TVB-1.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/TVB-1.webp"
+    },
+    {
+      "name": "TVB-2.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/TVB-2.webp"
+    },
+    {
+      "name": "Twitch-1.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Twitch-1.webp"
+    },
+    {
+      "name": "twitch-2.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/twitch-2.webp"
+    },
+    {
+      "name": "Twitch-3.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Twitch-3.webp"
+    },
+    {
+      "name": "Twitch-4.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Twitch-4.webp"
+    },
+    {
+      "name": "Twitter.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/Twitter.webp"
+    },
+    {
+      "name": "WeTV.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/WeTV.webp"
+    },
+    {
+      "name": "WeTV_Letter.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/WeTV_Letter.webp"
+    },
+    {
+      "name": "youtube-1.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/youtube-1.webp"
+    },
+    {
+      "name": "YouTube-2.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/YouTube-2.webp"
+    },
+    {
+      "name": "YouTube-3.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/YouTube-3.webp"
+    },
+    {
+      "name": "YouTube_Letter.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/YouTube_Letter.webp"
+    },
+    {
+      "name": "YouTube_Music.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/YouTube_Music.webp"
+    },
+    {
+      "name": "YouTubeMusic.webp",
+      "url": "https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist/%E5%9C%BA%E6%99%AF-%E6%B5%81%E5%AA%92%E4%BD%93%E5%9C%BA%E6%99%AF/YouTubeMusic.webp"
+    }
+  ]
+}

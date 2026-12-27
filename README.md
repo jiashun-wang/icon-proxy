@@ -1,6 +1,6 @@
 # Icon Proxy · WebP 可分发图标集
 
-上游 `icon/` 保持原样。脚本读取其中的图标，在隔离的暂存目录生成与上游同名的 `dist/` 图标集目录，以及单独的渠道 JSON 清单；校验通过后，图片换入 `dist/`、清单换入对应渠道目录。默认只生成 `web/github/` 的 22 份 JSON；仅在显式指定 `CHANNEL=Cloudflare`、`CHANNEL=gitcode` 等参数时追加对应渠道。各渠道共用 `dist/` 的图片。源文件、扩展名之外的图片名称、图标集的相对路径均保留；已是 WebP 的图片逐字节复用。
+上游 `icon/` 保持原样。脚本读取其中的图标，在隔离的暂存目录生成与上游同名的 `dist/` 图标集目录，以及单独的渠道 JSON 清单；校验通过后，图片换入 `dist/`、清单换入对应渠道目录。默认只生成 `web/github/` 的 22 份 JSON；仅在显式指定 `CHANNEL=Cloudflare`、`CHANNEL=jsDelivr` 等参数时追加对应渠道。各渠道共用 `dist/` 的图片。源文件、扩展名之外的图片名称、图标集的相对路径均保留；已是 WebP 的图片逐字节复用。
 
 ## 一条命令全量构建
 
@@ -45,7 +45,7 @@ make rewrite-json TARGET="$PWD/other/old-publish" \
 
 `REWRITE_OLD_BASE_URL` 省略时由现有 JSON 推导。提供旧 URL 但省略 `REWRITE_OLD_ICONSET_DIR` 时，路径前的公共目录直接写在旧 URL 中（等效 `.`）。`REWRITE_OLD_*` 只用于核对旧清单 URL，不会把旧值写回配置。`make rewrite-json` 不改 `icon/`、不改图片、不运行转换器。**改完 URL 后不要直接再次运行 `make`**，它会重建分发图及清单；用新配置运行 `make verify` 检查。
 
-默认图片目录 `dist/` **不含 JSON**，且只发布 `web/github/`。运行 `make CHANNEL=Cloudflare` 或 `make CHANNEL=gitcode` 才为该次构建增加对应渠道清单；用 `make CHANNEL=Cloudflare,gitcode` 可一次选择多个。未指定 `CHANNEL` 时不会刷新或删除已有的可选渠道清单。全部选择的渠道共用图片和转换缓存，但按各自的图片根 URL 独立生成、校验；不改不相关渠道。`ICON_CHANNEL_<渠道>_BASE_URL` 登记可选图片前缀，`JSON_DIR` 指定默认渠道目录（`github`）。不设置 `JSON_DIR` 及渠道变量的旧配置仍可生成自包含清单，适合独立分发。
+默认图片目录 `dist/` **不含 JSON**，且只发布 `web/github/`。运行 `make CHANNEL=Cloudflare` 或 `make CHANNEL=jsDelivr` 才为该次构建增加对应渠道清单；用 `make CHANNEL=Cloudflare,jsDelivr` 可一次选择多个。未指定 `CHANNEL` 时不会刷新或删除已有的可选渠道清单。全部选择的渠道共用图片和转换缓存，但按各自的图片根 URL 独立生成、校验；不改不相关渠道。`ICON_CHANNEL_<渠道>_BASE_URL` 登记可选图片前缀，`JSON_DIR` 指定默认渠道目录（`github`）。不设置 `JSON_DIR` 及渠道变量的旧配置仍可生成自包含清单，适合独立分发。
 
 每次构建只将校验通过的 WebP 纳入候选产物；已确认输出和源指纹保留在项目的 `.icon-proxy-build/`，不要手工修改。正常重跑也校验源指纹和逐张输出校验码，只转换未完成项；修改源图后拒绝混用旧缓存，也不能以一次成功构建的同目录缓存代替后续另一组源图。转换耗时与图片数量不同，不能单凭终端停一行判断卡死；确认旧构建已退出后再运行，避免同时运行两个转换进程。失败项不会阻断其他图片的转换，处理后清理报告再复用同一命令。
 
@@ -102,7 +102,7 @@ JSON_DIR="github"
 # 各渠道的图片 URL 根，JSON 放在渠道根目录的 <图标集>.json，图片共用 dist。
 ICON_CHANNEL_github_BASE_URL="https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist"
 ICON_CHANNEL_Cloudflare_BASE_URL="https://figures.de5.net"
-ICON_CHANNEL_gitcode_BASE_URL="https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist"
+ICON_CHANNEL_jsDelivr_BASE_URL="https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist"
 
 # 默认图片根，兼容自带单目录清单、且不登记渠道映射的旧配置。
 ICON_BASE_URL="https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist"
@@ -111,9 +111,9 @@ ICON_BASE_URL="https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/di
 PATH_SEGMENT_PREFIX=""
 ```
 
-`ICON_CHANNEL_<渠道>_BASE_URL` 的 `<渠道>` 是 `web/` 下已存在的实目录原名（例如 `Cloudflare`、`gitcode`）；可登记多个图片前缀，但它们只提供映射，**不自动发布**。用 `make build CHANNEL=Cloudflare`（亦可只写 `make CHANNEL=Cloudflare`）增加 Cloudflare 渠道，用 `make CHANNEL=gitcode` 选择 GitCode；逗号分隔可同时选择多个，重复选择同一渠道只生成一次。也支持 `make verify CHANNEL=Cloudflare` 或 `make verify CHANNEL=Cloudflare,gitcode`。渠道名区分大小写；未登记或拼写错误的选项会报错，不猜测或创建 `web/` 渠道实目录。
+`ICON_CHANNEL_<渠道>_BASE_URL` 的 `<渠道>` 是 `web/` 下已存在的实目录原名（例如 `Cloudflare`、`jsDelivr`）；可登记多个图片前缀，但它们只提供映射，**不自动发布**。用 `make build CHANNEL=Cloudflare`（亦可只写 `make CHANNEL=Cloudflare`）增加 Cloudflare 渠道，用 `make CHANNEL=jsDelivr` 选择 jsDelivr；逗号分隔可同时选择多个，重复选择同一渠道只生成一次。也支持 `make verify CHANNEL=Cloudflare` 或 `make verify CHANNEL=Cloudflare,jsDelivr`。渠道名区分大小写；未登记或拼写错误的选项会报错，不猜测或创建 `web/` 渠道实目录。
 
-Cloudflare 根 URL 是 `https://figures.de5.net`，所以根目录图片为 `<根>/<原文件名>.webp`，嵌套图片仍为 `<根>/<图标集>/<子目录>/<原文件名>.webp`，**URL 中没有 `dist/`**；不采用带 `dist/` 的仓库 raw 链接布局。生成文件仍是 `web/Cloudflare/<图标集>.json`，图片仍是仓库 `dist/` 下的同一批 WebP。各渠道分别校验自己的图片前缀，网址不得带查询片段或凭据；例如将 gitcode 的图片前缀写错，会使本轮构建因该渠道校验失败而不发布。`JSON_DIR` 必须是 `web/` 下直接子目录名且与 `dist` 分隔，须指向已配置的渠道以按它构建；未提供渠道变量时仍按 `ICON_BASE_URL` 处理独立旧配置。常规渠道的 URL 规则是：`<该渠道图片根>/<图标集文件夹>/<文件夹内相对路径>/<原文件名>.webp`；`icon/` 根目录的图片为 `<该渠道图片根>/<原文件名>.webp`。JSON 所在位置不属于图片 URL 路径，前缀不额外解码或规范化。
+Cloudflare 根 URL 是 `https://figures.de5.net`，所以根目录图片为 `<根>/<原文件名>.webp`，嵌套图片仍为 `<根>/<图标集>/<子目录>/<原文件名>.webp`，**URL 中没有 `dist/`**；不采用带 `dist/` 的仓库 raw 链接布局。生成文件仍是 `web/Cloudflare/<图标集>.json`，图片仍是仓库 `dist/` 下的同一批 WebP。jsDelivr 使用 GitHub 仓库直连地址 `https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist`，生成 `web/jsDelivr/<图标集>.json`；其中 `@main` 是分支引用，图片更新后是否立即返回新版仍取决于 jsDelivr 缓存。各渠道分别校验自己的图片前缀，网址不得带查询片段或凭据；例如将 jsDelivr 的图片前缀写错，会使本轮构建因该渠道校验失败而不发布。`JSON_DIR` 必须是 `web/` 下直接子目录名且与 `dist` 分隔，须指向已配置的渠道以按它构建；未提供渠道变量时仍按 `ICON_BASE_URL` 处理独立旧配置。常规渠道的 URL 规则是：`<该渠道图片根>/<图标集文件夹>/<文件夹内相对路径>/<原文件名>.webp`；`icon/` 根目录的图片为 `<该渠道图片根>/<原文件名>.webp`。JSON 所在位置不属于图片 URL 路径，前缀不额外解码或规范化。
 
 需要保留多套分发配置时，复制配置，只写不同的字段，然后通过 `--config` 传入；不必修改默认配置：
 
@@ -130,7 +130,7 @@ bash scripts/build.sh --config my-release.sh
 bash scripts/verify.sh --config my-release.sh
 ```
 
-上例没有设置 `JSON_DIR` 或渠道 URL 表，是 `releases/color/` 内的自包含分发，不会更新项目的 GitHub 等其他渠道清单。`--target DIR` 始终指向图片目录；`--source DIR` 可指定另一份同结构的源数据。默认 `make verify` 只校验 GitHub 及其共享图片目录；加 `CHANNEL=Cloudflare` 或 `CHANNEL=gitcode` 才额外校验相应清单。直接使用 `bash scripts/verify.sh --target DIR --channel Cloudflare` 指向该渠道；也可用 `JSON_DIR`、`ICON_BASE_URL` 指定要核对的渠道与图片根。自定义配置按 shell 语法加载，应由自己维护；JSON 的 `name` 和 URL 来自配置及实际产物，不保留参考文件里 Qure 的名称或 URL 前缀。
+上例没有设置 `JSON_DIR` 或渠道 URL 表，是 `releases/color/` 内的自包含分发，不会更新项目的 GitHub 等其他渠道清单。`--target DIR` 始终指向图片目录；`--source DIR` 可指定另一份同结构的源数据。默认 `make verify` 只校验 GitHub 及其共享图片目录；加 `CHANNEL=Cloudflare` 或 `CHANNEL=jsDelivr` 才额外校验相应清单。直接使用 `bash scripts/verify.sh --target DIR --channel Cloudflare` 指向该渠道；也可用 `JSON_DIR`、`ICON_BASE_URL` 指定要核对的渠道与图片根。自定义配置按 shell 语法加载，应由自己维护；JSON 的 `name` 和 URL 来自配置及实际产物，不保留参考文件里 Qure 的名称或 URL 前缀。
 
 ## 格式与画质
 

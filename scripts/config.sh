@@ -16,10 +16,11 @@ PATH_SEGMENT_PREFIX=""
 
 # 默认只在 web/github/ 生成 JSON。可选渠道通过 make CHANNEL=... 显式指定。
 # JSON 都在各渠道根目录，按图标集文件夹原名命名；图片共用 dist/。
-# 依赖 Cloudflare 托管前缀 https://figures.de5.net，下面只记录链接映射、不改变发布布局。
+# 下面只记录链接映射、不改变发布布局。Cloudflare 前缀为 https://figures.de5.net。
 ICON_CHANNEL_github_BASE_URL="https://raw.githubusercontent.com/jiashun-wang/icon-proxy/main/dist"
 ICON_CHANNEL_Cloudflare_BASE_URL="https://figures.de5.net"
-ICON_CHANNEL_gitcode_BASE_URL="https://raw.gitcode.com/jiashun-wang/icon-proxy/raw/main/dist"
+# jsDelivr 的 npm 镜像需要固定版本；这里按 GitHub 仓库路径引用 main 分支。
+ICON_CHANNEL_jsDelivr_BASE_URL="https://cdn.jsdelivr.net/gh/jiashun-wang/icon-proxy@main/dist"
 JSON_DIR="github"
 DIST_DIR="dist"
 

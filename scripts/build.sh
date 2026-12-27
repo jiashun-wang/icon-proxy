@@ -16,7 +16,7 @@ usage() {
   --config FILE       覆盖默认配置（scripts/config.sh）
   --source DIR        覆盖 WebP 转换的源目录（默认 <项目>/icon）
   --target DIR        覆盖图片分发目录（默认 <项目>/dist，不包含渠道 JSON）
-  --channel NAME      追加生成本渠道的 JSON（如 Cloudflare、gitcode）；默认只生成 github
+  --channel NAME      追加生成本渠道的 JSON（如 Cloudflare、jsDelivr）；默认只生成 github
   --skip-existing     已是 WebP 时复制原字节（默认也保留），仍会解码校验
   --render-timeout SEC 栅格解码和单个 SVG 渲染时限（默认 30，1..3600）
   --allow-static-ico  仅导出多尺寸 ICO 的静态最大一帧为 WebP（默认拒绝）

@@ -11,7 +11,7 @@ usage() {
     cat <<'EOF'
 用法：bash scripts/verify.sh [--config FILE] [--target DIR] [--channel NAME]
 
-无需转换即可复核图片、清单和 URL。默认校验 GitHub 渠道；--channel 选择 Cloudflare 或 gitcode。默认只核验 WebP 容器和清单；
+无需转换即可复核图片、清单和 URL。默认校验 GitHub 渠道；--channel 选择 Cloudflare 或 jsDelivr。默认只核验 WebP 容器和清单；
 VERIFY_PIXELS=1 额外逐张解码并比对已支持格式的透明度、颜色及尺寸。
 SVG 另做无损对照（受本地渲染器/字体影响），可设 VERIFY_ALLOW_SVG_DIFF=1 跳过该对照。
 EOF
